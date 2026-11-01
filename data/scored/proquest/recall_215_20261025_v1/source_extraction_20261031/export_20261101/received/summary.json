@@ -1,0 +1,26 @@
+{
+  "requested_articles": 215,
+  "completed_articles": 215,
+  "status": "complete",
+  "counts": {
+    "definite_forecasts": 463,
+    "unclear_candidates": 135,
+    "zero_forecast_articles": 107,
+    "numeric_source_horizons": 135,
+    "repeated_source_spans_retained": 6
+  },
+  "method": "model_extraction",
+  "requested_model": "gpt_4o",
+  "prior_reference_labels_supplied": false,
+  "prior_pipeline_candidates_supplied": false,
+  "human_validation": "Separate existing validation credited to Bode; unchanged.",
+  "original_inputs_unchanged": true,
+  "source_text_exported": false,
+  "limitations": [
+    "Fresh source-only pass, not human validation or an independent gold standard.",
+    "Controller has seen earlier study summaries; extractor receives source text only.",
+    "Same model family as earlier reference may produce correlated omissions.",
+    "Uncertainty and source anchoring do not establish exhaustive coverage.",
+    "No matching to the human reference or new recall estimate is performed by this runner."
+  ]
+}

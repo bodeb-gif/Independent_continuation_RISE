@@ -1,0 +1,8 @@
+{
+  "summary.json": "970f24135ea05a6867a119389f90fd8659fa465e95fddac992d89cbea098da38",
+  "audit.json": "94511eeb1085cbbbd84663b2116405ff8fe2e9f42680939087b48e5902fb6b1a",
+  "claims_vm_only.jsonl": "09cf8673c3d0460f7c7890ccb93ef1905ebe8f5b4c261b149d55806b0ef1c446",
+  "unclear_vm_only.jsonl": "bc6832c216ba848232d2d02aed67ae8a0788d90ea85069c6da1cdeb7f2487bc0",
+  "categorical_claims.csv": "f330a0099af4be03b0f9c95dc0ae8c95408de75135d51784b5c418d0e8469948",
+  "article_summary.csv": "15cff1b834c1a2e786febadc464c59a1cfe7830d8bcbad589782f3e633fb1a49"
+}

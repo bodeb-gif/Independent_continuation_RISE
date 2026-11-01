@@ -1,0 +1,1082 @@
+[
+  {
+    "review_id": "PQ-R215-002",
+    "page_id": "2278544324",
+    "candidate_id": "PQ-R215-002-U001",
+    "quote_sha256": "5d229a101cc7c852182b923650ffdd4aafe45d27387e6fdd6055afdfb7a6f8ec",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-002",
+    "page_id": "2278544324",
+    "candidate_id": "PQ-R215-002-U002",
+    "quote_sha256": "2195532755959e77db9650218b660285319e94bce816e85e43d022f170c4b354",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-010",
+    "page_id": "147241436",
+    "candidate_id": "PQ-R215-010-U001",
+    "quote_sha256": "591d8a16318759909d9585d3cfefc511f91eabfd543aca60798191e4d3d2455b",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-016",
+    "page_id": "116972479",
+    "candidate_id": "PQ-R215-016-U001",
+    "quote_sha256": "d00295a672ae86d2e3f4c0db033c9fa107e8aa57be13d92e36cf8271fb1c3593",
+    "source_start": 4071,
+    "source_end": 4269
+  },
+  {
+    "review_id": "PQ-R215-016",
+    "page_id": "116972479",
+    "candidate_id": "PQ-R215-016-U002",
+    "quote_sha256": "956fd0a17f8343f36ae361c8ec902212bfaf4c9dbee2a9a253ac6d5b49ea6a4f",
+    "source_start": 4270,
+    "source_end": 4394
+  },
+  {
+    "review_id": "PQ-R215-016",
+    "page_id": "116972479",
+    "candidate_id": "PQ-R215-016-U003",
+    "quote_sha256": "6850667f0183d04c7d509b86d1194abb817a9929c37c7e64abf6f9fff64e0077",
+    "source_start": 4697,
+    "source_end": 4794
+  },
+  {
+    "review_id": "PQ-R215-021",
+    "page_id": "93030746",
+    "candidate_id": "PQ-R215-021-U001",
+    "quote_sha256": "c699a54c8434eff8779f5a7eca0890488b5a6ec43b3ef6b027fe1de8a30e2fc3",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-027",
+    "page_id": "1730265041",
+    "candidate_id": "PQ-R215-027-U001",
+    "quote_sha256": "277f17431555705d983b1c85cc3ef1d575e423d1e7951d0190e7076837a5342c",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-027",
+    "page_id": "1730265041",
+    "candidate_id": "PQ-R215-027-U002",
+    "quote_sha256": "ee6e5c8a562a261f9f3b3fd91d2052c966a8aabf6f72538f181d21ac5b4364b8",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-030",
+    "page_id": "1645217692",
+    "candidate_id": "PQ-R215-030-U001",
+    "quote_sha256": "9c4803452e00d012f4d87bf8e5059ca269cf2903edcd14fc23bac4e55a0fd6d3",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-030",
+    "page_id": "1645217692",
+    "candidate_id": "PQ-R215-030-U002",
+    "quote_sha256": "a78675b17134abf42dc4026f1d19b44326d64fa06fed6d8b56646eac73fcefc1",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-030",
+    "page_id": "1645217692",
+    "candidate_id": "PQ-R215-030-U003",
+    "quote_sha256": "12e6ce85c399a9ff3d034b299f2e8421ae09000b8702ed79e15ca962cd95164c",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-030",
+    "page_id": "1645217692",
+    "candidate_id": "PQ-R215-030-U004",
+    "quote_sha256": "c6a3dd6886452058657b432f5bf770275df35447ef81c7fcb1c8a08987b2e657",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-030",
+    "page_id": "1645217692",
+    "candidate_id": "PQ-R215-030-U005",
+    "quote_sha256": "a6c618d328177d79f3f34cc31bf0945e4d8b9522e4fec916e68c27e1ccff7c45",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-030",
+    "page_id": "1645217692",
+    "candidate_id": "PQ-R215-030-U006",
+    "quote_sha256": "b9c10f53102e1aef29996ebfe2ae8e5387fd9b44d8dcc73e60169146f51649ae",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-035",
+    "page_id": "167427446",
+    "candidate_id": "PQ-R215-035-U001",
+    "quote_sha256": "267ac6c945cd4c9c74e83b7b3280dca37cdce6587e0144f486e3916eaa1d806c",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-035",
+    "page_id": "167427446",
+    "candidate_id": "PQ-R215-035-U002",
+    "quote_sha256": "85f8c6b7ce2e76a5f7aa6b01475ce884134dde04e352881d507c1a11e40ce063",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-036",
+    "page_id": "2318442083",
+    "candidate_id": "PQ-R215-036-U001",
+    "quote_sha256": "694b18d2e2d70f2c270ac7640c6a1d71e3451009172d64086f54fa629d529ebc",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-036",
+    "page_id": "2318442083",
+    "candidate_id": "PQ-R215-036-U002",
+    "quote_sha256": "f38539b4e5343a1b9966dd28cb6a58e17514ff103231e24e1ba6de090f8ade48",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-036",
+    "page_id": "2318442083",
+    "candidate_id": "PQ-R215-036-U003",
+    "quote_sha256": "ee4a051878c498088763a791e9fa27df3382eb65256292188968154b94db6054",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-036",
+    "page_id": "2318442083",
+    "candidate_id": "PQ-R215-036-U004",
+    "quote_sha256": "087377dc6f62a5b94a8b973c2329ee21d8f04f9c20d3ef08c7a95441b4d64618",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-038",
+    "page_id": "350692131",
+    "candidate_id": "PQ-R215-038-U001",
+    "quote_sha256": "01b68af37a2205b920b764d9354e85a9d9fb6f2ff1992cba66188ae9a828fbbc",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-045",
+    "page_id": "350358878",
+    "candidate_id": "PQ-R215-045-U001",
+    "quote_sha256": "ebf7590dcd48d3362d7894b1654d9dfd2fa4abd2295633418a5ae8c9320fd4e8",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-050",
+    "page_id": "140772571",
+    "candidate_id": "PQ-R215-050-U001",
+    "quote_sha256": "4afea8bb05d04db3cef886af6bb8e4e45a8b28068aeb9ea59c9c94e204428bd6",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-051",
+    "page_id": "1968799978",
+    "candidate_id": "PQ-R215-051-U001",
+    "quote_sha256": "e3a8055af5cc9f9ac16d2612c476cf2eb4ed3f93b9a347614a2be8f332dcf88d",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-051",
+    "page_id": "1968799978",
+    "candidate_id": "PQ-R215-051-U002",
+    "quote_sha256": "280e640a39d3a46bc259f5174f4d496afcb4f02026de507becf298073d8f094d",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-056",
+    "page_id": "276147741",
+    "candidate_id": "PQ-R215-056-U001",
+    "quote_sha256": "e12a0722f13a633822b6b8fbce134a577fd7c9aa4387f776b95398e047ed007e",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-057",
+    "page_id": "2148915076",
+    "candidate_id": "PQ-R215-057-U001",
+    "quote_sha256": "42904023f8fc6bb669edd8929039f72be43c5db52af3e2a3a05caf84115f0edf",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-057",
+    "page_id": "2148915076",
+    "candidate_id": "PQ-R215-057-U002",
+    "quote_sha256": "0516fc34852cef88431d7c8a3803136a46d5ffedc9ed3a4cbef86360a39f5e6c",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-057",
+    "page_id": "2148915076",
+    "candidate_id": "PQ-R215-057-U003",
+    "quote_sha256": "48994aaba3fdb8fb1432f9506cba76a1072afcf4ce57aecda9593b962cbd5087",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-057",
+    "page_id": "2148915076",
+    "candidate_id": "PQ-R215-057-U004",
+    "quote_sha256": "8606344bfc225b8714ebf77c63cd48c7dcbcf6d5142753dcd5c220c288252097",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-057",
+    "page_id": "2148915076",
+    "candidate_id": "PQ-R215-057-U005",
+    "quote_sha256": "8fc632dcdc73029ad17887f82d488e97d5a34a045d8ff0c40bca9caddb8f2209",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-057",
+    "page_id": "2148915076",
+    "candidate_id": "PQ-R215-057-U006",
+    "quote_sha256": "8df7aa5b68ac411fbcdff6f17d951aa1f9763b48d089b6910e70bb862c1d862e",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-061",
+    "page_id": "2732414701",
+    "candidate_id": "PQ-R215-061-U001",
+    "quote_sha256": "67b8bd2a0e41435044bf4de3425330dd9aba61388e117bab5bdb14c339dac166",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-061",
+    "page_id": "2732414701",
+    "candidate_id": "PQ-R215-061-U002",
+    "quote_sha256": "d128d83a5ab69c830a6ddb4714be51e26fa790720c9e36bf2bbba8ef3c5f716f",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-061",
+    "page_id": "2732414701",
+    "candidate_id": "PQ-R215-061-U003",
+    "quote_sha256": "c6b890a6f13e68a7aa084e42404053e4c3a48ada2abf4fc4c371f220a208de0e",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-073",
+    "page_id": "2318627711",
+    "candidate_id": "PQ-R215-073-U001",
+    "quote_sha256": "c043d18e1cefbc0040ac93ce3e47f685f16f84ef0b663cd95e82875b68d5951f",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-073",
+    "page_id": "2318627711",
+    "candidate_id": "PQ-R215-073-U002",
+    "quote_sha256": "c043d18e1cefbc0040ac93ce3e47f685f16f84ef0b663cd95e82875b68d5951f",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-073",
+    "page_id": "2318627711",
+    "candidate_id": "PQ-R215-073-U003",
+    "quote_sha256": "c043d18e1cefbc0040ac93ce3e47f685f16f84ef0b663cd95e82875b68d5951f",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-073",
+    "page_id": "2318627711",
+    "candidate_id": "PQ-R215-073-U004",
+    "quote_sha256": "c043d18e1cefbc0040ac93ce3e47f685f16f84ef0b663cd95e82875b68d5951f",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-073",
+    "page_id": "2318627711",
+    "candidate_id": "PQ-R215-073-U005",
+    "quote_sha256": "f2ef628e366cad0a5aeb269adfa2a03c3b42fb515460897650ceb058a5105d20",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-077",
+    "page_id": "2318748375",
+    "candidate_id": "PQ-R215-077-U001",
+    "quote_sha256": "890307da4d0172e8b73f9d26961bcdc84dcc4e691136b51823a65aa87105f725",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-077",
+    "page_id": "2318748375",
+    "candidate_id": "PQ-R215-077-U002",
+    "quote_sha256": "ce22a9fc337c04948d60ecfc450cc1d03f7095f154aa64f17fff2110e2c68a21",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-077",
+    "page_id": "2318748375",
+    "candidate_id": "PQ-R215-077-U003",
+    "quote_sha256": "81355f6770c3799f8a2b5ec1f0d8b238454d37735f598aa02dc8e3f1a61dad03",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-077",
+    "page_id": "2318748375",
+    "candidate_id": "PQ-R215-077-U004",
+    "quote_sha256": "90d36bb206a0857800557cf7de5621186a49e5c3d5194dc861ae84d7a8e12ed3",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-079",
+    "page_id": "154018723",
+    "candidate_id": "PQ-R215-079-U001",
+    "quote_sha256": "239e6135083d9e309b3e49a6258d7189b45352072436385f2bdd4923c11713f7",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-082",
+    "page_id": "308481168",
+    "candidate_id": "PQ-R215-082-U001",
+    "quote_sha256": "5ee09a555b7af59b2bd9add648524cee7afc02f97b38720ab5f838e88f1188f6",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-091",
+    "page_id": "2147941031",
+    "candidate_id": "PQ-R215-091-U001",
+    "quote_sha256": "56fb5784e6320af2b5197d64bfd3421ddb515482e6e7dc124cd6dd72ec7a4d48",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-091",
+    "page_id": "2147941031",
+    "candidate_id": "PQ-R215-091-U002",
+    "quote_sha256": "aaa39ba646cf54ea199ce8329973c3fcc4919474a42bac4ab382200c000c38b5",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-091",
+    "page_id": "2147941031",
+    "candidate_id": "PQ-R215-091-U003",
+    "quote_sha256": "40ff04273967f4b9466277d2b6d19d2fb656bc3f3f0abd406bfe6a0d9bcc5fd0",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-091",
+    "page_id": "2147941031",
+    "candidate_id": "PQ-R215-091-U004",
+    "quote_sha256": "eb8c38c706dff810cb2ae2bd482d17c826918d772b75a91551bca76a302e45c2",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-094",
+    "page_id": "350271925",
+    "candidate_id": "PQ-R215-094-U001",
+    "quote_sha256": "3b71170917b51ad1485dc79ff6d4e9f03a5012c25ade6048b55bba9c099c6965",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-094",
+    "page_id": "350271925",
+    "candidate_id": "PQ-R215-094-U002",
+    "quote_sha256": "9464de7832e48ce22b700740130b08136d7047650d0c87e644c0276c5d0c5bac",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-094",
+    "page_id": "350271925",
+    "candidate_id": "PQ-R215-094-U003",
+    "quote_sha256": "b20623ed982181c27169725e254eec1336b482c20d0ceb561fc05c72b6abf469",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-094",
+    "page_id": "350271925",
+    "candidate_id": "PQ-R215-094-U004",
+    "quote_sha256": "700efd1c65e08d7f9c74a34fe1f8d12ac6072d407053b7c70df3e4613c444e43",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-102",
+    "page_id": "166646759",
+    "candidate_id": "PQ-R215-102-U001",
+    "quote_sha256": "f1f51bf77fc0d9ad185537baabdef4293eb3dc986c086f167c0393d582e682a1",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-113",
+    "page_id": "3235727260",
+    "candidate_id": "PQ-R215-113-U001",
+    "quote_sha256": "6062bcfb12480cf40c11c932a3527416a430c3db18228564829d2a2ed8637410",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-113",
+    "page_id": "3235727260",
+    "candidate_id": "PQ-R215-113-U002",
+    "quote_sha256": "ba1994a7c91e626aeed3b601a73cc5ae226179cdd7c474e610cddc4bbe8a1799",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-120",
+    "page_id": "162436007",
+    "candidate_id": "PQ-R215-120-U001",
+    "quote_sha256": "1f077436332a77ee1ae75fbd9beca3274ffbeb83e586e93d2c0bc47c30da552f",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-120",
+    "page_id": "162436007",
+    "candidate_id": "PQ-R215-120-U002",
+    "quote_sha256": "ee0123da2f02a31fff85a395b0b793c00956cab7049b3f699c7cb83af1f1d632",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-126",
+    "page_id": "147271424",
+    "candidate_id": "PQ-R215-126-U001",
+    "quote_sha256": "5c5f1d630eab63ba6fc230d70a198300f9f6cac41fe1cdf5189f35055e4746f7",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-126",
+    "page_id": "147271424",
+    "candidate_id": "PQ-R215-126-U002",
+    "quote_sha256": "b276c7b61912163e6bf522c62bf80ede10c0f1817d931ef00e87a1a53d23dc03",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-129",
+    "page_id": "1977424541",
+    "candidate_id": "PQ-R215-129-U001",
+    "quote_sha256": "2fc825c10bef5e79f9ccc6fff9312bc1cec2f68aa5525983f459512638cc7cbe",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-129",
+    "page_id": "1977424541",
+    "candidate_id": "PQ-R215-129-U002",
+    "quote_sha256": "30804f7816e971b091d1b8f5166669c26d38f432205e5dda24074982dc747a42",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-129",
+    "page_id": "1977424541",
+    "candidate_id": "PQ-R215-129-U003",
+    "quote_sha256": "c6eb70e7096dc91a181ebcc763386467c7e0c170c5b018cb3446145c3d34eb04",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-129",
+    "page_id": "1977424541",
+    "candidate_id": "PQ-R215-129-U004",
+    "quote_sha256": "5991936456f5207581f373ea092a09138cf0ec38da88b7317543db9ae8d0a885",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-129",
+    "page_id": "1977424541",
+    "candidate_id": "PQ-R215-129-U005",
+    "quote_sha256": "480a250537070c27184fe5948991ee78a3daa97a295493729f1ae07d051e6476",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-130",
+    "page_id": "1944334599",
+    "candidate_id": "PQ-R215-130-U001",
+    "quote_sha256": "59d0f85b0894bb0061dbba39e3f3a13d4ca7e71f3dd6c7947f1fde75cd31854a",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-130",
+    "page_id": "1944334599",
+    "candidate_id": "PQ-R215-130-U002",
+    "quote_sha256": "3ac78fa78ab5b33e87696ed28deef4e74b19c636d33310757aa6338c4942a23d",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-130",
+    "page_id": "1944334599",
+    "candidate_id": "PQ-R215-130-U003",
+    "quote_sha256": "1f9f160fc3fd5a483b73df39aa5115f1abab385329b76cb2b4b5d94069de5afc",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-130",
+    "page_id": "1944334599",
+    "candidate_id": "PQ-R215-130-U004",
+    "quote_sha256": "db2f9f3df9383a3065ae9f59047e6e3689ae6de027fa0363f62fc621fd6716a4",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-130",
+    "page_id": "1944334599",
+    "candidate_id": "PQ-R215-130-U005",
+    "quote_sha256": "3bac342185ae9632a94b59f2fbc1193b168ff498b90d4f870262196e457d64c4",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-133",
+    "page_id": "1615808583",
+    "candidate_id": "PQ-R215-133-U001",
+    "quote_sha256": "7b0233b43bec2e01d05c57882f7bee9842053f6483a67b1319edea93e5e3dbc2",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-133",
+    "page_id": "1615808583",
+    "candidate_id": "PQ-R215-133-U002",
+    "quote_sha256": "feb05c03f6d81c0fbeed7a610a159dfcf3a0530d87b5d8e013e059392ef464ae",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-133",
+    "page_id": "1615808583",
+    "candidate_id": "PQ-R215-133-U003",
+    "quote_sha256": "feb05c03f6d81c0fbeed7a610a159dfcf3a0530d87b5d8e013e059392ef464ae",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-133",
+    "page_id": "1615808583",
+    "candidate_id": "PQ-R215-133-U004",
+    "quote_sha256": "feb05c03f6d81c0fbeed7a610a159dfcf3a0530d87b5d8e013e059392ef464ae",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-133",
+    "page_id": "1615808583",
+    "candidate_id": "PQ-R215-133-U005",
+    "quote_sha256": "feb05c03f6d81c0fbeed7a610a159dfcf3a0530d87b5d8e013e059392ef464ae",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-133",
+    "page_id": "1615808583",
+    "candidate_id": "PQ-R215-133-U006",
+    "quote_sha256": "05e5dc5492800b175d04f9a8ccecc33c33197ef7d91d82d229e84cea3e8832bc",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-143",
+    "page_id": "3064221183",
+    "candidate_id": "PQ-R215-143-U001",
+    "quote_sha256": "d621a3b26e67fc884abc58c738ef266f277ecf6241ead1bb65e9c34105c9e771",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-143",
+    "page_id": "3064221183",
+    "candidate_id": "PQ-R215-143-U002",
+    "quote_sha256": "aea825d785266613a2499e8cddc814277e415f3736dca2c5b1636494ab596daa",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-143",
+    "page_id": "3064221183",
+    "candidate_id": "PQ-R215-143-U003",
+    "quote_sha256": "85edae8d3d17933e0c8090422176ee709626fc1c3d78ca796619dbcc0662d00b",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-143",
+    "page_id": "3064221183",
+    "candidate_id": "PQ-R215-143-U004",
+    "quote_sha256": "bedb8ef7abc8f8f723746dd0214f2b82d3c19b3aa803ef490f477373cebf5101",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-150",
+    "page_id": "101278867",
+    "candidate_id": "PQ-R215-150-U001",
+    "quote_sha256": "f071a7d0fc90492b823e5dd6f00eda03d8a568ab5d880baa01c262cbccf40dac",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-152",
+    "page_id": "162508271",
+    "candidate_id": "PQ-R215-152-U001",
+    "quote_sha256": "6e7e528a004ea2d336f179250829244170bd571c6c388e4aa259aa443d07c831",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-152",
+    "page_id": "162508271",
+    "candidate_id": "PQ-R215-152-U002",
+    "quote_sha256": "9b206ab1ef2e041a3a983fbc8859bf0fdb98b4f9d4276b664959dba3cdf9acc0",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U001",
+    "quote_sha256": "f466c016e0e898a7140cf9e80cd2ea3bca2bb810ff19c56ea126b074b016977e",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U002",
+    "quote_sha256": "018869cbaf33fd14d95bbe859f962d362a9d8bb0cd87162c921db87439c12a7d",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U003",
+    "quote_sha256": "ece2a3dedc110e37d75b9c8fe5a690e090838458dc3088452180a1a54302c213",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U004",
+    "quote_sha256": "a4c4e19a9943c81be20ac9bf0ec870b0f10fa7302be7d1c39aff670eb998f721",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U005",
+    "quote_sha256": "2e2dd3ac68ecd3a0ca6c5447e4545307316f02b073c3dfcf27a440128bae9817",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U006",
+    "quote_sha256": "225d8762ed2511a144783c28a1d7b118419a213b80eb498757cc4e085d5f2e08",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U007",
+    "quote_sha256": "5eba849b6880f6ffceb4bb65b931bdb6dd9e48d6171a24e7e81fb562ea01d7e2",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U008",
+    "quote_sha256": "75ff975545824fb5badb4558e042c3ce234b0f261cabb2e74aabda05342145a5",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-153",
+    "page_id": "897803910",
+    "candidate_id": "PQ-R215-153-U009",
+    "quote_sha256": "068ecc27c2fe2e038d750b5a68266b9140409f5154afd18d4871d56b66ffcf12",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-154",
+    "page_id": "161502287",
+    "candidate_id": "PQ-R215-154-U001",
+    "quote_sha256": "b381d57b9d195158944ecd00a5e1d5d2ca8eb0d95e5553240d274bcb80be6149",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-158",
+    "page_id": "101548354",
+    "candidate_id": "PQ-R215-158-U001",
+    "quote_sha256": "e77e1621cd886689cce2fe6f7da6c0cef96779e8266e0f6703b9d17b2ec1a20e",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-158",
+    "page_id": "101548354",
+    "candidate_id": "PQ-R215-158-U002",
+    "quote_sha256": "712ae98d89ffdbadb80d1435255da22847bf72afeca0ad6b4c08f06a3e762f1a",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-158",
+    "page_id": "101548354",
+    "candidate_id": "PQ-R215-158-U003",
+    "quote_sha256": "62d0cde9f798a9cbc9001dc7cbcc795a65b34317812cc201ced03fcce4f19ff8",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-166",
+    "page_id": "2288270259",
+    "candidate_id": "PQ-R215-166-U001",
+    "quote_sha256": "240e0d28834dacc68a64f325b7574c9d262f2a53d47c5b84a8989c9877b97560",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-166",
+    "page_id": "2288270259",
+    "candidate_id": "PQ-R215-166-U002",
+    "quote_sha256": "587f4a3940d0ebb6180f484706e64720a0a966925787c41e82b4499aadcba751",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-166",
+    "page_id": "2288270259",
+    "candidate_id": "PQ-R215-166-U003",
+    "quote_sha256": "587f4a3940d0ebb6180f484706e64720a0a966925787c41e82b4499aadcba751",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-166",
+    "page_id": "2288270259",
+    "candidate_id": "PQ-R215-166-U004",
+    "quote_sha256": "d2a44400497700843c3e452805d4ec676f5d97af959d86d04c00f7e27bde54b1",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-167",
+    "page_id": "165753396",
+    "candidate_id": "PQ-R215-167-U001",
+    "quote_sha256": "c032d9858342a281dc83fc0154f9d61b02ab9245c8e232c4a33770ad1ee1ab6c",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-167",
+    "page_id": "165753396",
+    "candidate_id": "PQ-R215-167-U002",
+    "quote_sha256": "155bbfd880e9f751d79d9d71b7397c031de5e2aaba2bf2f33d7d83e7e5b1b916",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-167",
+    "page_id": "165753396",
+    "candidate_id": "PQ-R215-167-U003",
+    "quote_sha256": "b983203fa11b369b76318ae2f711235837cf98f9262ff84ef2586ba8c31aefc1",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-174",
+    "page_id": "156850032",
+    "candidate_id": "PQ-R215-174-U001",
+    "quote_sha256": "a153dced11815d03b9c43b934dd5fdd444d46f04683479c9925d15e624f20dcf",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-176",
+    "page_id": "1971061126",
+    "candidate_id": "PQ-R215-176-U001",
+    "quote_sha256": "fd2611a39d51b065bb306119123d82088500d2708001da7f952ad487802c9feb",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-176",
+    "page_id": "1971061126",
+    "candidate_id": "PQ-R215-176-U002",
+    "quote_sha256": "dae0057829d2f70a37d138d30c7035fdb3d58e6edbec20a3ca838a7967cf22b6",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-176",
+    "page_id": "1971061126",
+    "candidate_id": "PQ-R215-176-U003",
+    "quote_sha256": "afa9ddd8ebcd9c396977689cf7a301419c220250317cb31acba8d9c1140fde8a",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-178",
+    "page_id": "2148928412",
+    "candidate_id": "PQ-R215-178-U001",
+    "quote_sha256": "6d563a927cde2ae9589bc4dc0270acee4864bac5d93a3f1c0f5f21ae3342fa29",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-178",
+    "page_id": "2148928412",
+    "candidate_id": "PQ-R215-178-U002",
+    "quote_sha256": "e840e7152bc5f164b0ee529c6c3de85f22b2e628e1e9fb7c877377af661a1deb",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-180",
+    "page_id": "350476461",
+    "candidate_id": "PQ-R215-180-U001",
+    "quote_sha256": "d35c2ff5487aa298946dc59282702e67be513b5b774720c849372d042fa44493",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-180",
+    "page_id": "350476461",
+    "candidate_id": "PQ-R215-180-U002",
+    "quote_sha256": "cd314d3e1957c0a10c7735b246aeeec6b8ab73c105e05990b5f6f22e4c01f81b",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-180",
+    "page_id": "350476461",
+    "candidate_id": "PQ-R215-180-U003",
+    "quote_sha256": "1a1a2843dbfbf88af941cfbb3f403c19d418ead3d657cfeb30e3d122d901fef8",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-181",
+    "page_id": "140288903",
+    "candidate_id": "PQ-R215-181-U001",
+    "quote_sha256": "8d024de4091cb5a6d1bc78934f8aa035621a1d951deaa15e2c4ce9566eb533c8",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-181",
+    "page_id": "140288903",
+    "candidate_id": "PQ-R215-181-U002",
+    "quote_sha256": "d18c47380ab36fc89f3302a7f56219979704705d4e432289d15f77d46562772c",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-190",
+    "page_id": "1467249532",
+    "candidate_id": "PQ-R215-190-U001",
+    "quote_sha256": "2c42f14b56fbd66f07645deb1fbb62893ee4c3d43dc8fee2c95f6f93da8f0b80",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-191",
+    "page_id": "2288718727",
+    "candidate_id": "PQ-R215-191-U001",
+    "quote_sha256": "f67692627364ff9ca67e532367bc5d68cc8fd50f83597810b1a1f39aa2ea1fa2",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-191",
+    "page_id": "2288718727",
+    "candidate_id": "PQ-R215-191-U002",
+    "quote_sha256": "9c4a09b01daca5163c70163364a94afe4f903d74ed0f9b3d99dc34da341378ea",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-191",
+    "page_id": "2288718727",
+    "candidate_id": "PQ-R215-191-U003",
+    "quote_sha256": "da93380ab99d3ed0056616f48cea26db0a780c224e9e8e3598f0ffd13e72cbc7",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-194",
+    "page_id": "155946413",
+    "candidate_id": "PQ-R215-194-U001",
+    "quote_sha256": "ddf3515a439f97f9f65255d935ee7a9a01930d355ab19b04dcaea0450bad1519",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-194",
+    "page_id": "155946413",
+    "candidate_id": "PQ-R215-194-U002",
+    "quote_sha256": "da74e415b50f1b132daeb9f8e0effd1e87e94c3fa56a5172ab56b068d5937f13",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-194",
+    "page_id": "155946413",
+    "candidate_id": "PQ-R215-194-U003",
+    "quote_sha256": "04b336deefc8400bfc5755d8380bc53a3b7092fc97156d28eeac4e9a66b20c7a",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-194",
+    "page_id": "155946413",
+    "candidate_id": "PQ-R215-194-U004",
+    "quote_sha256": "95dfe4749d0b311057b59da6b2096967f4481798bf678971d48937f92fc78838",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-198",
+    "page_id": "251011906",
+    "candidate_id": "PQ-R215-198-U001",
+    "quote_sha256": "ef954a8710f608defcbd2d4f35d12385be8c2f44fe8b48dd9d412180dc2e547c",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-199",
+    "page_id": "747681126",
+    "candidate_id": "PQ-R215-199-U001",
+    "quote_sha256": "6259320f86bec3319d3c4b4a504688e1156aada3cd277c35c4015a15bb71e30f",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-201",
+    "page_id": "3049765921",
+    "candidate_id": "PQ-R215-201-U001",
+    "quote_sha256": "2610b649c5b43396a1c55b44637c95fe5028b3bdd400a70b8ea1db95c383296d",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-201",
+    "page_id": "3049765921",
+    "candidate_id": "PQ-R215-201-U002",
+    "quote_sha256": "7e50df70bce6c7e4df0edf9a882adb8a447eb815baa96a65e8e63ca62ad6c284",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-202",
+    "page_id": "109847757",
+    "candidate_id": "PQ-R215-202-U001",
+    "quote_sha256": "45834d29c263177b9ca39ba90cb89a5fc627dee06b2ec057566db10d410dec0a",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-207",
+    "page_id": "150410048",
+    "candidate_id": "PQ-R215-207-U001",
+    "quote_sha256": "6fed577d1e1368d00c6e9f3b3ee7298c13de9e70ac559df7a912a8723740621e",
+    "source_start": 1987,
+    "source_end": 2071
+  },
+  {
+    "review_id": "PQ-R215-210",
+    "page_id": "2870422736",
+    "candidate_id": "PQ-R215-210-U001",
+    "quote_sha256": "0e2fd5b08f349da9f3ab33e836df89b39d639a98f8a72b9199db1f2fcf911def",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-215",
+    "page_id": "180163377",
+    "candidate_id": "PQ-R215-215-U001",
+    "quote_sha256": "4d23956009473ade3d46be0296cd913d3066abb01e8568cd25c779c045494c30",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-215",
+    "page_id": "180163377",
+    "candidate_id": "PQ-R215-215-U002",
+    "quote_sha256": "2327254968560b4d246b7eeedb2c38cd414907230fae5926d0ed87c1079083cc",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-215",
+    "page_id": "180163377",
+    "candidate_id": "PQ-R215-215-U003",
+    "quote_sha256": "461aaf0a1a8e9ad98ca446f3b748eaeb31dff9574cb000a37d2623ebc8ad4de8",
+    "source_start": null,
+    "source_end": null
+  },
+  {
+    "review_id": "PQ-R215-215",
+    "page_id": "180163377",
+    "candidate_id": "PQ-R215-215-U004",
+    "quote_sha256": "1ff8052ad74c8a3d901319898d23219fce64529418d592e8c5416bfb2fd08df8",
+    "source_start": null,
+    "source_end": null
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "date_local": "2026-10-26",
+  "timezone": "America/Chicago",
+  "reviewer": "Bode (user)",
+  "sample": "same frozen 215 annual ProQuest articles, 1900\u20132010",
+  "user_confirmed_personal_validation": true,
+  "user_statements": [
+    "By the way, it was me who validated them, not AI.",
+    "Not sure. Just continue while looking for it. If it's any annotation, it's mine"
+  ],
+  "saved_decision_file_located": false,
+  "search_checked": [
+    "TDM original human_passes folder (empty)",
+    "Other TDM review/annotation/response folders",
+    "Recall notebook widget state and checkpoint",
+    "Local repository and Downloads filenames"
+  ],
+  "interpretation": "The original validation is credited to the user on their confirmation. Earlier generated-reference provenance is preserved as historical evidence. The new source review is a separate pass. No agreement statistic is claimed without a recovered original decision file."
+}

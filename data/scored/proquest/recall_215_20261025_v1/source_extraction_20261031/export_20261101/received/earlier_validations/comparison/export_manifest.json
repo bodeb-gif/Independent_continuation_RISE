@@ -1,0 +1,10 @@
+{
+  "filename": "proquest_recall215_comparison_20261027.json",
+  "bytes": 1746284,
+  "sha256": "ab80f9dbf2a9e4062fd00d14331c749aa1da8c21bc5521684dac53fc875d04ce",
+  "source_prose_excluded": true,
+  "original_inputs_unchanged": true,
+  "comparator_sha256": "b9bd561aaaf440881c74f623b5479edf6593464730ead4706cd0b760fbf31c87",
+  "supplemental_candidates_pending": 0,
+  "export_ready": true
+}

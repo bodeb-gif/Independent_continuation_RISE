@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "articles": 215,
+  "candidate_checks": 640,
+  "additional_candidates": 120,
+  "profiles_reproduced": [
+    "original_reference",
+    "supported_reference_subset",
+    "expanded_supported_reference_exploratory"
+  ],
+  "all_point_metrics_and_intervals_identical": true,
+  "service_calls": 0,
+  "source_text_required": false
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "proquest-source-extraction-screen-receipt-v1",
+  "requested_date_local": "2026-10-31",
+  "receipt_type": "Aggregate screen transcription, not a byte-identical TDM export.",
+  "sampled_articles": 215,
+  "completed_articles": 215,
+  "counts": {
+    "definite_forecasts": 463,
+    "unclear_candidates": 135,
+    "zero_forecast_articles": 107,
+    "numeric_source_horizons": 135,
+    "repeated_source_spans_retained": 6
+  },
+  "audit": {
+    "passed": true,
+    "original_files_unchanged": 1866,
+    "all_saved_responses_and_source_spans_reproduced": true,
+    "service_calls_during_audit": 0
+  },
+  "method": "model_extraction",
+  "returned_models": [
+    "gpt-4o-2024-08-06"
+  ],
+  "prior_reference_labels_supplied": false,
+  "prior_pipeline_candidates_supplied": false,
+  "schema_repair_articles": 11,
+  "human_validation": "Separate existing validation credited to Bode; preserved.",
+  "full_source_files_exported": false,
+  "tdm_output_directory": "election_arm/data/scored/proquest/recall_215_20261025_v1/source_extraction_20261031",
+  "tdm_notebook": "election_arm/ProQuest_Recall_215_Source_Extraction_20261031.ipynb",
+  "new_recall_estimate_calculated": false
+}

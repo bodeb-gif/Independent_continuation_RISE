@@ -1,0 +1,14 @@
+{
+  "filename": "proquest_recall215_comparison_20261027.zip",
+  "bytes": 136106,
+  "sha256": "96d8c1b86b26f749febb4955e26c449f2a91f13896bfbc4187ba0a2d28b937df",
+  "files": 11,
+  "destination": "s3://pq-tdm-studio-results/tdm-ale-data/a5379/results/proquest_recall215_comparison_20261027.zip",
+  "submission_status": "AWS CLI upload succeeded",
+  "submitted_utc": "2026-10-27T16:45:21.204485+00:00",
+  "uploaded_object_roundtrip_sha256_verified": true,
+  "email_delivery_confirmed": false,
+  "source_prose_excluded": true,
+  "offline_reproduction_passed": true,
+  "receipt_type": "Transcribed from ProQuest upload and round-trip verification display"
+}

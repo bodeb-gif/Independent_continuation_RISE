@@ -1,0 +1,59 @@
+{
+  "schema": "proquest-two-validations-export-v1",
+  "original_validation_credit": "Bode",
+  "author_confirmed_personal_completion": true,
+  "separate_manual_decision_file_located": false,
+  "source_text_included": false,
+  "quotations_included": false,
+  "annotation_reason_prose_included": false,
+  "sample_size": 215,
+  "original_counts": {
+    "claims": 543,
+    "unclear_candidates": 50,
+    "unresolved_candidates": 47
+  },
+  "second_decision_counts": {
+    "supported": 323,
+    "unclear": 272,
+    "exclude": 45
+  },
+  "additional_candidates": 120,
+  "unclear_additional": 38,
+  "noncontrolled_labels_omitted": {
+    "scope": 6,
+    "change_type": 1,
+    "direction": 3,
+    "literal_direction": 1
+  },
+  "original_inputs_unchanged": true,
+  "files": {
+    "original_validation.json": {
+      "bytes": 464247,
+      "sha256": "490bce1ed74f7d2a037172dab4c5ca39d7bac4d694a42bae6cd1a1f2698a66cd"
+    },
+    "second_validation.json": {
+      "bytes": 418919,
+      "sha256": "59dc7ec75be1857157f9be3e41e68d4d8bb760a9961e66b923bc8fc1e7f9a7b8"
+    },
+    "original_validation.csv": {
+      "bytes": 125453,
+      "sha256": "584d4a1085fed8363af247262a2f2fe55372f0bc3da106ace1bf62588d862abf"
+    },
+    "second_validation.csv": {
+      "bytes": 66832,
+      "sha256": "b6a2338da66a39e08952a116c49efae6674b8299d397970db08cf69b83883aa6"
+    },
+    "proquest_recall215_comparison_20261027.zip": {
+      "bytes": 136106,
+      "sha256": "96d8c1b86b26f749febb4955e26c449f2a91f13896bfbc4187ba0a2d28b937df"
+    },
+    "input_hashes.json": {
+      "bytes": 47733,
+      "sha256": "fc910ca2ddc7557f668bac1595764fd6a20cf27f1e3d3a90b5c8f080ee477c05"
+    },
+    "README.txt": {
+      "bytes": 1955,
+      "sha256": "6e301605457c65ec89207ab1fda875862e1ff23473aee17237ccb333e503d33d"
+    }
+  }
+}

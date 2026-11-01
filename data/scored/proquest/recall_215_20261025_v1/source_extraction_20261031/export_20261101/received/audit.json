@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "articles": 215,
+  "counts": {
+    "definite_forecasts": 463,
+    "unclear_candidates": 135,
+    "zero_forecast_articles": 107,
+    "numeric_source_horizons": 135,
+    "repeated_source_spans_retained": 6
+  },
+  "original_files_unchanged": 1866,
+  "all_saved_responses_and_source_spans_reproduced": true,
+  "service_calls": 0,
+  "returned_models": [
+    "gpt-4o-2024-08-06"
+  ]
+}

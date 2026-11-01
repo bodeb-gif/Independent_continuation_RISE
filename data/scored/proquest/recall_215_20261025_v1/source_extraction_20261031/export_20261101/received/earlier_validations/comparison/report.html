@@ -1,0 +1,34 @@
+<!doctype html><meta charset="utf-8"><title>ProQuest recall comparison</title>
+<style>body{font:16px system-ui;max-width:1100px;margin:35px auto;padding:0 24px;color:#172b3a}table{border-collapse:collapse;width:100%;margin:24px 0}td,th{text-align:left;padding:14px;border-bottom:1px solid #dce1e5}small{color:#576776}li{margin:10px 0}.note{background:#f0f5f8;padding:16px;border-radius:8px}</style>
+<h1>4o-mini recall: 215-article comparison</h1><p>Original validation: Bode. October 27, 2026.</p>
+<p class="note">203 articles have both raw and retained output records. Twelve lack retained records and remain unknown. All reference sets use the same frozen 4o-mini outputs. Article text, quotations, and free-text annotation notes remain in ProQuest.</p>
+<h2>Detection recall</h2><table><tr><th>Reference set</th><th>Raw extraction</th><th>Retained pipeline</th></tr>
+<tr><td>Original whole-article inventory</td><td>340/532 = <b>63.9%</b><br><small>95% interval 59.2% to 68.6%</small></td><td>273/532 = <b>51.3%</b><br><small>95% interval 46.9% to 55.7%</small></td></tr>
+<tr><td>Supported reference subset</td><td>218/319 = <b>68.3%</b><br><small>95% interval 63.0% to 74.0%</small></td><td>185/319 = <b>58.0%</b><br><small>95% interval 51.7% to 63.7%</small></td></tr>
+<tr><td>Supported + distinct new forecasts (exploratory)</td><td>235/379 = <b>62.0%</b><br><small>95% interval 57.0% to 67.0%</small></td><td>189/379 = <b>49.9%</b><br><small>95% interval 44.2% to 55.1%</small></td></tr>
+</table><p>Intervals use 2,000 joint article resamples, seed 20261027. They describe article sampling and exclude annotation and matching uncertainty.</p>
+<h2>Supported interpretation recall</h2><p>Detection is separate from correctly recovered target, direction, scope, source-supported horizon and applicable conditions.</p>
+<table><tr><th>Reference set</th><th>Raw extraction</th><th>Retained pipeline</th></tr>
+<tr><td>Original whole-article inventory</td><td>91/532 = <b>17.1%</b><br><small>95% interval 13.1% to 21.1%</small></td><td>80/532 = <b>15.0%</b><br><small>95% interval 11.2% to 19.0%</small></td></tr>
+<tr><td>Supported reference subset</td><td>90/319 = <b>28.2%</b><br><small>95% interval 21.9% to 34.3%</small></td><td>79/319 = <b>24.8%</b><br><small>95% interval 18.8% to 30.8%</small></td></tr>
+<tr><td>Supported + distinct new forecasts (exploratory)</td><td>93/379 = <b>24.5%</b><br><small>95% interval 19.4% to 29.8%</small></td><td>80/379 = <b>21.1%</b><br><small>95% interval 16.1% to 26.2%</small></td></tr>
+</table><h2>Additional-candidate reconciliation</h2><pre>{
+  &quot;exclude_unclear&quot;: 28,
+  &quot;include_new&quot;: 61,
+  &quot;include_duplicate&quot;: 21,
+  &quot;exclude_new&quot;: 7,
+  &quot;include_unclear&quot;: 2,
+  &quot;exclude_duplicate&quot;: 1
+}</pre>
+<h2>Reference uncertainty</h2><p>272 prior candidate checks remain unresolved. The supported subset and expanded exploratory reference do not settle those cases. Changes across reference sets change the denominator; they do not change the original model outputs.</p>
+<p>Stage differences describe saved outputs, not a causal verification effect or press-wide retrieval recall. These are extraction measures, not accuracy against realized economic outcomes.</p>
+<h2>Methods and limitations</h2><ul>
+<li>The supported subset conditions on a reference-exposed source review; changing its denominator does not change model performance.</li>
+<li>Unresolved annotations remain explicit. Supported-subset recall is not an adjudicated full-reference recall estimate.</li>
+<li>Supplemental candidates are reconciled with source evidence and one-to-one matching. The expanded supported reference is exploratory, not a blinded gold reference.</li>
+<li>Additional-candidate reconciliation sees the original pipeline candidates. Its inclusion and identity judgments are not independent of baseline exposure.</li>
+<li>Record presence does not establish successful processing; missing retained records are unknown, not zero predictions.</li>
+<li>Ambiguous assignments remain uncertain; upper detection counts use maximum-cardinality one-to-one matching.</li>
+<li>Article bootstrap intervals exclude annotation and matching uncertainty. No realized economic outcomes enter this comparison.</li>
+<li>The same matching model family contributes source-reference and identity judgments; correlated errors remain possible.</li>
+</ul><p>Use reproduce_export.py to reproduce every exported point estimate and interval without credentials, source text or service calls.</p>

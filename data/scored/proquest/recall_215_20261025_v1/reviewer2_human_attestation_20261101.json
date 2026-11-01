@@ -1,0 +1,25 @@
+{
+  "schema": "proquest-recall215-author-attestation-v1",
+  "date_local": "2026-11-01",
+  "timezone": "America/Chicago",
+  "provenance": "Author confirmation in conversation",
+  "statement": "No the latest export pass was another reviewer, not a model.",
+  "current_interpretation": "The author confirms that the latest exported 215-article recall pass was completed by another human reviewer. Together with the author's previously confirmed original review, this documents two human reviewers for recall on the same frozen 215-article sample.",
+  "reviewer_count": 2,
+  "reviewer_type": "human",
+  "first_reviewer": "Bode (author; prior personal-completion confirmation)",
+  "second_reviewer": "Another human reviewer; name not supplied",
+  "sampled_articles": 215,
+  "sample_years": [1900, 2010],
+  "latest_export": {
+    "filename": "proquest_recall215_saved_results_20261101.zip",
+    "sha256": "66127841e6cb80e9f18f5dae0098887a976eacde79d1c05cd47a4348070dc2ac",
+    "definite_forecasts": 463,
+    "uncertain_candidates": 135
+  },
+  "earlier_original_review_attestation": "second_review_20261026/original_review_attestation_20261026.json",
+  "precision_review_attestation": "../reviewer2_300_v1/human_review_attestation_20261022.json",
+  "scope": "Reviewer provenance correction. Does not establish reviewer independence, blinding, lack of AI assistance, adjudication, agreement statistics, or new recall estimates. Does not establish that the same two individuals performed the precision and recall reviews.",
+  "historical_metadata": "The returned package contains model-extraction metadata. It is retained unchanged as historical artifact evidence; the author's confirmation supplements the record and supersedes the assistant's attribution of the latest review solely to a model. The metadata discrepancy has not been independently reconciled.",
+  "preservation": "The original ZIP, unpacked exported files, source exports, labels, hashes, and prior attestations remain unchanged. No review or analysis was rerun."
+}

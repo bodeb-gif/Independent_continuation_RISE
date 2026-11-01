@@ -1,0 +1,52 @@
+{
+  "schema": "proquest-recall215-package-v1",
+  "files": {
+    "proquest_recall215_comparison_20261027.json": {
+      "bytes": 1746284,
+      "sha256": "ab80f9dbf2a9e4062fd00d14331c749aa1da8c21bc5521684dac53fc875d04ce"
+    },
+    "report.html": {
+      "bytes": 4546,
+      "sha256": "29ba4a3676ecdbc02fbf0c398acfcc3358a0538cba5a69c0a5148dc50f1312b5"
+    },
+    "recall_metrics.csv": {
+      "bytes": 2924,
+      "sha256": "e7f7e880fc09a5dbf6599c1b947c4da6a6b1288a21e6ef021c7ab58e20532592"
+    },
+    "reference_checks.csv": {
+      "bytes": 66060,
+      "sha256": "7f30d2823e3285d5022c23f8b88db32338280ae2ed47ea70a06918985f24af4c"
+    },
+    "forecast_matches.csv": {
+      "bytes": 187149,
+      "sha256": "37cbc2ea0ba1727b93225f5886c78c33394c89cbf9c8e957b6ec61ae304da7cd"
+    },
+    "additional_candidates.csv": {
+      "bytes": 6934,
+      "sha256": "94ba7525955837587b75417c0f6807f0ed308dba609bf2a5b346e9001342f553"
+    },
+    "reproduce_export.py": {
+      "bytes": 9247,
+      "sha256": "d5c47d8448ffe2f0e60598ce9d76aa57ac80c9d3bd9d019a2e03fdc180142ed9"
+    },
+    "portable_reproduction_audit.json": {
+      "bytes": 346,
+      "sha256": "74084a2711ab2a9cfbc975473184cce30f3a6a1c0dd5b864a46d91c5466edd36"
+    },
+    "export_manifest.json": {
+      "bytes": 389,
+      "sha256": "367b3f0ec6e599c05e59c005d291d633deb39eba270157193d9ae703d220eeb4"
+    },
+    "README.txt": {
+      "bytes": 2745,
+      "sha256": "2fa7247366228a8d97babc37528f345c007a0e82149c182ccc64767368b4f9c2"
+    }
+  },
+  "source_article_text_included": false,
+  "quotations_included": false,
+  "annotation_reason_prose_included": false,
+  "offline_reproduction_passed": true,
+  "articles": 215,
+  "candidate_checks": 640,
+  "additional_candidates": 120
+}

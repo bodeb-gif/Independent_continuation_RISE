@@ -1,0 +1,39 @@
+{
+  "schema": "proquest-recall215-returned-export-receipt-v1",
+  "imported_utc": "2026-11-01T16:46:15.224830+00:00",
+  "source_path": "/Users/bodebosell/Downloads/proquest_recall215_saved_results_20261101.zip",
+  "filename": "proquest_recall215_saved_results_20261101.zip",
+  "bytes": 342794,
+  "sha256": "66127841e6cb80e9f18f5dae0098887a976eacde79d1c05cd47a4348070dc2ac",
+  "matches_submitted_archive": true,
+  "all_three_archive_manifests_verified": true,
+  "archives": [
+    {
+      "manifest": "bundle_manifest.json",
+      "files": 11,
+      "archive_sha256": "66127841e6cb80e9f18f5dae0098887a976eacde79d1c05cd47a4348070dc2ac"
+    },
+    {
+      "manifest": "bundle_manifest.json",
+      "files": 8,
+      "archive_sha256": "4e9540215530c6bdb02e7b4b90ff0417874eea5038b7c83c6f29365a8a507a8f"
+    },
+    {
+      "manifest": "package_manifest.json",
+      "files": 11,
+      "archive_sha256": "96d8c1b86b26f749febb4955e26c449f2a91f13896bfbc4187ba0a2d28b937df"
+    }
+  ],
+  "sample_identity_hash_matches": true,
+  "articles": 215,
+  "definite_forecasts": 463,
+  "uncertain_candidates": 135,
+  "zero_forecast_articles": 107,
+  "original_reference_candidates": 640,
+  "second_review_checks": 640,
+  "newest_pass_method": "model_extraction",
+  "source_prose_included": false,
+  "original_source_exports_changed": false,
+  "attachment_code_executed": false,
+  "unpacked_directory": "data/scored/proquest/recall_215_20261025_v1/source_extraction_20261031/export_20261101/received"
+}

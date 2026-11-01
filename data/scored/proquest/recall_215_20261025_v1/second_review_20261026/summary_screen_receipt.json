@@ -1,0 +1,63 @@
+{
+  "receipt_type": "Source-free aggregate transcription from the completed TDM view and offline audit; not a byte-identical export of canonical TDM files.",
+  "date_local": "2026-10-26",
+  "timezone": "America/Chicago",
+  "status": "complete",
+  "articles_requested": 215,
+  "articles_reviewed": 215,
+  "candidate_checks": 640,
+  "candidate_decisions": {
+    "supported": 323,
+    "exclude": 45,
+    "unclear": 272
+  },
+  "decisions_by_reference_group": {
+    "claims": {
+      "supported": 323,
+      "exclude": 41,
+      "unclear": 179
+    },
+    "unclear_candidates": {
+      "exclude": 4,
+      "unclear": 46
+    },
+    "unresolved_candidates": {
+      "unclear": 47
+    }
+  },
+  "additional_forecast_candidates": 120,
+  "additional_unclear_candidates": 38,
+  "unresolved_issues": {
+    "unanchored_evidence": 40,
+    "overall_and_field_decision_conflict": 169,
+    "missing_or_conflicting_candidate_decision": 17,
+    "incomplete_corrected_interpretation": 1
+  },
+  "audit": {
+    "passed": true,
+    "unchanged_original_source_and_reference_files": 217,
+    "original_study_frozen_files_reproduced": 947,
+    "original_study_source_spans_verified": 543,
+    "original_study_metrics_reproduced_exactly": true,
+    "saved_review_source_anchors_verified": true,
+    "reviewer_identity_boilerplate_in_validation_notes": 0
+  },
+  "original_validation": {
+    "reviewer": "Bode (user)",
+    "personally_completed_confirmed_by_user": true,
+    "separate_original_response_file_located": false
+  },
+  "methods": {
+    "reference_exposure": true,
+    "blinded_inventory": false,
+    "inter_rater_statistic_claimed": false,
+    "source_exports_and_original_annotations_preserved": true
+  },
+  "tdm": {
+    "directory": "election_arm/data/scored/proquest/recall_215_20261025_v1/second_review_20261026/",
+    "viewer": "election_arm/ProQuest_Recall_215_Second_Review.ipynb",
+    "offline_auditor": "audit_saved_reviews.py",
+    "frozen_result_hashes": "review_freeze.json"
+  },
+  "local_artifacts": "Source-free receipt, completion screenshot, test logs, and unexecuted viewer template. Full text and detailed annotations remain in TDM."
+}

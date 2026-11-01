@@ -1,0 +1,116 @@
+{
+  "receipt_type": "screen transcription of source-free TDM aggregates; not a byte-identical export of the canonical summary",
+  "task_date_local": "2026-10-25",
+  "timezone": "America/Chicago",
+  "corpus": "annual ProQuest economy articles, 1900\u20132010; LOC, crisis-window and modern exports excluded",
+  "sampling": {
+    "design": "SRS without replacement from sorted unique article IDs",
+    "seed": 20261025,
+    "frame_articles": 156436,
+    "sampled_articles": 215,
+    "source_characters": 1287308
+  },
+  "provenance": {
+    "operator": "Codex",
+    "reference_and_matcher_model": "gpt-4o-2024-08-06",
+    "baseline": "original documented GPT-4o-mini raw and retained annual pipeline outputs",
+    "review_type": "machine_assisted_draft",
+    "human_decisions_entered": 0,
+    "human_review_status": "pending",
+    "reference_frozen_before_original_predictions_loaded": true
+  },
+  "reference": {
+    "anchored_draft_forecasts": 543,
+    "zero_forecast_articles": 57,
+    "unresolved_source_candidates": 47,
+    "unclear_boundary_candidates": 50
+  },
+  "paired_common_coverage": {
+    "articles": 203,
+    "reference_forecasts": 532,
+    "verified": {
+      "matched": 273,
+      "detection_recall": 0.5131578947368421,
+      "detection_ci95_percent_rounded": [
+        46.61,
+        55.7
+      ],
+      "supported_interpretations": 80,
+      "interpretation_recall": 0.15037593984962405,
+      "interpretation_ci95_percent_rounded": [
+        11.26,
+        19.23
+      ]
+    },
+    "raw": {
+      "matched": 340,
+      "detection_recall": 0.6390977443609023,
+      "detection_ci95_percent_rounded": [
+        59.01,
+        68.67
+      ],
+      "supported_interpretations": 91,
+      "interpretation_recall": 0.17105263157894737,
+      "interpretation_ci95_percent_rounded": [
+        13.1,
+        21.35
+      ]
+    }
+  },
+  "all_record_available_coverage": {
+    "raw": {
+      "articles": 215,
+      "reference_forecasts": 543,
+      "matched": 349,
+      "empty_record_only_articles": 64
+    },
+    "verified": {
+      "articles": 203,
+      "reference_forecasts": 532,
+      "matched": 273,
+      "missing_article_records": 12,
+      "reference_forecasts_in_missing_articles": 11,
+      "empty_record_only_articles": 64
+    }
+  },
+  "interpretation_rule": "Target, direction, scope and source-supported horizon must all be correct. A condition must be correct when it applies; only explicit reference conditional_on=na waives that check. Missing/unclear reference conditions do not waive it. This does not establish outcome-benchmark eligibility.",
+  "rule_correction": {
+    "made_after_field_counts_inspected": true,
+    "reason": "Initial all-five coverage penalized unconditional forecasts with unavailable condition labels. Applicability was corrected and the original diagnostic preserved.",
+    "original_all_five_correct_each_stage": 25,
+    "original_all_five_recall": 0.046992481203007516,
+    "canonical_audit_file": "metric_rule_correction.json"
+  },
+  "uncertainty": {
+    "bootstrap_unit": "article",
+    "replicates": 2000,
+    "seed": 20261025,
+    "ci_receipt_rounding": "two decimal places in percentage units",
+    "annotation_uncertainty_included": false,
+    "ambiguous_candidate_assignments": "retained as uncertainty; upper bounds use maximum-cardinality one-to-one matching"
+  },
+  "reproduction": {
+    "passed": true,
+    "frozen_files": 947,
+    "articles_verified": 215,
+    "source_spans_verified": 543,
+    "all_point_metrics_and_intervals_identical": true,
+    "new_model_calls": 0,
+    "credentials_required": false,
+    "canonical_tdm_summary_sha256": "a507852c2f91a209e7a94c6d5fb2680f4d716a1c0b510873dec8fa7fce3453d2"
+  },
+  "limitations": [
+    "Provisional model-reference recall; human validation remains pending.",
+    "GPT-4o supplies both reference and matching, so correlated errors and missed reference forecasts remain possible.",
+    "Estimates describe observed saved output, not confirmed successful processing or a causal verification effect.",
+    "Twelve sampled articles lack retained-stage records; headline comparisons use common coverage.",
+    "Unmatched pipeline candidates are not automatically false positives.",
+    "Full article text, quotations, annotations and canonical outputs remain in TDM."
+  ],
+  "tdm": {
+    "folder": "election_arm/data/scored/proquest/recall_215_20261025_v1/",
+    "working_notebook": "ProQuest_Recall_215_20261025.ipynb",
+    "human_notebook": "ProQuest_Recall_215_Human_Review.ipynb",
+    "reproducer": "reproduce_saved_results.py"
+  }
+}

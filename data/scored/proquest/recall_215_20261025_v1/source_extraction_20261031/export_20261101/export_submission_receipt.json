@@ -1,0 +1,19 @@
+{
+  "receipt_type": "Aggregate metadata transcribed from the ProQuest upload and checksum verification display; not a byte-identical export of the canonical receipt",
+  "filename": "proquest_recall215_saved_results_20261101.zip",
+  "bytes": 342794,
+  "sha256": "66127841e6cb80e9f18f5dae0098887a976eacde79d1c05cd47a4348070dc2ac",
+  "files": 11,
+  "articles": 215,
+  "definite_forecasts": 463,
+  "uncertain_candidates": 135,
+  "source_prose_excluded": true,
+  "original_inputs_unchanged": true,
+  "submission_status": "upload succeeded",
+  "destination": "s3://pq-tdm-studio-results/tdm-ale-data/a5379/results/proquest_recall215_saved_results_20261101.zip",
+  "submitted_utc": "2026-11-01T16:43:40.650435+00:00",
+  "uploaded_object_roundtrip_sha256_verified": true,
+  "email_delivery_confirmed": false,
+  "local_zip_downloaded": false,
+  "proof_screenshot": "export_submission.jpg"
+}

@@ -1,0 +1,122 @@
+{
+  "receipt_type": "Source-free screen transcription of canonical TDM comparison and verified export submission; not a byte-identical export of the full case dataset.",
+  "date_local": "2026-10-27",
+  "timezone": "America/Chicago",
+  "sampled_articles": 215,
+  "paired_articles": 203,
+  "missing_retained_stage_articles": 12,
+  "baseline": "Frozen original GPT-4o-mini raw and retained annual outputs, 1900-2010",
+  "reference_sets": {
+    "original_reference": {
+      "denominator": 532,
+      "raw_detected": 340,
+      "verified_detected": 273,
+      "raw_supported_interpretations": 91,
+      "verified_supported_interpretations": 80,
+      "raw_detection_ci95_percent_rounded": [
+        59.17,
+        68.56
+      ],
+      "verified_detection_ci95_percent_rounded": [
+        46.86,
+        55.73
+      ],
+      "raw_detection_recall": 0.6390977443609023,
+      "verified_detection_recall": 0.5131578947368421
+    },
+    "supported_reference_subset": {
+      "denominator": 319,
+      "raw_detected": 218,
+      "verified_detected": 185,
+      "raw_supported_interpretations": 90,
+      "verified_supported_interpretations": 79,
+      "raw_detection_ci95_percent_rounded": [
+        62.96,
+        73.96
+      ],
+      "verified_detection_ci95_percent_rounded": [
+        51.72,
+        63.74
+      ],
+      "raw_detection_recall": 0.6833855799373041,
+      "verified_detection_recall": 0.5799373040752351
+    },
+    "expanded_supported_reference_exploratory": {
+      "denominator": 379,
+      "raw_detected": 235,
+      "verified_detected": 189,
+      "raw_supported_interpretations": 93,
+      "verified_supported_interpretations": 80,
+      "raw_detection_ci95_percent_rounded": [
+        56.96,
+        66.98
+      ],
+      "verified_detection_ci95_percent_rounded": [
+        44.21,
+        55.14
+      ],
+      "raw_detection_recall": 0.6200527704485488,
+      "verified_detection_recall": 0.49868073878627966
+    }
+  },
+  "bootstrap": {
+    "unit": "article",
+    "replicates": 2000,
+    "seed": 20261027,
+    "interval_receipt_rounding": "two decimal places in percentage units",
+    "annotation_and_matching_uncertainty_included": false
+  },
+  "prior_candidate_checks": {
+    "supported": 323,
+    "excluded": 45,
+    "unresolved": 272
+  },
+  "additional_reconciliation": {
+    "include_new": 61,
+    "include_duplicate": 21,
+    "include_unclear": 2,
+    "exclude_new": 7,
+    "exclude_duplicate": 1,
+    "exclude_unclear": 28
+  },
+  "additional_new_candidate_coverage": {
+    "raw": {
+      "assessable": 61,
+      "detected": 17
+    },
+    "verified": {
+      "assessable": 60,
+      "detected": 4,
+      "missing_stage_records": 1
+    }
+  },
+  "original_validation": "Credited to Bode on his confirmation of personal completion.",
+  "limitations": [
+    "Supported-subset and expanded estimates condition on reference review and membership; changing the denominator does not change the model outputs.",
+    "Expanded results are exploratory and do not adjudicate the 272 unresolved prior checks.",
+    "Supplemental identity reconciliation was exposed to original pipeline candidates and is not a blinded gold standard.",
+    "Stage differences describe saved outputs, not causal verification effects or press-wide retrieval recall.",
+    "Article text, quotations and free-text annotation notes remain in ProQuest."
+  ],
+  "export": {
+    "filename": "proquest_recall215_comparison_20261027.zip",
+    "bytes": 136106,
+    "sha256": "96d8c1b86b26f749febb4955e26c449f2a91f13896bfbc4187ba0a2d28b937df",
+    "files": 11,
+    "destination": "s3://pq-tdm-studio-results/tdm-ale-data/a5379/results/proquest_recall215_comparison_20261027.zip",
+    "submission_status": "AWS CLI upload succeeded",
+    "submitted_utc": "2026-10-27T16:45:21.204485+00:00",
+    "uploaded_object_roundtrip_sha256_verified": true,
+    "email_delivery_confirmed": false,
+    "source_prose_excluded": true,
+    "offline_reproduction_passed": true
+  },
+  "tests": {
+    "main_suites": 163,
+    "focused_comparison_tests": 12,
+    "total": 175,
+    "passed": true
+  },
+  "tdm_directory": "election_arm/data/scored/proquest/recall_215_20261025_v1/compare_4omini_20261027/",
+  "documentation": "https://about.proquest.com/globalassets/proquest/files/toolkits/tdm-quick-guide-2022-nov.pdf"
+}
