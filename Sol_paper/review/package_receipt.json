@@ -1,0 +1,9 @@
+{
+  "zip_integrity": "passed",
+  "private_files_excluded": true,
+  "standalone_latex_compile": "passed",
+  "pdf_text_matches": true,
+  "pages": 16,
+  "manuscript_words": 5000,
+  "members": 19
+}

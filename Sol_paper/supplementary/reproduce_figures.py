@@ -1,0 +1,72 @@
+"""Recreate manuscript figures and check candidate counts from source-free tables.
+
+Requires numpy and matplotlib. Saved uncertainty intervals are plotted, not refitted.
+"""
+from pathlib import Path
+import csv
+import os
+from collections import Counter
+HERE = Path(__file__).resolve().parent
+OUT = HERE / "reproduced_figures"
+OUT.mkdir(exist_ok=True)
+os.environ.setdefault("MPLCONFIGDIR", str(OUT / "mplconfig"))
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+
+def rows(name):
+    with (HERE / name).open(newline="") as f:
+        return list(csv.DictReader(f))
+
+cases = rows("verification_cases_anonymous.csv")
+assert len(cases) == 250
+assert len({r["article_cluster"] for r in cases}) == 249
+assert sum(int(r["keep"]) for r in cases) == 214
+assert sum(r["reviewer1"] == r["reviewer2"] for r in cases) == 233
+effects = rows("verification_effects.csv")
+displayed = [next(r for r in effects if r["scenario"] == k)
+             for k in ["reviewer1_unclear_false", "reviewer2"]]
+for i, e in enumerate(displayed, 1):
+    accepted = [r for r in cases if r[f"reviewer{i}"] == "include"]
+    assert len(accepted) == int(e["valid_before"])
+    assert sum(int(r["keep"]) for r in accepted) == int(e["valid_after"])
+    assert len(accepted) - sum(int(r["keep"]) for r in accepted) == int(e["valid_lost"])
+bands = rows("employment_bands.csv")
+labor = rows("labor_targets.csv")
+
+plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10.5,
+                     "axes.spines.top": False, "axes.spines.right": False,
+                     "pdf.fonttype": 42})
+fig, axes = plt.subplots(1, 2, figsize=(6.5, 2.9), layout="constrained")
+y = np.array([1, 0])
+axes[0].scatter([100 * float(r["precision_before"]) for r in displayed], y, color="#557587", marker="o", label="Before", zorder=3)
+axes[0].scatter([100 * float(r["precision_after"]) for r in displayed], y, color="#15384d", marker="s", label="After", zorder=3)
+for r, yi in zip(displayed, y):
+    axes[0].plot([100 * float(r["precision_before"]), 100 * float(r["precision_after"])], [yi, yi], color="#a6b9c3")
+axes[0].set(yticks=y, yticklabels=["Reviewer 1", "Reviewer 2"], xlabel="Candidate precision (%)", xlim=(60, 85), ylim=(-.6, 1.6))
+axes[0].legend(frameon=False, loc="lower right")
+for r, yi in zip(displayed, y):
+    x = 100 * float(r["precision_gain"])
+    lo, hi = 100 * float(r["precision_gain_low"]), 100 * float(r["precision_gain_high"])
+    axes[1].errorbar(x, yi, xerr=[[x - lo], [hi - x]], fmt="o", color="#15384d", capsize=3)
+axes[1].axvline(0, color="gray", linewidth=.7)
+axes[1].set(yticks=y, yticklabels=[], xlabel="Precision gain (percentage points)", xlim=(-.5, 13), ylim=(-.6, 1.6))
+fig.savefig(OUT / "verification.pdf")
+plt.close(fig)
+fig, axes = plt.subplots(1, 2, figsize=(6.5, 3.2), layout="constrained")
+x = np.arange(3)
+axes[0].bar(x - .18, [100 * float(r["hit_rate"]) for r in bands], .36, color="#15384d", label="Extracted forecasts")
+axes[0].bar(x + .18, [100 * float(r["fixed_baseline"]) for r in bands], .36, color="#b8c7cc", edgecolor="#557587", hatch="//", label="Always improve")
+axes[0].set(xticks=x, xticklabels=["Original", "Duration\nscaled", "Sign only"], ylabel="Article-weighted accuracy (%)", ylim=(0, 70))
+axes[0].legend(frameon=False, fontsize=9, loc="upper left")
+for r, yi in zip(labor, [1, 0]):
+    d = 100 * float(r["gap_vs_fixed"])
+    lo, hi = 100 * float(r["low"]), 100 * float(r["high"])
+    axes[1].errorbar(d, yi, xerr=[[d - lo], [hi - d]], fmt="o", color="#15384d", capsize=3)
+axes[1].axvline(0, color="gray", linewidth=.7)
+axes[1].set(yticks=[1, 0], yticklabels=["Unemployment", "Payroll"], xlabel="Gap versus always improve (pp)", xlim=(-40, 35), ylim=(-.7, 1.7))
+fig.savefig(OUT / "measurement.pdf")
+plt.close(fig)
+
+print("Precision counts verified; both figures reproduced from saved estimates.")

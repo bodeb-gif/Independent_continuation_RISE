@@ -1,0 +1,295 @@
+\pdfminorversion=4
+\pdfobjcompresslevel=0
+\documentclass[pdflatex,sn-basic]{sn-jnl}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,booktabs,tabularx,array,amsmath,amssymb,xurl,microtype,placeins}
+\setcitestyle{authoryear,round,semicolon,aysep={ },yysep={,}}
+\hypersetup{pdfauthor={},pdfsubject={Anonymous research manuscript}}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\graphicspath{{figures/}}
+\newcommand{\solnote}[1]{\par\smallskip{\footnotesize\textit{Notes:} #1\par}}
+\begin{document}
+\title[Validating newspaper forecasts]{Validating newspaper forecasts: Selective verification and the economic consequences of measurement choices}
+\author{Anonymous manuscript}
+\abstract{Economic forecasts extracted from newspapers can expand the historical record of expectations, but their evaluation depends on both source interpretation and outcome definition. We audit annual ProQuest exports for 1900--2010, containing 274,070 retained candidates and 175,855 deterministically scorable claims. Two human reviewers assess the same 250 historical candidates. An additional verification pass increases candidate precision from 70.8\% to 77.6\% against the first reviewer and from 68.4\% to 76.6\% against the second, while removing 11 and 7 human-accepted forecasts, respectively. Agreement on horizon and geographic scope does not consistently improve because surviving annotations are unchanged. An archived whole-article comparison further illustrates why accepted-candidate retention cannot substitute for source-level recall. On the same 9,260 employment claims, changing the tolerance band raises measured accuracy from 34.2\% to 57.6\%, while changing the economic target reverses the baseline-relative point estimate; the latter comparisons have intervals spanning zero. Under the saved scoring contract, price and market forecasts underperform matched fixed-direction baselines, with the price deficit more decisive. The contribution is an empirical audit of an implemented pipeline, showing which conclusions survive validation and which remain conditional on measurement choices. It establishes neither a new validation algorithm nor universal newspaper forecasting performance.}
+\keywords{economic expectations, newspaper archives, measurement validity, human validation, forecast evaluation, text as data}
+\maketitle
+
+\section{Introduction}
+Economic expectations are often expressed outside formal forecasting surveys. A newspaper may report an employer's hiring outlook, a banker's prediction of recovery, or an analyst's view of prices. Such material offers a historical record of what observers expected while events were unfolding. Its value depends on preserving the proposition actually expressed: the economic quantity, direction, geographic scope, timing, and relevant conditions. A statement about slower growth does not necessarily predict falling output, and stronger employment need not imply a lower unemployment rate.
+
+The empirical question in this paper is how much an implemented extraction-and-verification pipeline establishes about those propositions. We study annual exports from selected ProQuest newspapers for 1900--2010. The pipeline produces structured candidates, filters them, and maps eligible labels to deterministic economic outcomes. Its outputs permit numerical forecast evaluation at a scale that would be difficult to obtain by manual reading alone. They also permit a direct audit of the selection and interpretation decisions on which that evaluation depends.
+
+The problem is documented within this pipeline. Among 250 previously retained historical candidates, two human reviewers accept 177 and 171, respectively, with one additional unclear decision for the first reviewer. An extra automated filter improves inclusion precision against both references. Yet agreement about horizons and scope remains much weaker than agreement about topic and direction. In a separate economic exercise, changing the outcome definition on fixed employment observations changes both the hit rate and the advantage over a simple comparator. The object of inference is this implemented pipeline and its recovered corpus.
+
+Historical business-press analysis already has important precedents. \citet{mathy2017} study contemporaneous economic expectations during the Great Depression. Text-as-data research provides a broad methodological foundation \citep{gentzkow2019}, and application-specific validation is a long-standing requirement of automated content analysis \citep{grimmer2013}. Our contribution is therefore narrower than discovering that text requires validation. We connect three measurable stages of one historical application: candidate selection, preservation of economic meaning, and evaluation against a matched outcome and comparator. Keeping the stages linked reveals what changes when a filter removes candidates and what remains unchanged.
+
+The distinction matters for two audiences. Researchers constructing expectations measures need to know whether a procedure improves the composition of their data or repairs its annotations. Researchers evaluating historical forecasting need to know whether a performance comparison concerns the variable the source predicted. A high hit rate can arise under an outcome definition that is easy for a constant forecast to predict. A lower hit rate can accompany a better relative comparison. Neither observation alone determines whether a source was interpreted correctly.
+
+We organize the evidence around three questions. First, how does an additional verification pass change precision and accepted-candidate retention in the already reviewed sample? Second, does that selection change improve agreement on substantive annotations, and what does the separate article-level evidence establish about omissions? Third, how sensitive are economic performance comparisons to outcome definitions, comparator choice, and temporal uncertainty? These questions identify distinct estimands. They do not treat inclusion, completeness, agreement, and economic correctness as interchangeable measures of a single latent accuracy.
+
+The main result is selective enrichment. Historical precision rises by approximately seven to eight percentage points, but the same pass discards forecasts accepted by each reviewer. The second result is limited annotation improvement: an inclusion filter changes which claims survive but does not edit their attributes. The economic application then shows substantial measurement sensitivity on common support. Price and market deficits against fixed-direction baselines remain visible under a locally adjusted uncertainty analysis, conditional on the original machine interpretations. We present these as application-specific findings, retain adverse and uncertain comparisons, and avoid claiming a new theorem, a new general extraction algorithm, or demonstrated superiority of a forecasting model.
+
+\section{Related research and the contribution}
+\subsection{Historical expectations and text-based economic information}
+The use of newspapers to recover expectations predates current language models. The close precedent in \citet{mathy2017} is particularly important because it evaluates business-press assessments during a historical downturn. Our longer annual archive changes the scale and time coverage of the application. It does not originate the study of historical forecasts in the press. A larger archive also creates no automatic improvement in the fidelity of the extracted propositions.
+
+Economic news can contain information through several channels. \citet{bybee2024} study business news and economic fluctuations, while \citet{barbaglia2022} examine forecasting with economic news. Finance-related sentiment appears in \citet{tetlock2007} and \citet{garcia2013}. These works motivate asking whether press content is economically informative. Their targets and text measures differ from our explicit-forecast candidates, so their results do not supply precision, recall, or a performance benchmark for this extractor. We do not equate a sentiment measure with a forecast of a specified quantity over a specified horizon.
+
+The same care applies to related text-based indicators. \citet{baker2016} measure economic policy uncertainty, and the associated historical index provides an additional data resource \citep{bakerhistorical}. Uncertainty is not simply pessimism: a source can express uncertainty about either favorable or unfavorable outcomes. \citet{shapiro2020} address news-sentiment measurement, and \citet{loughran2011} show why financial language requires domain-specific interpretation. The common lesson for this application is to validate the economic construct assigned to the text, rather than infer it from a generic positive or negative label.
+
+Formal surveys offer a different record of expectations. The Livingston Survey \citep{philalivingston} and Survey of Professional Forecasters \citep{philaspf} are potential external comparators; Federal Reserve staff projections are separately documented in the Tealbook/Greenbook data sets \citep{philagreenbook}. We have not harmonized those records with this newspaper sample. A valid comparison would require compatible targets, horizons, information dates, and release vintages. The overprecision question studied by \citet{campbell2024} also concerns a different object from a linguistic confidence label. A confident sentence is not an elicited probability distribution.
+
+\subsection{Validation, scoring, and specification choice}
+\citet{grimmer2013} establish the need to validate automated text measures for their intended task. \citet{gilardi2023} evaluate generative-model annotation in other applications. We treat these as prior methodological contributions, not as evidence that our historical corpus is valid. The question here is empirical: which errors remain after an operational verifier, how another pass selects them, and how the surviving meanings relate to outcome evaluation. The statistical methods used to answer that question are established tools.
+
+Proper scoring rules concern the evaluation of probabilistic forecasts \citep{gneiting2007}. Our primary economic exercise instead uses categorical correspondence with a stated outcome rule. This distinction is substantive. Even an appropriate score cannot determine whether an unemployment series tests a passage about hiring, or whether a twelve-month endpoint represents a prediction about the next quarter. Conversely, sensitivity to an outcome definition does not make scoring logically invalid. Different definitions can represent different legitimate questions. Source evidence is needed to decide which question is appropriate for a particular claim.
+
+Historical evaluation introduces further constraints. Real-time macroeconomic data can differ from later revisions \citep{croushore1999}. We therefore distinguish revised assessment series from information available at the print date. Model selection can also respond to observed evaluation results \citep{cawley2010}. Chronological ordering prevents some information leakage but does not restore an untouched holdout after repeated inspection. The present paper synthesizes saved, previously examined results. Its inferential families and sensitivities are identified explicitly; none is a project-wide guarantee against specification search.
+
+The resulting contribution is an auditable methodological case study. It documents selective filtering on fixed human-reviewed candidates, compares annotation agreement before and after that selection, and examines economic conclusions on fixed observations under alternative scoring contracts. Its practical value is a reproducible account of these consequences in one implemented research pipeline.
+
+\section{Data and evaluation design}
+\subsection{Corpus, analysis population, and source lineage}
+The source is ProQuest Historical Newspapers \citep{proquesthistorical}, with restricted source-text work carried out in TDM Studio \citep{proquesttdm}. The active economic corpus consists of 111 annual raw exports and 111 annual machine-verified exports covering 1900--2010. The raw exports contain 488,660 candidate claims and the verified exports contain 274,070. Verified candidates are primary; raw candidates enter only a sensitivity comparison. Neither Library of Congress material nor older crisis-window exports enter the economic results in this paper.
+
+The verified records represent 146,720 article identifiers. Of these, 105,604 have at least one retained claim and 41,116 appear only with no-prediction records. These are export counts, not a denominator for every newspaper article searched or processed. In particular, an absent record need not mean that a verifier rejected every candidate, and an empty record does not by itself establish successful processing. Full retrieval and processing denominators would require upstream manifests beyond these exports.
+
+The newspaper families include the New York Times, Wall Street Journal, Los Angeles Times, Chicago Tribune, Washington Post, Boston Globe, Barron's, and Christian Science Monitor, with a small USA Today component. Coverage is uneven across sources and years. For example, verified Wall Street Journal coverage begins in 1984, while scored Chicago Tribune coverage ends in 2001. The corpus is therefore a recovered research population, not a representative census of the historical press.
+
+Source-local file addresses, physical record positions, article identities, and hashes link the stripped labels to their source environment. Original exports are preserved. Identical labels are retained because two distinct source forecasts can share the same stripped attributes. This matters for both the counts and interpretation of clustering: duplicate-looking rows are not automatically independent forecasts, but equality of labels alone does not establish duplication. Table~\ref{tab:corpus} separates the different units used in the paper.
+
+\begin{table}[htbp]
+\caption{Corpus and validation populations}\label{tab:corpus}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}Xr@{}}\toprule
+Population & Count\\\midrule
+Annual years, 1900--2010 & 111\\
+Raw candidate claims & 488,660\\
+Machine-verified candidate claims & 274,070\\
+Verified claims meeting deterministic scoring rules & 175,855\\
+Historical precision-review candidates / articles & 250 / 249\\
+Whole-article recall sample & 215\\
+Matched employment claims / articles & 9,260 / 7,463\\\bottomrule
+\end{tabularx}
+\solnote{Rows concern different populations and are not additive. Fifty modern precision-review candidates were collected separately and are excluded from the historical estimates reported here. Article counts describe recovered exports or the specified sample.}
+\end{table}
+
+\subsection{Candidate review and the additional verifier}
+The precision audit draws from scored, already verified historical candidates, after excluding twelve pilot addresses. The historical sample was assembled in successive random batches without replacement: an initial 100 candidates, an additional 50 from the remaining frame, and a subsequent historical 100. It contains 250 distinct claims from 249 articles. A separate modern validation supplement contains 50 candidates. We exclude that supplement from all primary validation estimates and economic analyses here, because its sampling frame differs from the historical scored-candidate frame.
+
+Two human reviewers evaluate the same historical candidates in source context. Review provenance is documented through frozen labels and author confirmations. Reviewer 1 had seen machine labels for the initial 100 cases; the full first review cannot be described as blinded. The later 50 labels were hidden until their annotations were frozen. Reviewer 2's protocol excludes claim-level machine labels, the first reviewer's labels, and realized outcomes, but records prior exposure to aggregate study summaries. Reviewer disagreement is retained rather than converted into an invented consensus gold standard.
+
+Each review first distinguishes an economic forecast from an excluded or unclear candidate, then assigns the applicable extraction fields. Examples of the construct distinctions include future claims versus present descriptions, price levels versus inflation acceleration, and employment growth versus unemployment decline. These examples explain the rubric; they are not attributed quotations from licensed source articles. Horizons are coarsely categorized, including six-month and twelve-month groups and vague or unsupported timing. Exact agreement with those categories is not verification of an exact source endpoint.
+
+The additional automated pass evaluates these same reviewed candidates using the existing verifier prompt inside TDM. Each request receives a source-linked candidate and context, with human labels, future outcomes, prior verdicts, and verifier explanations excluded. The experiment uses one attempt per claim, temperature zero, and a 256-token output limit. All 300 attempts across the historical sample and separate modern supplement identify the GPT-4o-mini-2024-07-18 snapshot, documented separately by \citet{openai4omini}. There are no retries. One response fails strict verdict parsing and is conservatively retained; it is not discarded to improve the result.
+
+Human judgments were frozen before this additional pass. The comparison therefore concerns how a fixed automated selection changes performance against fixed human references. It is not the original production verifier's effect, because all sampled candidates had already passed that earlier stage. Nor is it a comparison of repeated stochastic reruns: one saved attempt per candidate is the experimental unit observed here. The pass only keeps or drops a candidate. It does not revise topic, direction, horizon, scope, or any other extracted attribute.
+
+\subsection{Precision, annotation agreement, and completeness}
+For a given human reference, inclusion precision is the number of accepted candidates divided by all candidates in the stated sample. Reviewer 1 accepts 177 of 250 candidates, excludes 72, and leaves one unclear. We report the unclear case under both consistent interpretations, keeping its status aligned before and after filtering. Reviewer 2 accepts 171 and excludes 79. Agreement between reviewers on inclusion is 233/250, or 93.2\%. Agreement does not establish correctness of either reviewer or resolve the seventeen differing decisions.
+
+Accepted-candidate retention is the fraction of a reviewer's accepted sampled candidates retained by the additional pass. It is a conditional selection measure. Source-level recall instead requires a reference inventory of forecasts in full articles, including forecasts absent from the candidate list. An extracted-candidate sample cannot supply that denominator. Attribute agreement is a third quantity: among candidates accepted by the particular reviewer, what fraction of machine annotations exactly match that reviewer's field? Before and after agreement generally use different supports because filtering changes which accepted candidates remain.
+
+The separate article-level study samples 215 historical articles from the annual full-article frame without conditioning on extracted forecasts or scoring eligibility. Two human recall reviews of that frozen sample are documented through author confirmations. The original archived reference contains 543 definite forecasts; the latest inventory contains 463 definite forecasts and 135 uncertain candidates. Separate inventories are preserved. They are not averaged or merged into an adjudicated denominator. The available quantitative matching results relate to the original archived reference, as explained in Sect.~\ref{sec:recall}.
+
+\subsection{Outcome rules and matched comparisons}
+Economic outcomes are deterministic functions of a recorded target, publication month, horizon, reference series, and tolerance band. Frozen FRED snapshots provide industrial production \citep{fredindpro}, consumer prices \citep{fredcpi}, and unemployment \citep{fredunrate}. Markets use Shiller's monthly nominal S\&P Composite price series, excluding dividends \citep{shiller}. Payroll employment supplies the alternative labor-market target \citep{fredpayems}. Recession coding uses USREC and the NBER chronology \citep{fredusrec,nber}. Bibliographic retrieval dates identify documentation access, not the exact vintage of every frozen reference file.
+
+The inherited scoring rule compares the publication-month level with the level at the horizon endpoint. Percentage changes are used for production, prices, and stocks, and percentage-point changes for the unemployment rate. The original flat bands are $\pm2\%$, $\pm1.5\%$, $\pm5\%$, and $\pm0.5$ percentage points, respectively. Values exactly on a boundary count as flat, subject to the saved numerical tolerance. Monthly-average assessment conventions can include days after the article's print date. They define retrospective evaluation targets, rather than a reconstruction of all information actually available on the print day.
+
+Positive integer horizons of one to twenty-four months are eligible. Vague horizons use six or twenty-four months when an exported short or long inference is recorded, otherwise a twelve-month default. Invalid numeric horizons and unusable labels are excluded. The verified inventory contains 142,810 default-horizon claims. Moreover, a numeric machine horizon, labeled stated by the scorer, need not have been explicitly stated in the source. We refer to that category as machine-stated and do not treat it as human-validated timing.
+
+Price direction is taken from the explicit price field. Employment uses the explicit unemployment-direction field when available, otherwise mapping improved employment conditions to falling unemployment. This fallback is a substantive interpretation, not an accounting identity. Broad business and market directions are mapped to rising or falling benchmark levels. Before industrial production is available, business forecasts receive a separate recession-state proxy based on whether at least half of the inclusive horizon window is recessionary. That legacy proxy is identified and excluded from the main matched employment exercise.
+
+For an article $j$ containing $n_j$ eligible claims, define $z_i^{(s)}$ as the indicator that claim $i$ matches the outcome under specification $s$. Article-equal accuracy and the paired gap against a comparator are
+\begin{equation}
+\widehat A_s=\frac{1}{J}\sum_{j=1}^{J}\frac{1}{n_j}\sum_{i\in j}z_i^{(s)},\qquad
+\widehat\Delta_s=\frac{1}{J}\sum_{j=1}^{J}\frac{1}{n_j}\sum_{i\in j}(z_i^{(s)}-b_i^{(s)}),
+\label{eq:accuracy}
+\end{equation}
+where $b_i^{(s)}$ indicates comparator correctness on the same observation and $J$ is the number of articles. These are definitions of the reported estimands, not new statistical results. Within each topic, both forecasts receive the same outcome, horizon, support, and weights. An all-topic article-weighted population is a separate estimand from an average of the topic-specific rates.
+
+\subsection{Uncertainty and prior exploration}
+The reported uncertainty analyses were conducted on saved, previously inspected results. For verification, paired article-cluster bootstrap resampling within review batches uses 50,000 draws. It keeps the two claims from the sole shared article together. A six-test family comprises precision-enrichment Fisher tests and classification-error McNemar tests for three human-reference scenarios: reviewer 1 with unclear invalid, reviewer 1 with unclear valid, and reviewer 2. Holm adjustments are reported for that defined family. Sensitivities omit either member of the shared article and use two-, five-, and ten-year temporal blocks.
+
+Economic uncertainty uses paired resampling of occupied calendar blocks anchored at 1900, retaining claim and comparator correctness jointly. A local family of fifteen contrasts combines five populations with three block lengths, and Bonferroni-adjusted percentile intervals are reported. A one-million-draw refinement of every contrast preserves the qualitative conclusions from the earlier 100,000-draw calculation. These are approximate bootstrap intervals conditional on labels and fixed specifications. They do not correct all analyses ever explored in the project or eliminate dependence across overlapping horizon windows.
+
+The matched employment sensitivities retain their separate, pointwise five-year block intervals from 5,000 draws over fourteen occupied blocks. They should not be read as having the same multiplicity protection as the fifteen-contrast economic table. No new extraction, model fitting, human grading, or choice of an improved scoring rule was undertaken to write this paper. The computations used for its exhibits assemble saved estimates and check their provenance.
+
+\section{What an additional verification pass changes}
+\subsection{Precision enrichment and accepted-candidate losses}
+Table~\ref{tab:precision} reports the strongest completed result. The additional verifier retains 214 of the 250 historical candidates. Against reviewer 1, precision rises from 177/250 (70.8\%) to 166/214 (77.6\%) when the unclear case is counted as invalid. The gain is 6.77 percentage points, with a paired bootstrap interval of [3.82, 10.01]. Against reviewer 2, precision rises from 171/250 (68.4\%) to 164/214 (76.6\%), a gain of 8.24 points [5.18, 11.58].
+
+\begin{table}[htbp]
+\caption{Historical precision and the tradeoff from additional verification}\label{tab:precision}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Measure & Reviewer 1 & Reviewer 2\\\midrule
+Accepted before / all sampled & 177/250 & 171/250\\
+Accepted after / all retained & 166/214 & 164/214\\
+Precision before $\rightarrow$ after & 70.8\% $\rightarrow$ 77.6\% & 68.4\% $\rightarrow$ 76.6\%\\
+Gain, percentage points & 6.77 & 8.24\\
+95\% interval for gain & [3.82, 10.01] & [5.18, 11.58]\\
+Invalid candidates removed & 25 & 29\\
+Accepted candidates lost & 11 & 7\\
+Accepted-candidate retention & 93.8\% & 95.9\%\\\bottomrule
+\end{tabularx}
+\solnote{Same 250 historical candidates from 249 articles; 214 retained. Reviewer 1's unclear decision is counted as invalid in the displayed row. Counting it as valid gives 71.2\% before, 78.0\% after, and a gain of 6.84 points [3.87, 10.11]. Intervals are paired article-cluster bootstrap intervals within review batches, not simultaneous intervals or estimates of source-level recall.}
+\end{table}
+
+The mechanism is selection. Reviewer 1 identifies 25 invalid removals and 11 accepted losses; reviewer 2 identifies 29 invalid removals and 7 accepted losses. Removing both categories can increase precision if invalid candidates are removed disproportionately. That arithmetic does not imply that every accepted forecast survives or that the number of usable forecasts increases. The accepted-candidate retention rates of 93.8\% and 95.9\% describe losses among the reviewed candidates only.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{verification.pdf}
+\caption{Additional verification enriches the reviewed sample while discarding accepted candidates. Left: inclusion precision before and after selection for each human reference. Right: paired precision gains and 95\% article-cluster bootstrap intervals. Reviewer 1 uses the unclear-invalid scenario; the alternative unclear interpretation is retained in Table~\ref{tab:precision}. Intervals describe the fixed saved experiment, not uncertainty from repeated model calls or reviewer error.}\label{fig:verification}
+\end{figure}
+
+The enrichment tests support this narrower interpretation. Two-sided Fisher tests of association between keep/drop and human inclusion yield six-test Holm-adjusted values of $2.55\times10^{-7}$ and $3.99\times10^{-10}$ for the displayed references. The unclear-valid alternative also passes. Omitting either claim from the shared article preserves the conclusion, and the saved temporal-block sensitivities retain positive precision-gain intervals. These checks reduce concern that the observed enrichment is driven solely by that one shared article or the treatment of one unclear label.
+
+Improvement in a different objective is less uniform. Under an equal-cost classification-error formulation, the first reviewer's exact McNemar test does not reject after the six-test adjustment ($p=0.0576$), whereas the second reviewer's adjusted value is approximately 0.00094. The tests answer different questions. A precision-oriented analyst and an analyst who places a high cost on missing valid forecasts need not make the same decision about using the filter. Even after filtering, each reference rejects roughly twenty-two to twenty-three percent of the retained candidates.
+
+These estimates describe the reviewed sample. Its unweighted precision proportions are not reweighted population estimates for every retained article, every year, or the raw extraction population. Nor do they isolate the effect of the original verifier. The empirical finding is that one additional fixed pass selectively enriches these previously verified candidates against two preserved human references, with measurable accepted-candidate losses.
+
+\subsection{Attribute agreement remains a separate result}
+The additional pass edits no attributes. Table~\ref{tab:fields} therefore compares agreement in changing subsets, not repaired annotations. Topic agreement rises modestly from 88.1\% to 89.2\% against reviewer 1 and from 88.9\% to 89.0\% against reviewer 2. Direction agreement changes only slightly. Horizon agreement falls from 65.0\% to 63.9\% and from 69.0\% to 68.3\%, respectively. Scope agreement rises slightly for one reference and falls slightly for the other.
+
+\begin{table}[htbp]
+\caption{Exact field agreement conditional on each reviewer's inclusion}\label{tab:fields}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+& \multicolumn{2}{c}{Reviewer 1} & \multicolumn{2}{c}{Reviewer 2}\\
+Field & Before & After & Before & After\\\midrule
+Topic & 156/177 & 148/166 & 152/171 & 146/164\\
+Direction & 154/177 & 145/166 & 148/171 & 143/164\\
+Horizon & 115/177 & 106/166 & 118/171 & 112/164\\
+Scope & 114/177 & 108/166 & 113/171 & 108/164\\\bottomrule
+\end{tabularx}
+\solnote{Unresolved and missing fields receive no match credit. Counts condition on inclusion by the named reviewer. Before/after supports differ. On the identical retained claims, attributes and field agreement are unchanged by construction. These are annotation-agreement measures, not probabilities that an economic forecast was correct.}
+\end{table}
+
+Some disagreement can reflect the rubric as well as machine error. Coarse horizon categories do not identify precise endpoint dates. A literal speaker-name comparison can disagree about spelling while referring to the same person. Price and unemployment fields include not-applicable matches, making their overall match rates unsuitable as accuracy estimates restricted to substantive price or labor forecasts. Reviewer 1's current-state coding has an incompatible convention in the original batch, so that comparison is omitted rather than treated as a comparable all-fields measure.
+
+The useful conclusion is operational. Filtering can increase the probability that a retained passage qualifies as a forecast while leaving important features of its interpretation unresolved. The data support that conclusion through observed conditional agreement and the procedure's unchanged labels. They do not establish that repeated filtering is generally harmful or that a different verifier capable of revising attributes could not improve interpretation. The experiment evaluates this keep/drop intervention and its saved outputs.
+
+\section{What the article-level evidence establishes}\label{sec:recall}
+The whole-article study addresses a limitation of candidate-only review: an omitted forecast cannot enter the precision denominator. Its 215 historical articles were sampled without conditioning on whether the extractor found a forecast. The original archived inventory contains 543 definite forecasts, fifty unclear boundary candidates, and forty-seven candidates with unresolved source support. The separate latest inventory covers the same 215 articles and contains 463 definite forecasts and 135 uncertain candidates. Different totals do not prove which inventory is more complete, and identical labels do not establish identity of forecasts across inventories.
+
+The author confirms two human recall reviewers. The archive retains earlier generated-file metadata, and a distinct manual decision file for the original review was not recovered. We preserve the confirmation and metadata separately. Consequently, we describe the existing numerical matching results as conditional on the original archived reference, rather than as an independently reconstructed, adjudicated two-reviewer benchmark. The latest inventory has not been matched to the original pipeline at claim level, so it supplies no second reviewer-specific recall estimate in this paper.
+
+Within the 203 articles with both raw and retained-stage records, the original reference contains 532 forecasts. Raw extraction detects 340/532 (63.9\%), while retained output detects 273/532 (51.3\%). Supported-interpretation counts are much smaller: 91/532 (17.1\%) for raw output and 80/532 (15.0\%) for retained output. Interpretation support additionally requires the matched target, direction, scope, source-supported horizon, and applicable conditions to be correct under the saved comparison rules. Detection and correctly recovered meaning therefore answer different questions even within this reference.
+
+\begin{table}[htbp]
+\caption{Conditional recall against the original archived reference}\label{tab:recall}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Measure & Raw extraction & Retained output\\\midrule
+Detection & 340/532 (63.9\%) & 273/532 (51.3\%)\\
+95\% article-bootstrap interval & [59.2, 68.6]\% & [46.9, 55.7]\%\\
+Supported interpretation & 91/532 (17.1\%) & 80/532 (15.0\%)\\
+95\% article-bootstrap interval & [13.1, 21.1]\% & [11.2, 19.0]\%\\\bottomrule
+\end{tabularx}
+\solnote{203 paired articles; 2,000 joint article resamples in the saved comparison. Twelve additional sampled articles lack retained-stage records. These are reference-conditioned extraction measures, not outcome-forecast accuracy or adjudicated two-reviewer recall. Annotation and matching uncertainty are not contained in the bootstrap intervals.}
+\end{table}
+
+Twelve sampled articles lack retained-stage records and contain eleven forecasts in the original reference. Their absence remains unknown rather than an automatic extraction failure. Empty-stage records, when present, likewise do not prove successful processing. Ambiguous candidate matches remain separate, with maximum-cardinality one-to-one matching used for possible-match bounds rather than choosing arbitrary certain assignments.
+
+The older reference-exposed source check and expanded exploratory reference use different denominator rules. They are not substituted for the latest human inventory or combined to obtain a preferred rate. The present role of the article study is diagnostic: it shows why accepted-candidate retention after an additional filter cannot be called source-level recall. A completed two-reference recall analysis requires source-grounded matching and resolution or explicit bounding of disagreements. That limitation is not filled by increasing the number of machine-scored outcomes.
+
+\section{Economic consequences on fixed observations}
+\subsection{Changing the tolerance band}
+The main measurement sensitivity fixes 9,260 employment claims from 7,463 articles. They have numeric machine horizons and common benchmark endpoint support, without the early recession-state proxy. Holding observations and weights fixed makes it possible to compare scoring definitions without simultaneously changing which claims are analyzed. It does not establish that any one definition matches every source passage.
+
+Table~\ref{tab:employment} first compares three unemployment-rate rules. The original half-percentage-point band is applied at every eligible horizon. A duration-scaled version multiplies that band by the horizon in months divided by twelve. A sign-only version treats any nonzero movement as directional. Duration scaling is a transparent sensitivity scenario rather than a source-validated correction; sign-only scoring also regards economically tiny changes as directional.
+
+\begin{table}[htbp]
+\caption{Employment scoring on 9,260 identical claims}\label{tab:employment}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Specification & Accuracy & Baseline & Gap, pp & 95\% interval, pp\\\midrule
+Original unemployment band & 34.2\% & 20.1\% & +14.2 & [3.5, 25.9]\\
+Duration-scaled band & 43.2\% & 27.2\% & +16.0 & [2.3, 30.0]\\
+Unemployment sign only & 57.6\% & 46.8\% & +10.8 & [$-7.0$, 26.5]\\
+Payroll employment sign only & 55.1\% & 63.3\% & $-8.2$ & [$-33.2$, 19.0]\\\bottomrule
+\end{tabularx}
+\solnote{Equal article weights on common support. Baselines always predict improving labor-market conditions, mapped to the relevant series. Gap intervals are the saved pointwise five-year block bootstrap intervals, fourteen occupied blocks and 5,000 draws. They are not the simultaneous intervals in Table~\ref{tab:topics}. Rounded rates and gaps are calculated from unrounded values.}
+\end{table}
+
+Measured accuracy rises from 34.2\% to 43.2\% and then 57.6\%. The always-improve comparator also becomes more accurate: 20.1\%, 27.2\%, and 46.8\%. The largest hit rate therefore does not yield the largest baseline-relative advantage. In particular, the original-to-sign-only change raises claim accuracy by 23.4 percentage points while the comparator rises by 26.8 points. The sign-only gap is smaller and its uncertainty includes zero.
+
+A second comparator changes the interpretation further. Under the original band, an always-flat forecast scores 50.6\% on the same claims. The newspaper forecasts are then 16.4 points below that comparator even though they are 14.2 points above always-improve. This is not evidence that the original positive gap was arithmetically wrong. It demonstrates that outperforming one constant direction does not establish performance against all plausible constant rules. The alternatives are recorded together so that the apparent advantage cannot be selected by reporting only its favorable comparison.
+
+\subsection{Changing the labor-market target}
+The final row of Table~\ref{tab:employment} changes the target to payroll employment while retaining sign-only scoring and common claims. Accuracy changes comparatively little, from 57.6\% to 55.1\%. The always-improve baseline changes more substantially, from 46.8\% to 63.3\%. The baseline-relative point estimate consequently changes from +10.8 to $-8.2$ percentage points. Both intervals include zero, so the result is sensitivity of the comparative point estimate, not established superiority under one target and inferiority under the other.
+
+Payroll employment can rise while unemployment also rises, for example when labor-force entry outpaces employment growth. Opposing benchmark labels can therefore concern different economic propositions without either series being erroneous. On these common observations, sign-only improvement labels disagree on 21.95\% of article-weighted cases in the saved comparison. That disagreement is a reason to inspect the source target, not to select whichever benchmark produces the desired conclusion.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{measurement.pdf}
+\caption{Measurement choices alter both the hit rate and the comparator. Left: article-equal accuracy and always-improve baseline under three unemployment bands. Right: sign-only paired gaps for unemployment decline and payroll-employment growth, with saved pointwise five-year block intervals. All panels use the same 9,260 claims. The two right-hand intervals include zero.}\label{fig:measurement}
+\end{figure}
+
+The example is grounded in the implemented scoring fallback and the observed weakness of horizon and scope agreement. It does not assert that all employment forecasts should be scored with payroll employment, or that economically meaningful tolerance bands are inappropriate. Forecasts of any increase and forecasts of a substantial increase can warrant different outcome rules. The matching criterion should be fixed from source meaning before examining the realized hit rate. Our sensitivity exercise exposes the consequences of available operational choices; it does not itself choose the correct interpretation of every claim.
+
+\subsection{Price and market comparisons under the saved contract}
+Across all eligible historical claims, the legacy deterministic rule scores 175,855 verified candidates. Article-equal accuracy is approximately 40.9\% against 53.6\% for the fixed-direction comparator. The comparator predicts rising production, stock prices, and price levels, and falling unemployment. It is an explicit target-specific baseline, not a welfare judgment about rising prices or a model optimized on the evaluation outcomes.
+
+The topic results in Table~\ref{tab:topics} provide a more informative comparison than the pooled point estimate. Price forecasts have 46.0\% accuracy against 74.5\% for always-rising prices, a gap of $-28.57$ points. The locally adjusted five-year interval is [$-36.46$, $-14.07$]. Market forecasts have 38.7\% accuracy against 58.3\%, a gap of $-19.59$ points with interval [$-34.65$, $-0.39$]. Both deficits remain below zero under the saved two-, five-, and ten-year block choices in the fifteen-contrast family; the price result is more distant from zero.
+
+\begin{table}[htbp]
+\caption{Historical article-weighted accuracy gaps with locally adjusted intervals}\label{tab:topics}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Population & Accuracy & Baseline & Gap, pp & Adjusted interval, pp\\\midrule
+Business & 41.3\% & 53.7\% & $-12.37$ & [$-27.68$, 3.76]\\
+Markets & 38.7\% & 58.3\% & $-19.59$ & [$-34.65$, $-0.39$]\\
+Prices & 46.0\% & 74.5\% & $-28.57$ & [$-36.46$, $-14.07$]\\
+Employment & 36.7\% & 23.0\% & 13.73 & [$-5.08$, 32.47]\\
+All topics & 40.9\% & 53.6\% & $-12.70$ & [$-26.00$, 1.36]\\\bottomrule
+\end{tabularx}
+\solnote{Five-year paired occupied-block intervals after local adjustment for five populations and three block lengths. One-million-draw refinement. Topic weights and the all-topic population are defined separately. Interval coverage is approximate and conditional on the saved labels, scoring rules, and block assumptions. The adjustment is not project-wide.}
+\end{table}
+
+The price comparison covers 22,531 claims from 16,098 articles; the market comparison covers 25,546 claims from 16,159 articles. Business, employment, and the pooled result do not retain nonzero gaps under all three locally adjusted intervals. Their ordinary marginal intervals should not be presented as equally strong evidence. The table includes these less conclusive comparisons to make the inferential family visible.
+
+These findings remain conditional economic-scoring results. A price-level benchmark may misrepresent a forecast about inflation acceleration, while a broad stock-price index may not match the named asset or a total-return prediction. Article weighting and resampling do not settle those semantic questions. The raw-export sensitivity has an article-equal gap of about $-13.5$ points on its own eligible support, compared with $-12.7$ for verified exports. That preserves the sign of the aggregate comparison but is not a causal estimate of verification effects, because the eligible populations differ.
+
+\section{Discussion}
+\subsection{What is learned beyond a generic call for validation}
+The paper's main contribution is a measured account of how distinct validation tasks behave in one consequential application. The additional verifier enriches an already selected sample, but loses accepted candidates and leaves surviving attributes unchanged. Economic outcome choices then change a comparative conclusion on fixed observations. These are empirical results with specific denominators and comparators. The broader separation of precision, recall, and construct interpretation is established methodology, and the article-weighted scoring and bootstrap calculations are implementations of familiar statistical ideas.
+
+The relevant operational choices are present in the studied pipeline: keep/drop verification, coarse machine horizons, fixed change bands, and an unemployment fallback for broad employment labels. The paper measures their consequences rather than attributing them to an unspecified research community. Its concern is correspondence between a source proposition and an outcome measure. An exactly computed score can be useful for its defined target even when a different target is more appropriate for a particular source. Establishing the latter requires source evidence, not a higher observed accuracy under an alternative specification.
+
+The accepted-candidate losses also clarify why an apparently beneficial filter need not be universally useful. A researcher building a compact collection of unambiguous forecast examples may tolerate losing some valid cases. A researcher measuring the prevalence or timing of warnings may place greater weight on completeness. Neither choice can be justified by precision alone. The article-level diagnostic is relevant precisely because it concerns a denominator absent from the positive-candidate audit.
+
+For economic evaluation, the main lesson is to compare alternatives on common support and explain what changes. Under sign-only labor scoring, the sample is fixed while the target changes; the resulting positive and negative gaps answer different questions. The analysis gives no reason to choose one because it looks favorable. For prices and markets, the local adjusted deficits are useful descriptions under a transparent contract, but source interpretation remains a condition of their substantive meaning. A statement about a selected press corpus should not be expanded into a claim about all historical forecasters.
+
+\subsection{Limitations and a practical evaluation sequence}
+The precision sample comes from scored, already retained candidates. It can characterize residual inclusion problems and an additional filter on that frame, but does not directly cover raw candidates, unsupported topics, missing articles, or unextracted forecasts. Human reviewers disagree and have different recorded exposure. Their judgments are references, not error-free population parameters. Literal field agreement can mix genuine interpretation errors with convention differences, and a small audit cannot reliably identify every paper-by-era error rate.
+
+The recall material has a different limitation. Human completion confirmations do not replace source-level lineage and matching. The latest full-article inventory remains unmatched, and the original archived comparison cannot be described as a newly adjudicated two-reviewer estimate. We retain it as a qualified diagnostic and do not use its rate to scale full-corpus accuracy. A numerical correction of the historical results would require a sampling-aware measurement-error model and explicit assumptions about how inclusion, direction, target, and horizon errors depend on the outcomes of interest.
+
+Temporal uncertainty is also limited. Common economic months, overlapping forecast horizons, changing newspaper coverage, and historical nonstationarity reduce the independence suggested by a large claim count. Paired block resampling preserves an important part of that dependence, but its assumptions remain consequential. Local multiplicity adjustments improve transparency within stated families without erasing prior model and specification exploration. The weakly bounded comparisons are reported as inconclusive rather than converted into evidence of equivalence or no economic information.
+
+The appropriate workflow follows these distinctions. Define the claim construct and source-supported timing; audit both extracted candidates and full articles; freeze reference and ambiguity rules; compare scoring contracts on identical observations; and evaluate model probabilities with chronological training and relevant baselines only after the outcome is justified. Earlier print information must determine predictive inputs. Revised outcome series and retrospective recession annotations can serve assessment roles without becoming admissible historical predictors.
+
+We have not refitted a predictive model or claimed a new forecasting gain in this paper. The saved research program contains predictive applications, but their different tasks, benchmarks, and previously inspected periods require a separate assessment. Restricting the present contribution to the audited measurement chain keeps a large archive from doing inferential work that its source validity cannot support.
+
+\section{Conclusion}
+An additional verification pass improves candidate precision in a historical newspaper-forecast sample against two human references, while discarding forecasts those reviewers accept. It does not repair surviving annotations. The separate full-article material shows why retention of reviewed candidates cannot establish source-level recall, and why reference-specific matching remains necessary.
+
+Economic scoring is consequentially sensitive to the quantity and tolerance band used to represent a source prediction. On fixed employment claims, a higher hit rate does not necessarily produce a larger comparator-relative advantage, and changing the labor-market target reverses the comparative point estimate with substantial uncertainty. Price and market deficits against matched fixed-direction baselines remain visible under a defined local uncertainty family, conditional on the saved interpretations.
+
+These findings support a bounded methodological conclusion: inclusion quality, completeness, source meaning, and economic performance must be evaluated with their own denominators and assumptions. The paper supplies application-specific evidence for that distinction. It does not establish a universal error rate for newspapers, an optimal filter, or a general new validation procedure.
+
+\section*{Data and code availability}
+The accompanying replication materials contain the source-free comparison tables, anonymized historical verification cases, figure-building code, and an evidence map identifying the saved inputs. Licensed article text and quotations remain in ProQuest TDM Studio. Source-level reproduction requires authorized access to that environment and the archived record lineage. No unrestricted public source-text access is implied. Author-identifying repository details and declarations belong in the designated private submission channels.
+
+\section*{Use of computational assistance}
+The research pipeline uses language models for candidate extraction, verification, and parts of source matching, with saved model and prompt provenance. Human review is documented separately through frozen records and author confirmations. An AI coding and writing assistant helped organize saved evidence, generate exhibits, draft this manuscript, and perform iterative editorial and numerical checks. These checks are not independent peer review; authors remain responsible for verifying the research record and approving the manuscript.
+
+\FloatBarrier
+\setlength{\bibsep}{5pt}
+\input{references}
+\end{document}

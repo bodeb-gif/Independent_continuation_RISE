@@ -1,0 +1,39 @@
+{
+  "prepared_date": "2026-11-01",
+  "provisional_journal": "Journal of Computational Social Science",
+  "verified_median_submission_to_first_decision_days": 57,
+  "seven_day_release_window_verified": false,
+  "scope": "Annual ProQuest 1900-2010, verified primary; raw sensitivity",
+  "new_statistical_analyses": false,
+  "canonical_manuscript_changed": false,
+  "pdf_pages": 5,
+  "all_pdf_pages_visually_reviewed": true,
+  "overfull_boxes": 0,
+  "undefined_reference_warnings": false,
+  "files": {
+    "paper/templates/jcss_ranked_findings/main.tex": {
+      "bytes": 16487,
+      "sha256": "baa45fb463f4811979b42aafc978322666f6e5339c68cbfacff05a8f429972e1"
+    },
+    "paper/templates/jcss_ranked_findings/sn-jnl.cls": {
+      "bytes": 55857,
+      "sha256": "36d0c3273a59d48dc6a9c7b080dfa1ec50dc10229d8751568d1f2e490ffa5ecc"
+    },
+    "paper/templates/jcss_ranked_findings/README.txt": {
+      "bytes": 2101,
+      "sha256": "d3c46899080dd34a116ac16512daa5f5cd250bde329337b18fb79abbc626ea6e"
+    },
+    "paper/planning/jcss_ranked_findings_template.md": {
+      "bytes": 17766,
+      "sha256": "90fea5914d8ffeb08876e99ac14cb16534cd8b261b858d681e1e83b802c80d3b"
+    },
+    "output/pdf/jcss_ranked_findings_template.pdf": {
+      "bytes": 413130,
+      "sha256": "779bf6f7b575bbef4e8c78ad1a19b1ab3a5351a0be73d8df19453d8572efc151"
+    },
+    "output/overleaf/jcss_ranked_findings_template.zip": {
+      "bytes": 29882,
+      "sha256": "8bfe1a51a317b798cf123bd75523d925bd484e1ab46a31304674a564409a269a"
+    }
+  }
+}

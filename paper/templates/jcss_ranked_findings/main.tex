@@ -1,0 +1,157 @@
+% Separate paper-building template, prepared 2026-11-01.
+% This file does not replace paper/manuscript/low_cost_extraction.tex.
+% Journal target is provisional: the verified JCSS median is 57 days to first
+% decision, not a verified seven-day publication commitment.
+\pdfminorversion=4
+\pdfobjcompresslevel=0
+\documentclass[iicol,pdflatex,sn-mathphys-num]{sn-jnl}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,tabularx,array,amsmath,amssymb}
+\usepackage{enumitem,xurl,microtype}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=*}
+\newcommand{\fillin}[1]{\textit{[#1]}}
+\newcommand{\draftnote}[1]{\par\smallskip\noindent\textbf{Writing prompt.} #1\par\smallskip}
+\newcommand{\ev}[1]{\par\smallskip{\footnotesize\textit{Evidence:} #1\par}}
+\begin{document}
+\title[Validating newspaper economic forecasts]{Validating newspaper economic forecasts: Precision, recall, and the consequences of measurement choices}
+\author*{\fnm{Bode} \sur{Bosell}}\email{bodeb@bu.edu}
+% Add only confirmed affiliations and any additional authors.
+\abstract{Newspaper archives preserve economic expectations, but using them as data requires distinguishing forecast inclusion, extraction completeness, and economic interpretation. We study annual ProQuest newspaper exports for 1900--2010, containing 274,070 retained candidates and 175,855 deterministically scorable claims. Two human reviewers assess the historical precision sample of 250 candidates and the same 215 historical articles for recall. An additional verification pass raises candidate precision by approximately seven to eight percentage points against the two reviewers, while discarding some human-accepted forecasts. \fillin{Insert reviewer-specific whole-article detection recall, uncertainty, and missing-record coverage after matching the latest inventory.} On the same employment observations, changing outcome bands and benchmark targets substantially alters measured performance and baseline-relative point estimates. Price and market forecasts also underperform matched fixed-direction baselines under the saved scoring contract. These economic comparisons remain conditional on source interpretation and temporal-dependence assumptions. The contribution is a measurement analysis that distinguishes improved candidate precision from completeness, accurate interpretation, and economic predictive skill. \fillin{Replace drafting fields and confirm a final abstract of 150--250 words.}}
+\keywords{economic expectations, newspaper archives, measurement validity, human validation, forecast evaluation, computational social science}
+\maketitle
+
+\section{Introduction}
+\draftnote{About 650 words. Establish the economic question before describing software. Use four paragraphs: historical expectations; the three measurement problems; the relevant literature gap; the contribution and principal results.}
+Newspaper forecasts can broaden the historical record of expectations beyond formal surveys. Their use requires identifying the economic proposition, its timing, and its source. A forecast of employment growth need not predict a decline in the unemployment rate.
+
+\fillin{Explain the substantive question and why selected newspaper coverage offers useful evidence. Add verified literature citations.}
+
+The paper separates candidate precision, whole-article recall, and interpretation against economic outcomes. Its strongest completed methods result concerns selective verification; its economic results show why target and comparator choices matter.
+
+\fillin{Preview the additional verifier result, matched measurement sensitivities, and price deficit. Explain the two human validation designs. End with the paper roadmap.}
+
+\section{Related research}
+\draftnote{About 450 words. Organize by the question each literature answers: historical expectations and news; automated text measurement; economic forecast evaluation. State what this study adds beyond generic LLM annotation and sentiment prediction.}
+\fillin{Use the screened literature in paper/references/literature.md, then verify the full sources for any precise claim. Do not claim a general new extraction algorithm or state-of-the-art model performance.}
+
+\section{Data and research design}
+\subsection{Annual historical corpus and lineage}
+The primary corpus comprises annual machine-verified ProQuest exports for 1900--2010; raw annual exports supply sensitivity comparisons. There are 274,070 retained candidates and 175,855 deterministically scorable claims. Exported article counts do not establish retrieval or processing completeness.
+
+\fillin{Insert Table 1: raw/verified corpus flow, source hashes, scoring exclusions, newspaper and year coverage, and the separate validation frames. Explain source-local record identities. Retain identical stripped labels unless claim-level evidence establishes duplication.}
+
+\subsection{Human precision and recall designs}
+Two human reviewers assessed 300 sampled candidates overall: 250 historical candidates and a separately identified 50-candidate modern supplement. Historical precision estimates use the 250-candidate population. Two human reviewers completed recall review of the same frozen 215 historical articles, as confirmed by the author.
+
+\fillin{Describe the actual sampling frames, reviewer tasks, source access, exposure, uncertainty labels, and any adjudication. Do not infer reviewer independence, blinding, lack of assistance, or identical reviewer identities across the two designs from completion alone. Explain that dated author confirmation supplements the retained export metadata.}
+
+\subsection{Outcome definitions, weights, and uncertainty}
+\fillin{Define eligible topics and geography, economic quantity and transformation, horizon basis, reference series, direction mapping, flat bands, and common-support baselines. Explain equal article weighting and paired temporal blocks. Separate pointwise intervals, locally simultaneous intervals, and exploratory search corrections.}
+
+For predictive applications, use time-block evaluation and only inputs available by print time. Retrospective window annotations, verifier prose, and future outcomes are not predictors. Do not present previously inspected historical periods as a fresh holdout.
+
+\section{Human validation: precision, recall, and interpretation}
+\subsection{Priority 1: verification enriches the retained candidates}
+An additional verifier selectively removes invalid candidates, but also removes valid forecasts. Table~\ref{tab:precision} reports the historical audit, whose candidates had already passed production verification.
+
+\begin{table*}[t]
+\caption{Historical precision and accepted-candidate tradeoffs on the same 250 candidates}\label{tab:precision}
+\centering\small
+\begin{tabularx}{\linewidth}{Xrrrr}
+\toprule
+Human reference & Before / after & Gain, pp (95\% interval) & Invalid removed & Valid lost\\
+\midrule
+Reviewer 1 & 70.8\% / 77.6\% & 6.77 [3.82, 10.01] & 25 & 11\\
+Reviewer 2 & 68.4\% / 76.6\% & 8.24 [5.18, 11.58] & 29 & 7\\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize Notes: 249 articles; 214 candidates retained. Reviewer 1's unclear case is treated as invalid in this row; retain the alternative interpretation in the supplement. Intervals are paired article-cluster bootstrap intervals, stratified by review batch. They do not incorporate reviewer error. Accepted-candidate retention is not whole-article recall.
+\end{table*}
+
+\fillin{Give the six-test corrected enrichment results and valid-retention sensitivity. Explain why precision enrichment does not prove general quality improvement or a causal effect of the original production verifier. Add Figure 1 with uncertainty and valid losses.}
+\ev{\path{important_findings_20261024/verification_effects.csv}; \path{verification_tests.csv}; \path{verification_sensitivities.csv}.}
+
+\subsection{Whole-article recall against each human reference}
+\draftnote{This is required main-text validation. Reviewer completion and matched performance estimates are separate facts. Do not publish a second reviewer-specific recall rate until the latest inventory is matched.}
+The original saved comparison uses 203 paired articles and 532 reference forecasts: raw detection is 340/532 (63.9\%), retained detection is 273/532 (51.3\%), and retained supported-interpretation recall is 80/532 (15.0\%). Twelve of the 215 sampled articles lack retained-stage records and remain unknown.
+
+The latest author-confirmed human reviewer supplied 215 inventories containing 463 definite forecasts and 135 uncertain candidates. These totals alone do not determine recall.
+
+\fillin{Insert Table 3: for each human reference and each pipeline stage, report reference forecasts, matched forecasts, detection recall, supported-interpretation recall, article coverage, ambiguity, and joint article-bootstrap intervals. Match using source evidence and one-to-one identity. Keep uncertain candidates and missing-stage bounds explicit. Do not combine inventories into an adjudicated gold denominator without actual adjudication.}
+\ev{Original comparison \path{recall_metrics.csv}; latest \path{categorical_claims.csv} and \path{article_summary.csv}; \path{reviewer2_human_attestation_20261101.json}. See the companion planning outline for complete paths.}
+
+\subsection{Attribute agreement and reviewer uncertainty}
+\fillin{Report target, direction, scope, horizon, and applicable conditions against each reviewer with their exact denominators. Show unresolved cases separately. Explain that filtering does not rewrite surviving attributes. Do not substitute inter-reviewer inclusion agreement for recall, or count uncertain decisions as automatic rejections.}
+
+\section{How measurement changes economic conclusions}
+\subsection{Priority 2: outcome and comparator choices change the interpretation}
+On 9,260 matched employment claims, measured accuracy is 34.2\% under the original unemployment band and 57.6\% under sign-only scoring. This increase does not itself demonstrate better forecasting: the fixed comparator also improves. Under sign-only scoring, changing the target from falling unemployment to rising payroll employment changes the baseline-relative point estimate from +10.8 to $-8.2$ percentage points; both intervals include zero.
+
+\fillin{Insert Table 4 and Figure 2 on fixed observations and weights. Include the always-flat comparator and duration-scaled sensitivity. State why source-supported target and timing choices must precede outcome inspection. A numeric machine horizon is not necessarily explicit source timing.}
+\ev{\path{benchmark_interpretation_v2/primary_comparisons.csv}; \path{benchmark_input_review_v1/summary.json}; \path{PROQUEST_ANALYSIS_DEEP_DIVE.md}.}
+
+\subsection{Priorities 3 and 4: price and market labels trail matched baselines}
+\begin{table*}[t]
+\caption{Saved economic scoring gaps and adjusted five-year block intervals}\label{tab:economic}
+\centering\small
+\begin{tabularx}{\linewidth}{Xrrr}
+\toprule
+Population & Accuracy / baseline & Gap, pp & Adjusted interval, pp\\
+\midrule
+General business & 41.3\% / 53.7\% & $-12.37$ & [$-27.68$, 3.76]\\
+Markets & 38.7\% / 58.3\% & $-19.59$ & [$-34.65$, $-0.39$]\\
+Prices & 46.0\% / 74.5\% & $-28.57$ & [$-36.46$, $-14.07$]\\
+Employment & 36.7\% / 23.0\% & 13.73 & [$-5.08$, 32.47]\\
+All topics & 40.9\% / 53.6\% & $-12.70$ & [$-26.00$, 1.36]\\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize Notes: equal article weights within each population; rounded rates and gaps from unrounded values. Locally adjusted intervals cover a family of five populations and three block lengths. The saved one-million-draw refinement preserves the price and market deficits at all three block lengths. This is not a project-wide search correction.
+\end{table*}
+
+Prices provide the clearest conditional scoring deficit: about 46.0\% correct versus 74.5\% for an always-rising-price comparator. Markets also trail an always-rising-index comparator, with an adjusted interval closer to zero. These results concern the saved labels and scoring contract, rather than established lack of skill among all newspapers or individual forecasters.
+
+\fillin{Add Figure 3 with all topics and the 2-, 5-, and 10-year intervals. Discuss price levels versus inflation acceleration and the broad-index asset proxy beside the results. Keep raw sensitivity, machine-stated horizons, and other subgroup analyses in the supplement.}
+\ev{\path{target_robustness_v1/primary_verified_topics.csv}; \path{important_findings_20261024/accuracy_tail_refinement.csv}.}
+
+\section{Exploratory information and predictive applications}
+\subsection{Priority 5: cross-topic employment information is tentative}
+\fillin{Report the saved other-topic association, approximately 0.25 percentage points of six-month unemployment improvement per standard deviation in 694 origins. Describe the original 204-question adjustment and the temporal-placement and richer-control challenges together. Explain the economic interpretation without a causal claim or a claim of robust incremental forecasting skill.}
+
+\subsection{Priority 6: stable predictive superiority is not established}
+The selected historical macro benchmark reports a Brier improvement of about 0.0099 with a paired interval spanning zero. The original claim-level recurrent model also has wide comparative uncertainty. These tasks have different targets and scores and should not be combined into a single model-performance claim.
+
+\fillin{Give one compact matched historical model comparison, including proper-score uncertainty and the strongest relevant baseline. Move architectures, seeds, calibration panels, and all model-search diagnostics to the supplement. Do not infer equivalence from a failure to reject.}
+\ev{\path{macro_benchmark/summary.json}; \path{rnn/summary.json}; \path{important_findings_20261024/report_content.json}.}
+
+\section{Discussion}
+\draftnote{About 450 words. Lead with what the measurement evidence teaches. Then separate source validity, economic construct validity, and predictive usefulness.}
+\fillin{Explain what other researchers can reuse: separate precision and recall designs; source-grounded interpretation; matched baselines; and transparent uncertainty. Discuss newspaper selection, processing provenance, source semantics, dependence, reviewer disagreement, and prior exploration. State what remains usable and what would change the conclusion.}
+
+\section{Conclusion}
+\draftnote{About 150 words. Return to priorities 1--3. Introduce no new evidence or claim of general forecasting superiority.}
+\fillin{Summarize the selective verification tradeoff, completed human validation and its final reviewer-specific estimates, and the consequences of outcome definitions. End with a narrow empirical contribution to measuring historical expectations.}
+
+\section*{Statements and Declarations}
+\subsection*{Data and code availability}
+\fillin{Provide a permanent archive or reviewer-access URL for permitted derived results and code, exact source access instructions, and applicable restrictions on ProQuest text. Do not imply public source-text access.}
+\subsection*{Funding and competing interests}
+\fillin{Supply the authors' confirmed funding and financial/non-financial competing-interest statements.}
+\subsection*{Author contributions and acknowledgments}
+\fillin{Confirm the author list, contributions, and acknowledgments.}
+\subsection*{Ethics and consent}
+\fillin{Provide the applicable confirmed determination and consent statement; do not invent an approval or exemption.}
+\subsection*{Use of artificial intelligence}
+\fillin{Describe actual model use in extraction, verification, analysis, and manuscript preparation. Distinguish the author-confirmed human reviews from earlier generated artifacts.}
+
+\appendix
+\section{Supplementary evidence plan}
+\fillin{S1: sampling, reviewer instructions, disagreements, and recall matching. S2: all field-level validation and unclear-case alternatives. S3: complete outcome, baseline, and temporal-block sensitivities. S4: exploratory signal challenges and model comparisons. S5: evidence map, hashes, versions, and reproducibility commands.}
+
+% Replace this drafting entry with verified, cited literature. Numbered references
+% should include full DOI links when available and comply with journal guidance.
+\begin{thebibliography}{1}
+\bibitem{replace} \fillin{Replace with verified references cited in the completed manuscript.}
+\end{thebibliography}
+\end{document}

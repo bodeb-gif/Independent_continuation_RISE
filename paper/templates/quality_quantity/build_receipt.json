@@ -1,0 +1,66 @@
+{
+  "schema": "quality-quantity-template-build-v1",
+  "prepared_date_local": "2026-11-01",
+  "journal": "Quality & Quantity",
+  "journal_instructions": "https://link.springer.com/journal/11135/submission-guidelines",
+  "official_homepage": "https://link.springer.com/journal/11135",
+  "median_submission_to_first_decision_days": 7,
+  "citation_style": "author-year; alphabetized references",
+  "layout": "single-column Springer Nature sn-basic; editorial choice",
+  "review_pdf_contains_author_identity": false,
+  "review_pdf_author_metadata": "empty",
+  "private_author_worksheet_separate": true,
+  "tables": 5,
+  "pdf_pages": 10,
+  "all_pages_visually_reviewed": true,
+  "overfull_boxes": 0,
+  "undefined_references": false,
+  "new_analysis_performed": false,
+  "canonical_manuscript_changed": false,
+  "remaining_work": [
+    "Expand skeleton to final article length",
+    "Complete latest reviewer-specific recall matching and uncertainty",
+    "Replace bracketed drafting fields",
+    "Complete literature/exhibits and author-approved portal statements"
+  ],
+  "files": {
+    "paper/templates/quality_quantity/main.tex": {
+      "bytes": 20740,
+      "sha256": "39852287c5a84c769d731f8457f505c96405abd2488cf5e2121899b00fbdf326"
+    },
+    "paper/templates/quality_quantity/references.tex": {
+      "bytes": 7734,
+      "sha256": "870eec760b119ae98988afa211a4ce02efe0ddf70f796bb3c9f93006a8555be6"
+    },
+    "paper/templates/quality_quantity/sn-jnl.cls": {
+      "bytes": 55857,
+      "sha256": "36d0c3273a59d48dc6a9c7b080dfa1ec50dc10229d8751568d1f2e490ffa5ecc"
+    },
+    "paper/templates/quality_quantity/README.txt": {
+      "bytes": 3835,
+      "sha256": "0e8193892fca4e005c690ad17de722e1392876863d7d53d354f8601a612176e7"
+    },
+    "paper/templates/quality_quantity/author_details_private.txt": {
+      "bytes": 1854,
+      "sha256": "36eb729a475788af37c8f67c07271450d22dfb70663a501c411e0e985b62d8b3"
+    },
+    "paper/planning/quality_quantity_template.md": {
+      "bytes": 19384,
+      "sha256": "8cf94e56089d2cc8ef910cba374bc14f8d510240923c73c853d80e9e6eacb039"
+    },
+    "output/pdf/quality_quantity_template.pdf": {
+      "bytes": 436084,
+      "sha256": "b47d0c8cbfdc2e561a5f5e7b90b1e70b09d7c26422e7232693c016e9c27dc977"
+    },
+    "output/overleaf/quality_quantity_template.zip": {
+      "bytes": 36597,
+      "sha256": "f18b18a0e4a83ffb17d5cfda4b720c45d1910ae4f4b81bf08b12ff0834a1046a"
+    },
+    "paper/templates/quality_quantity/reference_update_receipt.json": {
+      "bytes": 1141,
+      "sha256": "4315fdeb9127deb41438afcff16d52fcdb98aa3bef94fedf49543e2e8f8e1fc7"
+    }
+  },
+  "reference_count": 29,
+  "all_references_cited": true
+}

@@ -1,0 +1,29 @@
+{
+  "input_hashes": {
+    "important_findings_20261024/verification_effects.csv": "6ee09a831be8ecfaca139aadd94b6f9a0e671dc25f459de7d665678244adce0c",
+    "important_findings_20261024/verification_tests.csv": "ed3ff2e0cfb2660667755db89723a57c201988ae2262070ffb8479b300567f3a",
+    "important_findings_20261024/accuracy_tail_refinement.csv": "cd343f4670cd779040d4f2449b2df4ff30650e9d50f72659c9fbb8a7a13e2643",
+    "important_findings_20261024/source_verification.json": "d07411b54a4de2a70b2c6e3917cdea6a20c9306d911cdcd7d11de851226a131a",
+    "target_robustness_v1/primary_verified_topics.csv": "395528c8a971c5ceb60b97841be460c56d9c01ba9745b1ff744929a84954bb28",
+    "reverify300_20261022/paired_comparison.json": "ca5fe8e60f7abda44c30c4dbd1bd047343f2e00e5e70bd8c22d9386ffb86b2a6",
+    "reverify300_20261022/summary.json": "b402a6591b4248f6057ba185e8279360f7c9dac0843e3c319e5ca594cbbbc93c",
+    "verification_pass_audit_20261022/summary.json": "28b27f24a6fef5a93e880ef4e7ea5b2b93d8f2830d589c54dfb2f2c1bca55962",
+    "benchmark_interpretation_v2/primary_comparisons.csv": "12ea42c244eb63c5e88f29be5108d7407426d8d687e0b4b3483f9e52468adbb6",
+    "alternative_targets_v1/primary_comparisons.csv": "613c81b2e8c8a67122a52d20f686396335a93d0065a092cc9673532dd0977be1",
+    "alternative_targets_v1/label_disagreement.csv": "738a70df193da8797f9a186f619ba4dfc1bd64fc3febdd050e7ecd2de3ce20c3",
+    "recall_215_20261025_v1/reviewer2_human_attestation_20261101.json": "452ff868bd93c656ae0bc14a29b21dfb23a9b5137cd1f5f68c1164ba9ff4d0d9",
+    "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/earlier_validations/comparison/recall_metrics.csv": "e7f7e880fc09a5dbf6599c1b947c4da6a6b1288a21e6ef021c7ab58e20532592",
+    "target_robustness_v1/comparisons.csv": "fb691ff2101e0bb22761d1fc770b293d12f656a6085aa0fe3f25bc3320dd2ddb",
+    "inventory.json": "448c9b84e9cbb4b127817a3512488647b51005abc3db82d3c4dfdca3e0d21e9f",
+    "descriptive/summary.json": "dafba3fa1e85b55d7f00ba9c55f5a1496351dc6a4369fb980be439e730e62e3a"
+  },
+  "annual_export_hashes_verified": 222,
+  "historical_cases": 250,
+  "unique_articles": 249,
+  "retained": 214,
+  "inclusion_agreement": 233,
+  "model_calls": 0,
+  "new_fits": 0,
+  "rescoring": false,
+  "original_inputs_unchanged": true
+}

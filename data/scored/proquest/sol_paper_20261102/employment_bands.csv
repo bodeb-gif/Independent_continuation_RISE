@@ -1,0 +1,4 @@
+source_set,cohort,topic,horizon_months,regime,rule,n_claims,n_articles,block_years,n_blocks,hit_rate,fixed_baseline,gap_vs_fixed,low,high,valid_draws
+verified,machine_stated_non_NBER,employment,all,original,original_fixed,9260,7463,5,14,0.34234807058738453,0.20054491044709458,0.14180316014028996,0.035069890181923635,0.2589658246955484,5000
+verified,machine_stated_non_NBER,employment,all,duration_scaled,original_fixed,9260,7463,5,14,0.4318898098343363,0.2719415784537049,0.15994823138063136,0.023182876911331304,0.2999023816278852,5000
+verified,machine_stated_non_NBER,employment,all,sign_only,original_fixed,9260,7463,5,14,0.5763915740935707,0.46835722899638216,0.10803434509718851,-0.0703560324883872,0.2645419038154911,5000

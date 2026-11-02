@@ -1,0 +1,277 @@
+"""Assemble saved historical evidence and compile the Sol_paper manuscript.
+
+No network, model calls, fitting, rescoring, or modifications of source exports.
+Derived audit tables and figures go under data/scored/proquest/sol_paper_20261102.
+"""
+from collections import Counter
+import csv
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import zipfile
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent
+BASE = REPO / "data/scored/proquest"
+OUT = BASE / "sol_paper_20261102"
+OUT.mkdir(parents=True, exist_ok=True)
+os.environ.setdefault("MPLCONFIGDIR", str(OUT / "mplconfig"))
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import fitz
+
+INPUTS = [
+    "important_findings_20261024/verification_effects.csv",
+    "important_findings_20261024/verification_tests.csv",
+    "important_findings_20261024/accuracy_tail_refinement.csv",
+    "important_findings_20261024/source_verification.json",
+    "target_robustness_v1/primary_verified_topics.csv",
+    "reverify300_20261022/paired_comparison.json",
+    "reverify300_20261022/summary.json",
+    "verification_pass_audit_20261022/summary.json",
+    "benchmark_interpretation_v2/primary_comparisons.csv",
+    "alternative_targets_v1/primary_comparisons.csv",
+    "alternative_targets_v1/label_disagreement.csv",
+    "recall_215_20261025_v1/reviewer2_human_attestation_20261101.json",
+    "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/earlier_validations/comparison/recall_metrics.csv",
+    "target_robustness_v1/comparisons.csv",
+    "inventory.json",
+    "descriptive/summary.json",
+]
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def read(name):
+    return json.loads((BASE / name).read_text())
+
+
+def rows(name):
+    with (BASE / name).open(newline="") as stream:
+        return list(csv.DictReader(stream))
+
+
+def save_csv(path, data):
+    with Path(path).open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(data[0]))
+        writer.writeheader()
+        writer.writerows(data)
+
+
+def kept(row):
+    # An unresolved verdict is retained, as in the frozen comparison.
+    return row["new_keep"] is not False
+
+
+def assemble():
+    before = {name: sha(BASE / name) for name in INPUTS}
+    frozen = read("important_findings_20261024/source_verification.json")["source_hashes"]
+    assert len(frozen) == 222
+    assert all(sha(REPO / name) == digest for name, digest in frozen.items())
+    inventory = read("inventory.json")
+    descriptive = read("descriptive/summary.json")
+    assert inventory["raw"]["claims"] == 488660
+    assert inventory["verified"]["claims"] == 274070
+    assert inventory["verified"]["represented_articles"] == 146720
+    assert inventory["verified"]["articles_with_claims"] == 105604
+    assert descriptive["scorable_claims"] == 175855
+    effects = rows(INPUTS[0])
+    displayed = [next(r for r in effects if r["scenario"] == key) for key in
+                 ["reviewer1_unclear_false", "reviewer2"]]
+    paired = read("reverify300_20261022/paired_comparison.json")
+    historical = [r for r in paired if r["sampling_frame"] == "historical_1900_2010"]
+    assert len(historical) == 250 and sum(kept(r) for r in historical) == 214
+    article_ids = sorted({r["source_metadata"]["page_id"] for r in historical})
+    assert len(article_ids) == 249
+    clusters = {key: f"A{index:03d}" for index, key in enumerate(article_ids, 1)}
+    anon = [dict(case=f"C{i:03d}", article_cluster=clusters[r["source_metadata"]["page_id"]],
+                 publication_year=int(r["publication_date"][:4]), batch=r["batch"],
+                 reviewer1=r["reviewer1_decision"], reviewer2=r["reviewer2_decision"],
+                 keep=int(kept(r)), model_status=r["new_status"])
+            for i, r in enumerate(historical, 1)]
+    save_csv(OUT / "verification_cases_anonymous.csv", anon)
+    for index, effect in enumerate(displayed, 1):
+        field = f"reviewer{index}_decision"
+        accepted = [r for r in historical if r[field] == "include"]
+        lost = sum(not kept(r) for r in accepted)
+        invalid_removed = sum(r[field] == "exclude" and not kept(r) for r in historical)
+        assert len(accepted) == int(effect["valid_before"])
+        assert lost == int(effect["valid_lost"])
+        assert invalid_removed == int(effect["invalid_removed"])
+        assert abs(len(accepted) / 250 - float(effect["precision_before"])) < 1e-12
+        assert abs((len(accepted) - lost) / 214 - float(effect["precision_after"])) < 1e-12
+    assert sum(r["reviewer1_decision"] == r["reviewer2_decision"] for r in historical) == 233
+    fields = read("reverify300_20261022/summary.json")["field_comparison"]["historical_1900_2010"]
+    field_rows = []
+    for reviewer in ["reviewer1", "reviewer2"]:
+        for field in fields[reviewer]:
+            d = fields[reviewer][field]
+            field_rows.append(dict(reviewer=reviewer, field=field,
+                before_matches=d["before"]["matches"], before_n=d["before"]["denominator"],
+                after_matches=d["after"]["matches"], after_n=d["after"]["denominator"],
+                interpretation=("Incompatible original-batch convention; not a comparable overall accuracy"
+                                if reviewer == "reviewer1" and field == "current_state"
+                                else "Literal field agreement; may include not-applicable matches")))
+    save_csv(OUT / "field_agreement.csv", field_rows)
+    band_rows = [r for r in rows("benchmark_interpretation_v2/primary_comparisons.csv")
+                 if r["source_set"] == "verified" and r["topic"] == "employment"
+                 and r["horizon_months"] == "all" and r["rule"] == "original_fixed"]
+    assert len(band_rows) == 3 and all(int(r["n_claims"]) == 9260 and int(r["n_articles"]) == 7463 for r in band_rows)
+    bands = [next(r for r in band_rows if r["regime"] == k) for k in ["original", "duration_scaled", "sign_only"]]
+    alternative = [r for r in rows("alternative_targets_v1/primary_comparisons.csv")
+                   if r["source_set"] == "verified" and r["topic"] == "employment"
+                   and r["comparator"] == "always_improve"]
+    labor = [next(r for r in alternative if r["variant"] == k) for k in ["frozen_sign", "alternative_sign"]]
+    assert all(int(r["n_claims"]) == 9260 for r in labor)
+    for r in bands:
+        assert abs(float(r["hit_rate"]) - float(r["fixed_baseline"]) - float(r["gap_vs_fixed"])) < 1e-10
+    for r in labor:
+        assert abs(float(r["hit_rate"]) - float(r["fixed_baseline"]) - float(r["gap_vs_fixed"])) < 1e-10
+    save_csv(OUT / "employment_bands.csv", bands)
+    save_csv(OUT / "labor_targets.csv", labor)
+    for name, dest in [(INPUTS[0], "verification_effects.csv"), (INPUTS[1], "verification_tests.csv"),
+                       (INPUTS[2], "topic_adjusted_intervals.csv")]:
+        shutil.copyfile(BASE / name, OUT / dest)
+    topic_rows = [r for r in rows("target_robustness_v1/comparisons.csv")
+                  if r["source_set"] == "verified" and r["cohort"] == "all_legacy"
+                  and r["weighting"] == "article" and r["block_years"] == "5"]
+    assert len(topic_rows) == 5
+    adjusted = rows("important_findings_20261024/accuracy_tail_refinement.csv")
+    for r in topic_rows:
+        assert abs(float(r["hit_rate"]) - float(r["fixed_baseline"]) - float(r["gap_vs_fixed"])) < 1e-10
+        for d in adjusted:
+            if d["topic"] == r["topic"] and r["topic"] in ["markets", "prices"]:
+                assert float(d["high"]) < 0
+    save_csv(OUT / "topic_estimates.csv", topic_rows)
+    recall = [r for r in rows(INPUTS[12])
+              if r["reference_set"] == "original_reference" and r["cohort"] == "paired"]
+    assert len(recall) == 4
+    assert {int(r["denominator"]) for r in recall} == {532}
+    assert {int(r["article_records"]) for r in recall} == {203}
+    assert sorted(int(r["numerator"]) for r in recall) == [80, 91, 273, 340]
+    save_csv(OUT / "archived_reference_recall.csv", recall)
+    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10.5,
+                         "axes.spines.top": False, "axes.spines.right": False,
+                         "pdf.fonttype": 42})
+    fig, axes = plt.subplots(1, 2, figsize=(6.5, 2.9), layout="constrained")
+    y = np.array([1, 0])
+    axes[0].scatter([100 * float(r["precision_before"]) for r in displayed], y, color="#557587", marker="o", label="Before", zorder=3)
+    axes[0].scatter([100 * float(r["precision_after"]) for r in displayed], y, color="#15384d", marker="s", label="After", zorder=3)
+    for r, yi in zip(displayed, y):
+        axes[0].plot([100 * float(r["precision_before"]), 100 * float(r["precision_after"])], [yi, yi], color="#a6b9c3")
+    axes[0].set(yticks=y, yticklabels=["Reviewer 1", "Reviewer 2"], xlabel="Candidate precision (%)", xlim=(60, 85), ylim=(-.6, 1.6))
+    axes[0].legend(frameon=False, loc="lower right")
+    for r, yi in zip(displayed, y):
+        x = 100 * float(r["precision_gain"])
+        lo, hi = 100 * float(r["precision_gain_low"]), 100 * float(r["precision_gain_high"])
+        axes[1].errorbar(x, yi, xerr=[[x - lo], [hi - x]], fmt="o", color="#15384d", capsize=3)
+    axes[1].axvline(0, color="gray", linewidth=.7)
+    axes[1].set(yticks=y, yticklabels=[], xlabel="Precision gain (percentage points)", xlim=(-.5, 13), ylim=(-.6, 1.6))
+    fig.savefig(OUT / "verification.pdf")
+    plt.close(fig)
+    fig, axes = plt.subplots(1, 2, figsize=(6.5, 3.2), layout="constrained")
+    x = np.arange(3)
+    axes[0].bar(x - .18, [100 * float(r["hit_rate"]) for r in bands], .36, color="#15384d", label="Extracted forecasts")
+    axes[0].bar(x + .18, [100 * float(r["fixed_baseline"]) for r in bands], .36, color="#b8c7cc", edgecolor="#557587", hatch="//", label="Always improve")
+    axes[0].set(xticks=x, xticklabels=["Original", "Duration\nscaled", "Sign only"], ylabel="Article-weighted accuracy (%)", ylim=(0, 70))
+    axes[0].legend(frameon=False, fontsize=9, loc="upper left")
+    for r, yi in zip(labor, [1, 0]):
+        d = 100 * float(r["gap_vs_fixed"])
+        lo, hi = 100 * float(r["low"]), 100 * float(r["high"])
+        axes[1].errorbar(d, yi, xerr=[[d - lo], [hi - d]], fmt="o", color="#15384d", capsize=3)
+    axes[1].axvline(0, color="gray", linewidth=.7)
+    axes[1].set(yticks=[1, 0], yticklabels=["Unemployment", "Payroll"], xlabel="Gap versus always improve (pp)", xlim=(-40, 35), ylim=(-.7, 1.7))
+    fig.savefig(OUT / "measurement.pdf")
+    plt.close(fig)
+    for name in ["verification.pdf", "measurement.pdf"]:
+        shutil.copyfile(OUT / name, HERE / "figures" / name)
+    assert before == {name: sha(BASE / name) for name in INPUTS}
+    assert all(sha(REPO / name) == digest for name, digest in frozen.items())
+    audit = dict(input_hashes=before, annual_export_hashes_verified=222,
+                 historical_cases=250, unique_articles=249, retained=214, inclusion_agreement=233,
+                 model_calls=0, new_fits=0, rescoring=False, original_inputs_unchanged=True)
+    (OUT / "numeric_audit.json").write_text(json.dumps(audit, indent=2) + "\n")
+    supplemental = HERE / "supplementary"
+    supplemental.mkdir(exist_ok=True)
+    for path in OUT.glob("*.csv"):
+        shutil.copyfile(path, supplemental / path.name)
+    return audit
+
+
+def compile_paper():
+    build = OUT / "latex"
+    build.mkdir(exist_ok=True)
+    for run in range(1, 4):
+        compiler = shutil.which("pdflatex") or "/Library/TeX/texbin/pdflatex"
+        proc = subprocess.run([compiler, "-interaction=nonstopmode",
+                               "-halt-on-error", f"-output-directory={build}", "main.tex"],
+                              cwd=HERE, capture_output=True, text=True)
+        (build / f"run-{run}.txt").write_text(proc.stdout + proc.stderr)
+        if proc.returncode:
+            raise RuntimeError(f"LaTeX failed; inspect {build / f'run-{run}.txt'}")
+    log = (build / "main.log").read_text()
+    warnings = [line for line in log.splitlines() if "Overfull" in line or "undefined" in line or "LaTeX Warning" in line]
+    shutil.copyfile(build / "main.pdf", HERE / "manuscript.pdf")
+    document = fitz.open(HERE / "manuscript.pdf")
+    text = " ".join(" ".join(p.get_text().split()) for p in document)
+    assert "bodeb@" not in text.lower() and "Bode Bosell" not in text
+    assert not document.metadata.get("author")
+    assert not any(term in text for term in ["Writing prompt", "[Pending]", "[Match first]", "[Insert"])
+    render = OUT / "rendered"
+    render.mkdir(exist_ok=True)
+    for old_page in render.glob("page-*.png"):
+        old_page.unlink()
+    for i, page in enumerate(document, 1):
+        page.get_pixmap(matrix=fitz.Matrix(1.4, 1.4)).save(render / f"page-{i}.png")
+    refs = (HERE / "references.tex").read_text()
+    keys = re.findall(r"\\bibitem\[[^\n]*?\]\{([^}]+)\}", refs)
+    cites = {key.strip() for group in re.findall(r"\\cite\w*\{([^}]+)\}", (HERE / "main.tex").read_text()) for key in group.split(",")}
+    assert len(keys) == len(set(keys)) == 29 and set(keys) == cites
+    counter = shutil.which("texcount") or "/Library/TeX/texbin/texcount"
+    counted = subprocess.run([counter, "-sum=1,1,1,0,0,0,0", "-brief", "main.tex"],
+                             cwd=HERE, capture_output=True, text=True, check=True)
+    words = int(re.search(r"^(\d+): File:", counted.stdout, re.M).group(1))
+    receipt = dict(pages=len(document), citation_keys=len(keys), all_references_cited=True,
+                   manuscript_words=words,
+                   word_count_convention="Abstract, prose, headings, captions, table text and notes; references and symbolic mathematics excluded",
+                   author_metadata_empty=True, drafting_prompts_absent=True, warnings=warnings,
+                   pdf_sha256=sha(HERE / "manuscript.pdf"))
+    (OUT / "build_receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
+    print(json.dumps(receipt, indent=2))
+    return receipt
+
+
+def package():
+    """Keep author details and editorial history out of the review package."""
+    candidates = [HERE / name for name in ["main.tex", "references.tex", "sn-jnl.cls", "manuscript.pdf"]]
+    candidates += sorted((HERE / "figures").glob("*.pdf"))
+    candidates += sorted(p for p in (HERE / "supplementary").iterdir() if p.is_file())
+    with zipfile.ZipFile(HERE / "anonymous_submission.zip", "w", zipfile.ZIP_DEFLATED) as archive:
+        for path in candidates:
+            archive.write(path, path.relative_to(HERE).as_posix())
+        archive.writestr("README.txt", "Anonymous author-review manuscript for Quality & Quantity.\n"
+                          "Compile main.tex with pdflatex three times.\n"
+                          "See supplementary/README.md for source-free tables and figure reproduction.\n"
+                          "No private author worksheet or editorial history is included.\n"
+                          "Author approval and declarations are required before submission.\n")
+    manifest = {p.relative_to(HERE).as_posix(): sha(p) for p in candidates}
+    manifest["anonymous_submission.zip"] = sha(HERE / "anonymous_submission.zip")
+    (HERE / "review" / "final_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    pdf_output = REPO / "output/pdf"
+    pdf_output.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(HERE / "manuscript.pdf", pdf_output / "Sol_paper.pdf")
+
+
+if __name__ == "__main__":
+    assemble()
+    compile_paper()
+    package()

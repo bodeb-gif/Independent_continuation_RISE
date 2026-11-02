@@ -1,0 +1,15 @@
+manuscript_location,saved_input_relative_to_data_scored_proquest,evidence,qualification
+Section 3.1,inventory.json; descriptive/summary.json,"Raw/verified counts, article coverage, deterministic eligibility",Different populations; not additive; exports are not full retrieval denominators
+Table 1; supplementary precision figure,important_findings_20261024/verification_effects.csv; reverify300_20261022/paired_comparison.json,"Candidate precision, accepted losses, retention and intervals",Historical 250 only; one unresolved model verdict retained; conditional on human reference
+Section 4.1,important_findings_20261024/verification_tests.csv,Fisher and McNemar tests,Six-test Holm family; neither population recall nor repeated-model-call uncertainty
+Table 2,reverify300_20261022/summary.json,Literal field agreement conditional on reviewer inclusion,Changing supports; unchanged surviving attributes; four displayed fields
+Section 5; supplementary recall table,recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/earlier_validations/comparison/recall_metrics.csv,Original-reference paired detection and supported interpretation,203 articles; 532 forecasts; no latest-reviewer rate; reference/matching uncertainty excluded from bootstrap
+Sections 3.3 and 5,recall_215_20261025_v1/reviewer2_human_attestation_20261101.json,Author confirms latest inventory is a human review,Separate from earlier generated-file metadata; not an adjudication or new matching result
+Table 3; Figure 1 left,benchmark_interpretation_v2/primary_comparisons.csv,Three scoring bands on common employment support,Verified/machine_stated_non_NBER/employment/all/original_fixed; pointwise intervals
+Table 3; Figure 1 right,alternative_targets_v1/primary_comparisons.csv,Unemployment and payroll sign-only comparisons,Verified/employment/always_improve/frozen_sign and alternative_sign; both intervals span zero
+Section 6.1,alternative_targets_v1/primary_comparisons.csv,Always-flat alternative benchmark,Common employment support; frozen_original_band/always_flat; benchmark choice distinct from arithmetic validity
+Section 6.2,alternative_targets_v1/label_disagreement.csv,Labor target label disagreement,Article-weighted sign-only discrepancy is not proof either target matches all sources
+Table 4 points,target_robustness_v1/comparisons.csv,Five separately weighted topic/all-topic populations,Verified/all_legacy/article/five-year rows; original low/high are pointwise
+Table 4 intervals,important_findings_20261024/accuracy_tail_refinement.csv,Adjusted interval refinement,Five-year displayed rows; five populations by three block lengths; conditional local family
+Source preservation,important_findings_20261024/source_verification.json,Frozen SHA256 values for all 222 annual exports,Checked before and after assembly; originals unchanged
+Scoring definitions,../../../src/proquest_descriptive.py; ../../../src/proquest_target_robustness.py,Deterministic outcome and weighting implementation,Repository-relative source paths; do not substitute old LOC scoring conventions

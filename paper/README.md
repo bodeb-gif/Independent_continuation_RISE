@@ -1,5 +1,10 @@
 # ProQuest paper workspace
 
+The new complete **Quality & Quantity** manuscript is in
+[`Sol_paper`](../Sol_paper/README.md), with an anonymous PDF, editable sources,
+supporting tables, and an iterative review record. It analyzes the annual
+1900–2010 ProQuest corpus. The earlier JCSS work described below is retained.
+
 This folder holds the paper on economic forecasts reported in selected US
 newspapers, 1900–2026. The current Journal of Computational Social Science
 author-review draft includes the two-reviewer, 300-claim audit, additional
@@ -9,6 +14,14 @@ verification-pass comparisons, and separate historical and modern analyses.
 - [Editable manuscript](manuscript/low_cost_extraction.tex)
 - [Self-contained Overleaf ZIP](../output/overleaf/jcss_submission.zip)
 - [Submission details still needed](submission/jcss/READINESS.md)
+- [Ranked findings and paper-building template](planning/jcss_ranked_findings_template.md)
+- [Quality & Quantity template and ranked outline](planning/quality_quantity_template.md)
+
+The author selected Quality & Quantity for the new template on November 1.
+Start with its ranked outline and the anonymous author-year manuscript skeleton
+under `paper/templates/quality_quantity/`. Author identities and declarations
+are prepared in a separate private portal worksheet. The earlier JCSS template
+remains an alternative; the existing canonical manuscript is unchanged.
 
 The abstract combines corpus and descriptive audit totals. The paper excludes
 LOC material and has shortened appendices. Earlier outlines and the old split

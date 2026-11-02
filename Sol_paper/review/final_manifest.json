@@ -1,0 +1,21 @@
+{
+  "main.tex": "8f8cf06a58e686bb30a567c4ca15cc61fa61185470736b6bf47492f5181e87ed",
+  "references.tex": "870eec760b119ae98988afa211a4ce02efe0ddf70f796bb3c9f93006a8555be6",
+  "sn-jnl.cls": "36d0c3273a59d48dc6a9c7b080dfa1ec50dc10229d8751568d1f2e490ffa5ecc",
+  "manuscript.pdf": "f164ea4f984a110e4b0d705251f8586ea2d8d65338759953af31da7da2122865",
+  "figures/measurement.pdf": "4c17d64f8347b10b4804fb529fdf60acb64d219bb0e65d348118095100c5512b",
+  "figures/verification.pdf": "8fa93707d88acceeffebbc895ee5d606b4835283c82a2e658502c7ad3c7c54a9",
+  "supplementary/README.md": "2cb32122ccdb04919bf7b17d0f239ec71d68c2d9b0f07f8c87784d543019e147",
+  "supplementary/archived_reference_recall.csv": "481e7d4a16eaf4b874cf6c653ac14f124cbf7ee1c1a99be1141e95229d4f35ca",
+  "supplementary/employment_bands.csv": "e21d0e058b5e19cc48e7f3fb0de15c3d18fcf851130b3e4b5c6aafa04569708d",
+  "supplementary/evidence_map.csv": "4e660cce83ea2b4b8cc6a97d34ee3985d69d9f34bb72fd1beec63ae95a3a1e96",
+  "supplementary/field_agreement.csv": "092cbf04a95b146caf185d4d40d97f944d417100995901242e932449ab55aaa0",
+  "supplementary/labor_targets.csv": "fd71c783cc665a5c7bf387d33805feb45ad732c3727f3577b36824d1e28a0837",
+  "supplementary/reproduce_figures.py": "c2fb8b03d2125fa014f20e79a5b868c5525add68385aec13c5d4cbaebdf2a049",
+  "supplementary/topic_adjusted_intervals.csv": "cd343f4670cd779040d4f2449b2df4ff30650e9d50f72659c9fbb8a7a13e2643",
+  "supplementary/topic_estimates.csv": "c90f825b454259252f76cafa03d2dee7479e444c3237c7e2cd810b69d5036fd2",
+  "supplementary/verification_cases_anonymous.csv": "cd3b75abe1ced21002d5d917a80c916a9b60e6529828d5a7d10442028208316e",
+  "supplementary/verification_effects.csv": "6ee09a831be8ecfaca139aadd94b6f9a0e671dc25f459de7d665678244adce0c",
+  "supplementary/verification_tests.csv": "ed3ff2e0cfb2660667755db89723a57c201988ae2262070ffb8479b300567f3a",
+  "anonymous_submission.zip": "9c6673db2965004a88f463b51e6ccf1588d635a54554309c0e8d59c874bc93d3"
+}
