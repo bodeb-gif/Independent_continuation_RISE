@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/bodebosell/Documents/GitHub/Bode_Econ/tests/test_proquest_prepare_inputs.py", line 8, in <module>
+    from proquest_prepare_inputs import normalize,combine_history,attach_outcomes
+  File "/Users/bodebosell/Documents/GitHub/Bode_Econ/src/proquest_prepare_inputs.py", line 17, in <module>
+    from proquest_rnn_runner import REQUIRED, digest, eligible, new_output
+  File "/Users/bodebosell/Documents/GitHub/Bode_Econ/src/proquest_rnn_runner.py", line 18, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

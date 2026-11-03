@@ -1,0 +1,49 @@
+{
+  "input_hashes": {
+    "modern_analysis_v1/claim_summary.json": "be8699ac43d490d64848db851d1399ab4242303999269f7b2dfa43b5ba5fa31b",
+    "modern_analysis_v1/claim_outcomes.csv.gz": "6e97b9e4ab0c73564c85f33e124bfcc26d65639c73d105b7a670848b49208981",
+    "modern_analysis_v1/claim_metrics.csv": "ccffd8b21ab10828fc2fee85610f9c2623911f56b96c1c40a827464133d723de",
+    "modern_analysis_v1/run_manifest.json": "0db0f498bdc332325f390f1328eb8ef43810346a3692acc44eae98bebfa03cbd",
+    "reverify300_20261022/paired_comparison.json": "ca5fe8e60f7abda44c30c4dbd1bd047343f2e00e5e70bd8c22d9386ffb86b2a6",
+    "reverify300_20261022/summary.json": "b402a6591b4248f6057ba185e8279360f7c9dac0843e3c319e5ca594cbbbc93c"
+  },
+  "source_export_hashes": {
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2011.export.jsonl": "c70022e489052a5488e353cc40ea269c095cdb2a1870e7dbfda8fc667aa3a7da",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2012.export.jsonl": "01cacdd7162ed860c3f705205d8c28d3c8ba7bf18d6bb2c9c649b1c34b0e4669",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2013.export.jsonl": "5f18be017c4bb4d5d427b4d7e18fa60dbd86dc7677576bb438a9946f46e9f641",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2014.export.jsonl": "844958f36106fd5ed448f62176b13913cc4ca3bf60e32e7eede679caf08baac6",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2015.export.jsonl": "a805b2ff719d4e8056f38914ab09621292f460a74fbf5366827c34405d40e595",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2016.export.jsonl": "462d1286291cca19efa83e12f1214e362cca249174f58689059c7bf83921c89d",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2017.export.jsonl": "b18817ec88cb7d1cc5b7f00bbc742dc41a7c5698fbaafc4851b8722f691444f5",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2018.export.jsonl": "d102e1caf3feb7385e073c68a4f5855eb3e87e3bd7aa40e248ff931b85772d0e",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2019.export.jsonl": "fbf05080ce94c4bd4f26b0b2856f7d72c345539a9c0d45fa1863fc6b5c9ca685",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2020.export.jsonl": "cd5c3f4709cd8125b3690deabbf64921ebc753fd36386aa755e4001e05e3f0c8",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2021.export.jsonl": "bd2a40504056c426441ba036303ccefe6e13ab8ae17dbe04a881e83d522b9624",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2022.export.jsonl": "fb92c7a46fec66196d5524ba74f89e831d12e78bf91b8bd4b386f668ee0ff592",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2023.export.jsonl": "e5a06d9c2be79ee9574b3ea2100c9a238d5043aad199e040b1d10d62f6fd2ea9",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2024.export.jsonl": "15cd4a36d9aeefd3dd747039a4984d35a02ef4734055e270abec2b397810c646",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2025.export.jsonl": "d5bb7bbf8f86a275b0ce79096a75bc439e601a761fe357ad529d935f52a41e03",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2026.export.jsonl": "61d65c58ee8f3274589721c1b5df34519714178dc8d1ab17f292e31233b0cdb5"
+  },
+  "reference_hashes": {
+    "data/scored/proquest/modern_analysis_v1/reference/fred_INDPRO.csv": "a31dbb5933696e55a60e2dc44536ddde300a024e6c40022eabde1d2a0fd0e8f5",
+    "data/scored/proquest/modern_analysis_v1/reference/fred_CPIAUCNS.csv": "3d61f656df56ff3b738a066ce87fb086945bd7d19f6fedd2c0d16e352273440d",
+    "data/scored/proquest/modern_analysis_v1/reference/fred_UNRATE.csv": "0c99be07bd92f467672c4f0c5fd160b24fbb0b587ca1612867468a07f28a555f",
+    "data/scored/proquest/modern_analysis_v1/reference/fred_USREC.csv": "50a6d6f351c2a190f0ddc926956afbba791ee69b86c70bda4fdcbbe28bf16feb",
+    "data/scored/proquest/modern_analysis_v1/reference/shiller_ie_data.xls": "044196dafe44c3030b2facbdea023975b3f6aa68b4e52f8f9bafc403e19589c1"
+  },
+  "modern_annual_exports_verified": 16,
+  "modern_validation_cases": 50,
+  "human_reviewers": 2,
+  "human_validation_complete": true,
+  "retained_after_extra_pass": 43,
+  "inclusion_agreement": 42,
+  "eligible_claims": 56886,
+  "eligible_articles": 23775,
+  "saved_hit_labels_reproduced": 56886,
+  "same_outcome_rules": true,
+  "model_calls": 0,
+  "new_fits": 0,
+  "original_scores_changed": false,
+  "outcome_function_sha256": "da35636f270609430f0690be80ae88285e28c4298ed5597be9ad4b99776606ec"
+}

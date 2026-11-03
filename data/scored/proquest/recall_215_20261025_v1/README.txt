@@ -1,5 +1,16 @@
 ProQuest whole-article recall review — 215 articles
 
+Completion clarification (November 2, 2026)
+
+Both human reviewers completed source-based recall extraction for the same 215
+historical articles. The author explicitly reconfirmed: "We finished it. All
+human-extracted." See human_completion_confirmation_20261102.json. The saved
+numerical raw/retained comparison uses the first human reference; the second
+completed human inventory is preserved separately. Do not describe human recall
+review as unfinished or treat a separately missing manual filename as evidence
+against the confirmed completion. Earlier status and original artifact metadata
+below are retained as historical records, not current completion requirements.
+
 Current reviewer provenance (November 1, 2026)
 
 The author confirms that the latest exported 215-article pass was completed by

@@ -32,6 +32,17 @@ for i, e in enumerate(displayed, 1):
     assert len(accepted) == int(e["valid_before"])
     assert sum(int(r["keep"]) for r in accepted) == int(e["valid_after"])
     assert len(accepted) - sum(int(r["keep"]) for r in accepted) == int(e["valid_lost"])
+modern = rows("verification_cases_modern_anonymous.csv")
+assert len(modern) == len({r["article_cluster"] for r in modern}) == 50
+assert sum(int(r["keep"]) for r in modern) == 43
+assert sum(r["reviewer1"] == r["reviewer2"] for r in modern) == 42
+for i, e in enumerate(rows("modern_verification_effects.csv"), 1):
+    accepted = [r for r in modern if r[f"reviewer{i}"] == "include"]
+    assert len(accepted) == int(e["valid_before"])
+    assert sum(int(r["keep"]) for r in accepted) == int(e["valid_after"])
+    assert abs(float(e["precision_after"]) - int(e["valid_after"])/43) < 1e-12
+for r in rows("modern_economic_comparisons.csv"):
+    assert abs(float(r["hit_rate"]) - float(r["fixed_baseline"]) - float(r["gap_vs_fixed"])) < 1e-12
 bands = rows("employment_bands.csv")
 labor = rows("labor_targets.csv")
 

@@ -1,7 +1,12 @@
 # Active analysis scope
 
-Analyze only the annual ProQuest economy claims (1900–2010) in
+Analyze the annual ProQuest economy claims (1900–2010) in
 `data/proquest/verified/`, with `data/proquest/raw/` as a sensitivity set.
+The author explicitly authorized including the validated modern 2011–2026
+claims on November 2, 2026, using the same method. Modern source exports are in
+`data/proquest/modern/20261020/verified/`; saved results and human validation
+must be included where relevant, with period-specific denominators. See
+`docs/publication/MODERN_PAPER_INCLUSION_20261102.md`.
 LOC pages/claims are for extraction validation only. Exclude old crisis-window
 exports from analysis. The historical LOC pipeline/results remain on main but
 must not be pooled into ProQuest results.

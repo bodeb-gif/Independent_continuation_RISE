@@ -1,11 +1,11 @@
 {
-  "pages": 16,
+  "pages": 17,
   "citation_keys": 29,
   "all_references_cited": true,
-  "manuscript_words": 5000,
+  "manuscript_words": 5460,
   "word_count_convention": "Abstract, prose, headings, captions, table text and notes; references and symbolic mathematics excluded",
   "author_metadata_empty": true,
   "drafting_prompts_absent": true,
   "warnings": [],
-  "pdf_sha256": "f164ea4f984a110e4b0d705251f8586ea2d8d65338759953af31da7da2122865"
+  "pdf_sha256": "1fd2fa3f948327dccf8c17ac58f243476aa66f618347265219b811443c874671"
 }

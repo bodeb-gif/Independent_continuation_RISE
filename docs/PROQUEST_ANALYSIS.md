@@ -1,5 +1,11 @@
 # ProQuest-only analysis
 
+November 2 paper scope update: the author explicitly authorized including the
+validated modern 2011–2026 claims under the same method. `Sol_paper/` includes
+both periods and their human validation, with period-specific denominators.
+See `publication/MODERN_PAPER_INCLUSION_20261102.md`. The historical pipeline
+instructions below remain applicable to the 1900–2010 set.
+
 The active analysis corpus is the annual ProQuest economy export, 1900–2010.
 Use `data/proquest/verified/` as the primary machine-filtered set and
 `data/proquest/raw/` for extraction/filter sensitivity checks. Both contain

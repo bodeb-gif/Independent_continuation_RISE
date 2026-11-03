@@ -2,8 +2,9 @@
 
 The new complete **Quality & Quantity** manuscript is in
 [`Sol_paper`](../Sol_paper/README.md), with an anonymous PDF, editable sources,
-supporting tables, and an iterative review record. It analyzes the annual
-1900–2010 ProQuest corpus. The earlier JCSS work described below is retained.
+supporting tables, and an iterative review record. It includes the annual
+1900–2026 ProQuest claims and completed historical and modern human validation.
+The earlier JCSS work described below is retained.
 
 This folder holds the paper on economic forecasts reported in selected US
 newspapers, 1900–2026. The current Journal of Computational Social Science

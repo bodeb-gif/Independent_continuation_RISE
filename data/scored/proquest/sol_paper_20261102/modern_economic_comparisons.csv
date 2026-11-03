@@ -1,0 +1,6 @@
+period,topic,n_claims,n_articles,weighting,hit_rate,fixed_baseline,gap_vs_fixed,inference
+2011-2026,general_business,33509,17901,equal_article,0.23490016421766047,0.31680118981317235,-0.08190102559551188,Descriptive comparison; no modern significance claim
+2011-2026,markets,9234,5819,equal_article,0.3618884450354381,0.7526141103173241,-0.39072566528188596,Descriptive comparison; no modern significance claim
+2011-2026,prices,6750,4707,equal_article,0.44177546658426203,0.7366037687261396,-0.2948283021418776,Descriptive comparison; no modern significance claim
+2011-2026,employment,7393,5309,equal_article,0.28950524266968036,0.5560243611477366,-0.2665191184780562,Descriptive comparison; no modern significance claim
+2011-2026,all_topics,56886,23775,equal_article,0.28676243189020895,0.464143593277582,-0.17738116138737303,Descriptive comparison; no modern significance claim

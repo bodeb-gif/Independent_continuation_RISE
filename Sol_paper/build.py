@@ -1,4 +1,4 @@
-"""Assemble saved historical evidence and compile the Sol_paper manuscript.
+"""Assemble historical and authorized modern evidence for Sol_paper.
 
 No network, model calls, fitting, rescoring, or modifications of source exports.
 Derived audit tables and figures go under data/scored/proquest/sol_paper_20261102.
@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import sys
 import zipfile
+from functools import lru_cache
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
@@ -44,6 +45,11 @@ INPUTS = [
     "target_robustness_v1/comparisons.csv",
     "inventory.json",
     "descriptive/summary.json",
+    "recall_215_20261025_v1/human_completion_confirmation_20261102.json",
+    "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/article_summary.csv",
+    "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/categorical_claims.csv",
+    "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/earlier_validations/original_validation.csv",
+    "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/earlier_validations/comparison/proquest_recall215_comparison_20261027.json",
 ]
 
 
@@ -159,6 +165,33 @@ def assemble():
     assert {int(r["article_records"]) for r in recall} == {203}
     assert sorted(int(r["numerator"]) for r in recall) == [80, 91, 273, 340]
     save_csv(OUT / "archived_reference_recall.csv", recall)
+    # Human provenance follows the author's explicit confirmations, not the
+    # superseded model-attribution strings inside the unchanged source archive.
+    confirmation = read(INPUTS[16])
+    assert confirmation["human_extraction_complete"] is True
+    assert confirmation["reviewer_type"] == "human" and confirmation["reviewer_count"] == 2
+    articles = rows(INPUTS[17])
+    latest = rows(INPUTS[18])
+    first = rows(INPUTS[19])
+    comparison = read(INPUTS[20])
+    assert len(articles) == len({r["page_id"] for r in articles}) == 215
+    assert {r["page_id"] for r in articles} == {str(r["page_id"]) for r in comparison["articles"]}
+    assert len(latest) == sum(int(r["forecasts"]) for r in articles) == 463
+    assert sum(int(r["unclear"]) for r in articles) == 135
+    assert sum(int(r["forecasts"]) == 0 for r in articles) == 107
+    groups = Counter(r["reference_group"] for r in first)
+    assert groups == {"claims": 543, "unclear_candidates": 50, "unresolved_candidates": 47}
+    completion = [
+        dict(reviewer="human_1", reviewer_type="human", articles_completed=215,
+             extraction_status="complete", definite_forecasts=543, uncertain_candidates=50,
+             source_support_unresolved_candidates="47", zero_definite_forecast_articles="not tabulated here",
+             quantitative_comparison="Reported raw/retained recall percentages use this reference"),
+        dict(reviewer="human_2", reviewer_type="human", articles_completed=215,
+             extraction_status="complete", definite_forecasts=463, uncertain_candidates=135,
+             source_support_unresolved_candidates="not separately classified", zero_definite_forecast_articles="107",
+             quantitative_comparison="Completed separate inventory; no second reviewer-specific percentage inferred"),
+    ]
+    save_csv(OUT / "human_recall_completion.csv", completion)
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10.5,
                          "axes.spines.top": False, "axes.spines.right": False,
                          "pdf.fonttype": 42})
@@ -198,6 +231,8 @@ def assemble():
     assert all(sha(REPO / name) == digest for name, digest in frozen.items())
     audit = dict(input_hashes=before, annual_export_hashes_verified=222,
                  historical_cases=250, unique_articles=249, retained=214, inclusion_agreement=233,
+                 human_recall_reviewers=2, human_recall_articles_each=215,
+                 human_recall_extraction_complete=True,
                  model_calls=0, new_fits=0, rescoring=False, original_inputs_unchanged=True)
     (OUT / "numeric_audit.json").write_text(json.dumps(audit, indent=2) + "\n")
     supplemental = HERE / "supplementary"
@@ -250,6 +285,111 @@ def compile_paper():
     return receipt
 
 
+def assemble_modern():
+    """Use completed human validation and unchanged dated outcome definitions."""
+    import pandas as pd
+    sys.path.insert(0, str(REPO / "src"))
+    import proquest_descriptive as descriptive
+
+    package_dir = REPO / "data/proquest/modern/20261020"
+    manifest = json.loads((package_dir / "manifest.json").read_text())
+    source_hashes = {str((package_dir / r["path"]).relative_to(REPO)): r["sha256"]
+                     for r in manifest["files"]}
+    assert len(source_hashes) == 16
+    assert all(sha(REPO / name) == digest for name, digest in source_hashes.items())
+    names = ["modern_analysis_v1/claim_summary.json", "modern_analysis_v1/claim_outcomes.csv.gz",
+             "modern_analysis_v1/claim_metrics.csv", "modern_analysis_v1/run_manifest.json",
+             "reverify300_20261022/paired_comparison.json", "reverify300_20261022/summary.json"]
+    before = {name: sha(BASE / name) for name in names}
+    summary = read(names[0])
+    reference_hashes = {r["file"]: r["sha256"] for r in summary["references"].values()}
+    assert all(sha(REPO / name) == digest for name, digest in reference_hashes.items())
+    paired = read(names[4])
+    cases = [r for r in paired if r["sampling_frame"] == "modern_2011_2026"]
+    assert len(cases) == 50 and sum(kept(r) for r in cases) == 43
+    ids = sorted({r["source_metadata"]["page_id"] for r in cases})
+    assert len(ids) == 50
+    clusters = {key: f"M{index:03d}" for index, key in enumerate(ids, 1)}
+    counts = Counter(int(r["publication_date"][:4]) for r in cases)
+    assert counts == {year: 4 if year in [2011, 2026] else 3 for year in range(2011, 2027)}
+    assert sum(r["reviewer1_decision"] == r["reviewer2_decision"] for r in cases) == 42
+    anon = [dict(case=f"M{i:03d}", article_cluster=clusters[r["source_metadata"]["page_id"]],
+                 publication_year=int(r["publication_date"][:4]), batch=r["batch"],
+                 reviewer1=r["reviewer1_decision"], reviewer2=r["reviewer2_decision"],
+                 keep=int(kept(r)), model_status=r["new_status"])
+            for i, r in enumerate(cases, 1)]
+    save_csv(OUT / "verification_cases_modern_anonymous.csv", anon)
+    effects = []
+    for i, expected in [(1, (35, 32, 4, 3)), (2, (33, 31, 5, 2))]:
+        valid = [r for r in cases if r[f"reviewer{i}_decision"] == "include"]
+        after = sum(kept(r) for r in valid)
+        removed = sum(r[f"reviewer{i}_decision"] == "exclude" and not kept(r) for r in cases)
+        assert (len(valid), after, removed, len(valid) - after) == expected
+        effects.append(dict(reviewer=f"reviewer{i}", n=50, kept=43, valid_before=len(valid),
+                            valid_after=after, invalid_removed=removed, valid_lost=len(valid)-after,
+                            precision_before=len(valid)/50, precision_after=after/43,
+                            precision_gain=after/43-len(valid)/50, valid_retention=after/len(valid),
+                            inference="Descriptive year-stratified sample; no significance claim"))
+    save_csv(OUT / "modern_verification_effects.csv", effects)
+    fields = read(names[5])["field_comparison"]["modern_2011_2026"]
+    field_rows = [dict(reviewer=reviewer, field=field,
+                       before_matches=d["before"]["matches"], before_n=d["before"]["denominator"],
+                       after_matches=d["after"]["matches"], after_n=d["after"]["denominator"])
+                  for reviewer, data in fields.items() for field, d in data.items()]
+    save_csv(OUT / "modern_field_agreement.csv", field_rows)
+    all_rows = pd.read_csv(BASE / names[1], dtype={"page_id": str})
+    assert len(all_rows) == 91099
+    reasons = all_rows.unscorable_reason.fillna("").value_counts().to_dict()
+    assert reasons == {"": 56886, "unsupported_scope_topic_direction_or_horizon": 32604,
+                       "unmatured": 1138, "reference_gap": 471}
+    eligible = all_rows[all_rows.scorable].copy()
+    assert len(eligible) == summary["scored_claims"] == 56886
+    assert eligible.page_id.nunique() == summary["scored_articles"] == 23775
+    previous_reference_dir = descriptive.REF
+    try:
+        descriptive.REF = BASE / "modern_analysis_v1/reference"
+        series, _ = descriptive.load_reference()
+    finally:
+        descriptive.REF = previous_reference_dir
+
+    @lru_cache(maxsize=None)
+    def outcome(topic, month, horizon):
+        return descriptive.realized_outcome(series, topic, month, horizon)
+
+    realized = [outcome(r.topic, r.month, int(r.horizon_used)) for r in eligible.itertuples()]
+    assert all(value[2] is None for value in realized)
+    actual = np.array([value[0] for value in realized])
+    assert np.array_equal((actual == eligible.predicted_norm.to_numpy()).astype(float), eligible.hit.to_numpy())
+    baseline = eligible.topic.map({"general_business": "improve", "markets": "improve",
+                                   "prices": "up", "employment": "down"}).to_numpy()
+    eligible["fixed_baseline_hit"] = (actual == baseline).astype(float)
+    economic = []
+    for topic in ["general_business", "markets", "prices", "employment", "all_topics"]:
+        group = eligible if topic == "all_topics" else eligible[eligible.topic == topic]
+        means = group.groupby("page_id")[["hit", "fixed_baseline_hit"]].mean().mean()
+        economic.append(dict(period="2011-2026", topic=topic, n_claims=len(group),
+                             n_articles=int(group.page_id.nunique()), weighting="equal_article",
+                             hit_rate=float(means.hit), fixed_baseline=float(means.fixed_baseline_hit),
+                             gap_vs_fixed=float(means.hit-means.fixed_baseline_hit),
+                             inference="Descriptive comparison; no modern significance claim"))
+    saved = next(r for r in rows(names[2]) if r["model"] == "gru_ensemble__baseline" and r["weighting"] == "equal_article")
+    assert abs(economic[-1]["hit_rate"] - float(saved["prevalence"])) < 1e-12
+    save_csv(OUT / "modern_economic_comparisons.csv", economic)
+    assert before == {name: sha(BASE / name) for name in names}
+    assert all(sha(REPO / name) == digest for name, digest in {**source_hashes, **reference_hashes}.items())
+    audit = dict(input_hashes=before, source_export_hashes=source_hashes, reference_hashes=reference_hashes,
+                 modern_annual_exports_verified=16, modern_validation_cases=50, human_reviewers=2,
+                 human_validation_complete=True, retained_after_extra_pass=43, inclusion_agreement=42,
+                 eligible_claims=56886, eligible_articles=23775, saved_hit_labels_reproduced=56886,
+                 same_outcome_rules=True, model_calls=0, new_fits=0, original_scores_changed=False,
+                 outcome_function_sha256=sha(REPO / "src/proquest_descriptive.py"))
+    (OUT / "modern_numeric_audit.json").write_text(json.dumps(audit, indent=2) + "\n")
+    for name in ["verification_cases_modern_anonymous.csv", "modern_verification_effects.csv",
+                 "modern_field_agreement.csv", "modern_economic_comparisons.csv"]:
+        shutil.copyfile(OUT / name, HERE / "supplementary" / name)
+    return audit
+
+
 def package():
     """Keep author details and editorial history out of the review package."""
     candidates = [HERE / name for name in ["main.tex", "references.tex", "sn-jnl.cls", "manuscript.pdf"]]
@@ -273,5 +413,6 @@ def package():
 
 if __name__ == "__main__":
     assemble()
+    assemble_modern()
     compile_paper()
     package()

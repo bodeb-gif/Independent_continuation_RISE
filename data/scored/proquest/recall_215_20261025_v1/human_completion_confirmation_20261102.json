@@ -1,0 +1,19 @@
+{
+  "schema": "proquest-recall215-human-completion-confirmation-v1",
+  "date_local": "2026-11-02",
+  "provenance": "Author confirmation in conversation, reconciled with the returned export and prior attestations",
+  "author_statement": "wait wdym recall analysis is unfinished? We finished it. All human-extracted. If you don't have that, then update it.",
+  "reviewer_count": 2,
+  "reviewer_type": "human",
+  "human_extraction_complete": true,
+  "articles_per_reviewer": 215,
+  "sample_years": [1900, 2010],
+  "earlier_confirmations": [
+    "second_review_20261026/original_review_attestation_20261026.json",
+    "reviewer2_human_attestation_20261101.json"
+  ],
+  "latest_export_sha256": "66127841e6cb80e9f18f5dae0098887a976eacde79d1c05cd47a4348070dc2ac",
+  "correction": "Both human recall extraction reviews are complete. Do not describe the human recall study as unfinished, attribute these human inventories solely to a model, or treat an absent separately named manual file as evidence against the author's confirmed human review.",
+  "reported_statistics": "The archived numerical pipeline comparison is complete against the first reference inventory. The second completed human inventory is reported separately. Completion does not invent a second reviewer-specific rate or merge the two inventories into an adjudicated denominator.",
+  "preservation": "Original source exports, returned archives, extraction labels, comparison records, hashes and historical metadata remain unchanged. This confirmation updates interpretation and manuscript reporting; it does not rerun extraction or human review."
+}

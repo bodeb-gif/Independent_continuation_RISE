@@ -1,0 +1,11 @@
+# Modern claims in the paper — November 2, 2026
+
+The author explicitly requested including the modern claims in the paper and confirmed that they had completed validation without changing the method: “I did validation for them too, and did not change the method either. they are FINE to include.” This updates the earlier historical-only paper scope. It does not require a new approval or a repeat of completed human review.
+
+The source-linked audit contains 300 candidates assessed by two human reviewers: 250 historical and 50 modern. Modern sampling covers all sixteen years, 2011–2026, with four candidates in each endpoint year and three in every intervening year. Reviewer 1 accepts 35/50 and reviewer 2 accepts 33/50; their inclusion decisions agree on 42/50. The same additional verification pass retains 43 modern candidates, including 32 and 31 accepted by the two reviewers, respectively. These completed modern judgments belong in the paper's main validation results.
+
+The modern exports contain 91,118 retained candidates. The saved dated analysis excludes nineteen default-kept exceptions, leaving 91,099 primary inputs. Under the same deterministic outcome definitions, 56,886 mature and supported claims from 23,775 articles are evaluated. Eligibility, the October 20 reference snapshots, and the three-month outcome-maturity allowance are retained. Original files, labels, reference vintages, and existing model parameters remain unchanged.
+
+The paper reports historical and modern estimates with their own denominators. Distinct sampling frames and outcome availability do not prevent including both periods; they require explicit labels. Neither the 50-candidate modern audit nor the 215-article historical recall study should silently acquire the other's sampling denominator. Whole-article recall coverage remains historical.
+
+The inclusion adds modern source-validation findings and descriptive economic comparisons to the measurement paper. It does not require adding the separate recession-probability project or claiming a newly established predictive-model advantage. Human validation and the author's confirmation of an unchanged method are accepted as part of the research record.

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/bodebosell/Documents/GitHub/Bode_Econ/tests/test_proquest_modern_analysis.py", line 7, in <module>
+    from proquest_modern_analysis import paired_blocks
+  File "/Users/bodebosell/Documents/GitHub/Bode_Econ/src/proquest_modern_analysis.py", line 15, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

@@ -1,5 +1,7 @@
 # Manuscript review record — November 2, 2026
 
+**Recall status correction:** Both human recall extraction reviews are complete for the same 215 articles. The author reaffirmed this on November 2. Earlier discussion below of an unfinished recall study or missing manual lineage must not be treated as the current completion status. The corrected manuscript reports completed human inventories separately and attributes its numerical recall percentages to the first human reference. See the correction entry at the end of this log.
+
 These are successive assistant-led checks with deliberately different questions. They are not independent reviewers, an adjudication of human labels, or a claim that no future reviewer could find an issue. The first draft is preserved in `drafts/v1_main.tex` and `drafts/v1_manuscript.pdf`.
 
 ## Pass 1: skeptical review of the first complete draft
@@ -75,3 +77,27 @@ The introduction, literature discussion, review protocol, discussion, and conclu
 The substantive numerical results and original exports are unchanged. The revision preserves accepted-forecast losses, the distinction between candidate retention and source-level recall, different reviewer exposure, the unmatched latest human recall inventory, uncertainty spanning zero in the labor-target comparisons, and the conditional scope of the price and market findings. The conclusion does not introduce a new theorem, undocumented practice, or simulation-circularity claim.
 
 All sixteen revised PDF pages were visually inspected. No clipping, overlap, broken citations, or illegible figure labels was found. The evidence map and supporting-material descriptions were renumbered to match the shorter paper. The previous nineteen-page version is preserved in `drafts/before_shortening/`. The anonymous package and repository build receipts are regenerated for this revision.
+
+## Human recall completion correction
+
+The author corrected the assistant's claim that recall analysis was unfinished: “We finished it. All human-extracted.” The prior November 1 attestation already documented two completed human recall reviews. The returned export also records 215 of 215 articles completed. The assistant had conflated completion of this human work with whether each inventory had a separate numerical pipeline-comparison table.
+
+The manuscript now states that both human source-extraction reviews are complete. It removes the absent-manual-file discussion as a purported weakness of the confirmed human review. Unchanged historical model-attribution strings inside the returned archive do not override the author's explicit identification of the human reviewers. Original archives, metadata, labels, and hashes are preserved; a new dated completion confirmation records the reporting correction.
+
+The build validates both inventories against the common frozen sample and exports `human_recall_completion.csv`: 543 definite forecasts in the first reference; 463 definite and 135 uncertain candidates in the second; 215 completed articles per human reviewer. The second inventory contains 107 articles without a definite forecast. The saved detection and supported-interpretation percentages remain attributed to the first reference, whose paired comparison uses 203 articles and 532 forecasts. No new second-reference rate or adjudicated consensus is invented.
+
+The abstract, methods, recall results, limitations, README, supporting tables, and evidence map are updated accordingly. The current manuscript remains 5,000 words. The correction withdraws “unfinished human recall review” and “missing manual file” as reasons to discount the study; broader questions about contribution and source-target interpretation remain separate scientific judgments.
+
+## Modern claims and completed modern validation
+
+The author explicitly requested including the modern claims, confirmed completed validation and an unchanged method, and allowed exceeding 5,000 words when the additions carry substantive information. The current manuscript is **5,460 words**, seventeen pages including references, with five tables and one figure. Earlier historical-only PDFs and sources are preserved in `drafts/before_modern_inclusion/`.
+
+The main text now includes the 2011–2026 exports: 91,118 retained candidates, 91,099 primary inputs after nineteen default-kept exceptions, and 56,886 mature supported claims from 23,775 articles. It reports all fifty modern human-reviewed candidates, both human references, year-stratified sampling, inclusion agreement, before/after precision, accepted losses, and substantive field agreement. Table 1 displays both periods; Table 5 reports the modern economic outcomes. The 215-article whole-source recall study remains explicitly historical, with both human reviews complete.
+
+The modern outcome function is the existing `src/proquest_descriptive.py` implementation. Using the frozen modern references reproduces all 56,886 saved modern hit/miss labels exactly. The matched constant-direction baseline is computed on those identical eligible observations, with equal article weights. All-topic modern accuracy is 28.7% against 46.4% for the baseline. Modern price and market gaps are negative; modern employment also has a negative gap. These are descriptive comparisons and do not inherit the historical multiplicity-adjusted intervals. Period differences are not presented as causal changes in forecasting ability.
+
+The build reconciles the modern 35/50 and 33/50 human acceptance counts, 32/43 and 31/43 post-filter counts, three and two accepted losses, and 42/50 inter-reviewer inclusion agreements. It verifies all sixteen modern export hashes and frozen reference hashes in addition to the 222 historical export checks. Four new source-free modern tables and a numerical audit are included. No source export, saved outcome, reference vintage, or model parameter changes; there are no new model calls or model fits.
+
+The addition was checked for factual relevance rather than padded to a new length target. The abstract, methods, tables, interpretation, conclusion, evidence map, scope instructions, and supporting-material descriptions agree on the expanded coverage and unchanged scoring rules. All seventeen rendered pages were inspected: the expanded validation table and modern-results table fit, figure labels remain legible, and no clipping, overlap, broken citations, or LaTeX warnings were found. All 29 supplied references remain cited.
+
+The required offline, scoring, and forecast suites pass again (97, 33, and 33 checks). The descriptive scoring suite and source-free reproduction script are checked separately. Two optional older model/preparation suites could not import because Torch is absent from the available environments; those files were not changed, and the manuscript builder and outcome reconciliation do not depend on Torch. This environment limitation is distinct from completion of human validation or the successful saved-outcome checks.
