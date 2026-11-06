@@ -258,7 +258,7 @@ def compile_paper():
     shutil.copyfile(build / "main.pdf", HERE / "manuscript.pdf")
     document = fitz.open(HERE / "manuscript.pdf")
     text = " ".join(" ".join(p.get_text().split()) for p in document)
-    assert "bodeb@" not in text.lower() and "Bode Bosell" not in text
+    assert "bodeb@" not in text.lower() and "Bode Bosell" not in text and "Diego Mardian" not in text
     assert not document.metadata.get("author")
     assert not any(term in text for term in ["Writing prompt", "[Pending]", "[Match first]", "[Insert"])
     render = OUT / "rendered"
@@ -270,7 +270,7 @@ def compile_paper():
     refs = (HERE / "references.tex").read_text()
     keys = re.findall(r"\\bibitem\[[^\n]*?\]\{([^}]+)\}", refs)
     cites = {key.strip() for group in re.findall(r"\\cite\w*\{([^}]+)\}", (HERE / "main.tex").read_text()) for key in group.split(",")}
-    assert len(keys) == len(set(keys)) == 29 and set(keys) == cites
+    assert len(keys) == len(set(keys)) == 30 and set(keys) == cites
     counter = shutil.which("texcount") or "/Library/TeX/texbin/texcount"
     counted = subprocess.run([counter, "-sum=1,1,1,0,0,0,0", "-brief", "main.tex"],
                              cwd=HERE, capture_output=True, text=True, check=True)
@@ -363,6 +363,17 @@ def assemble_modern():
     baseline = eligible.topic.map({"general_business": "improve", "markets": "improve",
                                    "prices": "up", "employment": "down"}).to_numpy()
     eligible["fixed_baseline_hit"] = (actual == baseline).astype(float)
+    eligible["realized"] = actual
+    distribution = []
+    for topic in ["general_business", "markets", "prices", "employment", "all_topics"]:
+        group = eligible if topic == "all_topics" else eligible[eligible.topic == topic]
+        weights = 1/group.groupby("page_id").page_id.transform("size")
+        for field in ["realized", "predicted_norm"]:
+            for label in sorted(group[field].unique()):
+                distribution.append(dict(topic=topic, field=field, label=label,
+                    n_claims=int(group[field].eq(label).sum()),
+                    article_weighted_share=float(weights[group[field].eq(label)].sum()/weights.sum())))
+    save_csv(OUT / "modern_outcome_distribution.csv", distribution)
     economic = []
     for topic in ["general_business", "markets", "prices", "employment", "all_topics"]:
         group = eligible if topic == "all_topics" else eligible[eligible.topic == topic]
@@ -385,7 +396,7 @@ def assemble_modern():
                  outcome_function_sha256=sha(REPO / "src/proquest_descriptive.py"))
     (OUT / "modern_numeric_audit.json").write_text(json.dumps(audit, indent=2) + "\n")
     for name in ["verification_cases_modern_anonymous.csv", "modern_verification_effects.csv",
-                 "modern_field_agreement.csv", "modern_economic_comparisons.csv"]:
+                 "modern_field_agreement.csv", "modern_economic_comparisons.csv", "modern_outcome_distribution.csv"]:
         shutil.copyfile(OUT / name, HERE / "supplementary" / name)
     return audit
 
@@ -414,5 +425,7 @@ def package():
 if __name__ == "__main__":
     assemble()
     assemble_modern()
+    from revision_evidence import assemble_revision
+    assemble_revision()
     compile_paper()
     package()

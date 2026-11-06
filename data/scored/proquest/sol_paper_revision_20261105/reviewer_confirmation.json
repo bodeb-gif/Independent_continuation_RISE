@@ -1,0 +1,13 @@
+{
+  "date_local": "2026-11-05",
+  "timezone": "America/Chicago",
+  "provenance": "Author reply to reviewer-provenance clarification in this conversation",
+  "question": "For reviewer provenance: who was reviewer 2 (role, relevant training, and relationship to the project), and were machine labels hidden during reviewer 1's additional 150-claim batch?",
+  "author_statement": "Diego Mardian, yes they were hidden. Me and Diego Mardian did it all by themselves",
+  "reviewer1": "Bode Bosell (author)",
+  "reviewer2": "Diego Mardian",
+  "interpretation": "The author confirms that he and Diego Mardian completed the human reviews themselves, and that machine labels were hidden during reviewer 1's additional 150-claim batch. This supplements the earlier human-completion confirmations; original labels, archives, metadata and prior attestations remain unchanged.",
+  "reviewer2_training": "Not supplied",
+  "reviewer2_relationship_to_project": "Not supplied",
+  "scope": "Provenance clarification only; no new grading, adjudication, rescoring or independence claim. Names remain outside the anonymous submission package."
+}

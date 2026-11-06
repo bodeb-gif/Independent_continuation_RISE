@@ -1,6 +1,7 @@
 """Recreate manuscript figures and check candidate counts from source-free tables.
 
-Requires numpy and matplotlib. Saved uncertainty intervals are plotted, not refitted.
+Requires numpy and matplotlib. Saved figure intervals are plotted; exploratory
+directional intervals are reproduced from source-free five-year block cells.
 """
 from pathlib import Path
 import csv
@@ -43,6 +44,25 @@ for i, e in enumerate(rows("modern_verification_effects.csv"), 1):
     assert abs(float(e["precision_after"]) - int(e["valid_after"])/43) < 1e-12
 for r in rows("modern_economic_comparisons.csv"):
     assert abs(float(r["hit_rate"]) - float(r["fixed_baseline"]) - float(r["gap_vs_fixed"])) < 1e-12
+# Reproduce the exploratory temporal intervals from source-free block cells.
+block_rows = rows("directional_blocks.csv")
+rng = np.random.default_rng(20261105)
+for r in rows("directional_association.csv"):
+    selected = sorted([b for b in block_rows if b["topic"] == r["topic"]
+                       and b["weighting"] == r["weighting"]],
+                      key=lambda b: int(b["block_start"]))
+    blocks = np.array([[float(b[k]) for k in ["tp", "fn", "fp", "tn"]]
+                       for b in selected])
+    def skill(values):
+        tp, fn, fp, tn = values.T
+        return tp/(tp+fn) + tn/(fp+tn) - 1
+    assert abs(skill(blocks.sum(axis=0).reshape(1,4))[0]-float(r["true_skill"])) < 1e-12
+    draws = rng.integers(0,len(blocks),(20000,len(blocks)))
+    values = skill(blocks[draws].sum(axis=1))
+    low, high = np.quantile(values[np.isfinite(values)], [.025,.975])
+    assert abs(low-float(r["low"])) < 1e-12
+    assert abs(high-float(r["high"])) < 1e-12
+
 bands = rows("employment_bands.csv")
 labor = rows("labor_targets.csv")
 
@@ -80,4 +100,4 @@ axes[1].set(yticks=[1, 0], yticklabels=["Unemployment", "Payroll"], xlabel="Gap 
 fig.savefig(OUT / "measurement.pdf")
 plt.close(fig)
 
-print("Precision counts verified; both figures reproduced from saved estimates.")
+print("Precision counts and directional block intervals verified; both figures reproduced.")

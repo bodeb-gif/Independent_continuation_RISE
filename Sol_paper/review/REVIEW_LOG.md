@@ -101,3 +101,18 @@ The build reconciles the modern 35/50 and 33/50 human acceptance counts, 32/43 a
 The addition was checked for factual relevance rather than padded to a new length target. The abstract, methods, tables, interpretation, conclusion, evidence map, scope instructions, and supporting-material descriptions agree on the expanded coverage and unchanged scoring rules. All seventeen rendered pages were inspected: the expanded validation table and modern-results table fit, figure labels remain legible, and no clipping, overlap, broken citations, or LaTeX warnings were found. All 29 supplied references remain cited.
 
 The required offline, scoring, and forecast suites pass again (97, 33, and 33 checks). The descriptive scoring suite and source-free reproduction script are checked separately. Two optional older model/preparation suites could not import because Torch is absent from the available environments; those files were not changed, and the manuscript builder and outcome reconciliation do not depend on Torch. This environment limitation is distinct from completion of human validation or the successful saved-outcome checks.
+
+
+## November 5, 2026 — evidence-backed critique revision
+
+The supplied critique exposed a material omission despite earlier checks: the
+saved human-rescore analysis was missing from the manuscript. It is now central
+to the abstract, a new results section and Table 3, and the conclusion. The
+revision also adds directional association, numeric-horizon price/market checks,
+human agreement, reviewer clarification, pipeline documentation, modern export
+gaps and outcome-class composition. [The complete response](CRITIQUE_RESPONSE_20261105.md)
+records supported claims, qualified interpretations, author confirmation and
+remaining provenance gaps. The prior “no further substantive correction”
+assessment describes the earlier checked scope and should not be read as a
+current judgment. Revised manuscript: 7,208 words, 21 pages, seven tables,
+one figure and thirty references; all 163 main-suite checks passed.

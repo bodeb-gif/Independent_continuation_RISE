@@ -1,8 +1,8 @@
 # Sol paper: Quality & Quantity
 
-**Validating newspaper forecasts: Selective verification and the economic consequences of measurement choices**
+**Validating newspaper forecasts extracted by a large language model: Selection, recovered meaning, and economic evaluation**
 
-Read [the manuscript](manuscript.pdf). The revised anonymous manuscript is **5,460 words**, 17 pages including references, with five tables, one figure, and all 29 supplied references. The count includes the abstract, prose, headings, captions, table text, and notes; it excludes references and symbolic mathematics. The analysis covers annual ProQuest exports for **1900–2026**, including the author's completed modern validation under the same method.
+Read [the manuscript](manuscript.pdf). The revised anonymous manuscript is **7,208 words**, 21 pages including references, with seven tables, one figure, and thirty references. The November 5 revision incorporates the verified critique and the author's reviewer-provenance clarification. The count includes the abstract, prose, headings, captions, table text, and notes; it excludes references and symbolic mathematics. The analysis covers annual ProQuest exports for **1900–2026**, including the author's completed modern validation under the same method.
 
 The [journal's guidance](https://link.springer.com/journal/11135/submission-guidelines) reports an average of approximately 7,500 words and a 5,000–10,000-word range. The author allowed exceeding 5,000 words to include important results without padding. The earlier historical-only versions are preserved in `review/drafts/`.
 
@@ -34,5 +34,7 @@ The ZIP compiles independently with `pdflatex main.tex` (run three times). Its s
 
 The authors must approve the manuscript and complete the private identity, funding, contributions, competing-interest, ethics, reviewer-provenance, and data-access information. **Both human recall extraction reviews are complete for the same 215 articles.** The numerical raw/retained recall comparison uses the first human reference. The second completed inventory is reported separately; the paper does not pool the inventories into an adjudicated denominator or infer an additional reviewer-specific percentage from inventory totals. See `supplementary/human_recall_completion.csv` for the reconciled completion counts.
 
-The review passes found no further substantive correction within the checked evidence. They are assistant-led editorial and numerical checks, not independent peer review or a guarantee of publication. Research limitations remain stated in the manuscript.
+The November 5 evidence audit corrected a material omission: the saved human-rescore result. Only 44.0% of sampled scored historical claims remain eligible national forecasts; the design-based corrected gap is −1.8 points [−16.6, 12.9]. This now qualifies the abstract, results and conclusion. The revision also distinguishes directional association from losing to a constant baseline, adds horizon robustness and human agreement, and discloses the outstanding provenance gaps. See [the critique response](review/CRITIQUE_RESPONSE_20261105.md).
+
+`revision_evidence.py`, invoked by the build, reproduces the added source-free tables and exploratory directional block intervals from saved labels. It makes no model calls or changes to source exports. The pre-revision manuscript is preserved under `data/scored/proquest/sol_paper_revision_20261105/`. These are assistant-led checks, not independent peer review.
 

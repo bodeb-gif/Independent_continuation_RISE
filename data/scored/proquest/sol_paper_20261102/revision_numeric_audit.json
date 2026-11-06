@@ -1,0 +1,19 @@
+{
+  "input_hashes": {
+    "human_rescore_v1/estimates.csv": "20ea1504d4163f35828c86217416ffb238e240baf0ada3c096b3f60f845cdd50",
+    "human_rescore_v1/summary.json": "60646be1638daf5b390c6e84e086e37c13dd68b0c09e9d49225b8b210906411b",
+    "human_rescore_v1/specification.json": "38cab1a85f92e6ac094da76e8c0f5bcbaa3900ca2fc89d0b45251ed4d1d77d69",
+    "benchmark_interpretation_v2/primary_comparisons.csv": "12ea42c244eb63c5e88f29be5108d7407426d8d687e0b4b3483f9e52468adbb6",
+    "benchmark_interpretation_v2/matched_labels.csv.gz": "c2e2abebf3b48f8598a6cccfa2a8aaa363f013704fb7a4e3f9bf397b3e697393",
+    "descriptive/scored_claims.csv.gz": "a3e85bd008073343e49efadd72ad542965ccc4e704ba893b9e6e2c84695cc9bf",
+    "verification_pass_audit_20261022/summary.json": "28b27f24a6fef5a93e880ef4e7ea5b2b93d8f2830d589c54dfb2f2c1bca55962",
+    "source_review_additional150_v1/summary.json": "d77531032cf93b6a537751211f406eec60d43f496bd221cb01baba25ba1fc8b5",
+    "sol_paper_revision_20261105/reviewer_confirmation.json": "d4bd634bce5d5f7243ccf0209f32328a6f67d874834d9972c14eb268e33b1c31"
+  },
+  "model_calls": 0,
+  "fitted_models": 0,
+  "original_inputs_unchanged": true,
+  "directional_bootstrap_seed": 20261105,
+  "code_sha256": "0e07130dfc1bd38589248696243e04c12b5e37258db247f1f278569f76386906",
+  "modern_reviewer1_weighted_inclusion": 0.7339192036699664
+}
