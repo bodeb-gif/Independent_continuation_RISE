@@ -1,0 +1,11 @@
+{
+  "reviewer1_definite": 543,
+  "reviewer2_definite": 463,
+  "unique_exact_hash_and_offset_correspondences": 225,
+  "unmatched_or_ambiguous_reviewer1": 318,
+  "unmatched_or_ambiguous_reviewer2": 238,
+  "matching_scope": "source-span evidence only; no source semantics or new adjudication",
+  "full_reviewer2_pipeline_recall": null,
+  "human_recall_ceiling": null,
+  "reason": "Remaining source assertions and pipeline links require semantic one-to-one matching in TDM; neither human inventory supplies an absolute recall ceiling."
+}

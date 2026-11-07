@@ -1,0 +1,15 @@
+{
+  "date_local": "2026-11-07",
+  "author": "Bode Bosell",
+  "context": "Reply to question explicitly identifying the empty human_passes folder and the 463-forecast archive marked model_extraction",
+  "verbatim_statement": "no the model extraction pass is wrong. That's where we did the human extraction.",
+  "author_identifies_human_extraction_location": true,
+  "interpretation": "The author identifies the questioned archive location as where the human extraction was performed and says its model-extraction description is wrong.",
+  "prior_confirmations": [
+    "Diego Mardian independently annotated the same 215 articles",
+    "Both reviewers performed the work themselves"
+  ],
+  "evidence_level": "Author-confirmed provenance correction; conflicting original technical metadata is preserved",
+  "original_archives_modified": false,
+  "additional_inference": "No new per-claim decisions, timestamps, or override logs are inferred from this statement."
+}

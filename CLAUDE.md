@@ -2,8 +2,9 @@
 
 Follow [AGENTS.md](AGENTS.md), the [research plan](docs/RESEARCH_PLAN.md), and
 [active analysis guide](docs/PROQUEST_ANALYSIS.md). The active corpus is annual
-ProQuest economy claims, 1900–2010, with verified exports primary and raw
-exports as sensitivity. LOC remains extraction-validation and historical
+ProQuest economy claims, 1900–2010, plus the author-authorized validated modern
+2011–2026 claims with separate frames and denominators. Historical verified
+exports are primary and historical raw exports are sensitivity. LOC remains extraction-validation and historical
 reproduction material; do not pool its outcomes into ProQuest analyses.
 
 ## Working locations
@@ -20,7 +21,8 @@ claim labels without source evidence. Preserve unsuccessful experiments as part
 of the evidence; distinguish them from superseded execution logs or exact copies.
 The user reopened human source-validation preparation on October 19, 2026:
 make review easy inside ProQuest TDM Studio. Modern exports were received on October 20 into `data/proquest/modern/20261020/`; evaluation readiness still awaits stage/provenance reconciliation and an exposure statement;
-substantive manuscript drafting remains deferred.
+The current November 7 validation follow-up is analysis-only: do not add its
+new findings to the paper until the author requests that step.
 
 ## ProQuest TDM workbench memory
 
@@ -98,15 +100,51 @@ local copy; original Codex labeling history remains documented. Combined human
 review now covers 300 distinct claims (250 historical, 50 modern), with 212
 included, 87 excluded, one unclear. See the additional batch's
 `human_review_status.html` and `human_review_attestation_20261020.json`.
-Do not describe this as independent blinded annotation or pool current-state
-agreement across the original and additional batches. Frozen modern analysis
+At the time of that receipt, independent blinding was unconfirmed; use the
+superseding November 7 record below for current reviewer provenance. Do not pool
+current-state agreement across the original and additional batches. Frozen modern analysis
 reports predate this update; their statement of no modern human sample is now
 superseded by this separate review receipt. Model results were not changed.
 
-Reviewer-attribution correction: the author clarified that AI only explained
-context in a couple of situations; the author performed the human validation.
-Use "human validation with limited AI contextual assistance," rather than
-"human review of AI-assisted labels." Earlier Codex metadata describe artifact
-history and do not establish who made the author's review decisions. Preserve
-that history without overstating AI involvement. Blinding and a second human
-reviewer remain unestablished.
+## Superseding human-review and scope record — November 7, 2026
+
+Two human reviewers are established by the October 22 author attestation in
+`data/scored/proquest/reviewer2_300_v1/human_review_attestation_20261022.json`.
+Reviewer 1 is Bode Bosell; reviewer 2 is Diego Mardian, identified by the author
+on November 5 and reiterated November 7. The author's October 21 correction
+establishes that the first human validation was performed without AI assistance;
+it supersedes earlier contextual-assistance descriptions. Preserve the old
+artifacts as history rather than repeating their superseded interpretation.
+
+Reviewer 1 edited exposed comparisons for the initial 100 candidate claims. The
+next fifty were label-concealed, and the author confirmed concealment for the
+additional 150-claim batch on November 5. Reviewer 2's protocol excludes
+claim-level author labels, machine labels and outcomes, while recording exposure
+to aggregate summaries. On November 7 the author explicitly confirmed that Diego
+annotated independently of the author's decisions and independently reviewed the
+same 215 recall articles. The author describes Diego as helping somewhat,
+especially with the paper. The author describes both reviewers' preparation as
+reading historical newspapers, practicing labels and interpreting garbled OCR.
+Formal qualifications, training duration, calibration examples and whether the
+practice passages were separate from the study sample remain unspecified. The dated
+clarification is in
+`data/scored/proquest/validation_followup_20261107/reviewer_provenance_confirmation.json`.
+
+Both human recall reviews are complete under the author's confirmations. On
+November 7, after being asked specifically about the 463-forecast archive marked
+model extraction and the empty `human_passes` folder, the author clarified:
+"no the model extraction pass is wrong. That's where we did the human extraction."
+The questioned location is therefore identified by the author as the human
+extraction archive. Preserve this dated correction alongside the conflicting
+original technical metadata; do not imply that a separate manual override
+history was recovered. Semantic inventory matching and full reviewer-2 pipeline
+recall remain unfinished. Never overwrite original archives or count assistant
+source checks as new independent human reviews. See the follow-up's
+`recall_metadata_reconciliation.json` and
+`live_tdm_20261107/author_archive_correction_20261107.json`.
+
+Modern inclusion in the paper was explicitly authorized on November 2; see
+`docs/publication/MODERN_PAPER_INCLUSION_20261102.md`. Its earlier readiness gate
+and unknown outcome-exposure history remain limitations, rather than a renewed
+prohibition on including the validated modern evidence. Current follow-up
+analyses, queues and pending human work stay outside the manuscript.

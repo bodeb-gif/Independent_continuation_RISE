@@ -1,0 +1,25 @@
+{
+  "date_local": "2026-11-07T15:15:47.693791-06:00",
+  "access_restored": true,
+  "access_method": "Native Google Chrome UI via cua_repl; remote AppStream Jupyter terminal",
+  "browser_extension_host_available": false,
+  "workpack_uploaded_to_appstream": true,
+  "workpack_uploaded_to_jupyter": true,
+  "workpack_zip_sha256": "46f2ea8bb88ab2a09dcd89851027fbad93344e0b89cce87cd8b033b01d0f2a85",
+  "remote_workpack_directory": "/home/ec2-user/SageMaker/election_arm/validation_followup_20261107",
+  "remote_hash_visually_verified": true,
+  "source_reader_initialized": true,
+  "first_price_source_prefix_hash_check": true,
+  "price_claims_displayed": 30,
+  "price_assessments_saved": 30,
+  "new_human_reviews": 0,
+  "human_consensus_adjudications": 0,
+  "current_interruption": "Native coordinate actions fail with noWindowsAvailable after repeated refresh, focus/zoom and kernel-reset attempts; AX and screenshot observations still work",
+  "paper_hashes_at_live_start": {
+    "Sol_paper/main.tex": "974404d86c68f76dbef23054e787abca381cbfc83db8b03234395415356b0fc5",
+    "Sol_paper/manuscript.pdf": "7bf0ddc4650408a622bf4b385223cdfa373feca6d781f144f782c0088943057b",
+    "Sol_paper/anonymous_submission.zip": "6b4c1ad4b2326c655f6bd3737c91d0487e00f6faa90b50f4e89f780d109a5b74"
+  },
+  "remote_categorical_export_sha256": "b6322d70195a1fb6cc82801422244070aaaf3c7905f2ed981bf39e8127a64c4",
+  "remote_categorical_export_downloaded": false
+}

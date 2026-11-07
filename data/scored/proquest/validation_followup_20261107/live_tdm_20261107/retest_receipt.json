@@ -1,0 +1,32 @@
+{
+  "date_local": "2026-11-07",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "environment": "/tmp/proquest-validation-20261107-venv",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pytest": "9.2.0"
+  },
+  "results": {
+    "tests/test_offline.py": {
+      "passed": 97,
+      "exit_code": 0
+    },
+    "tests/test_scoring.py": {
+      "passed": 33,
+      "exit_code": 0
+    },
+    "tests/test_forecasts.py": {
+      "passed": 33,
+      "exit_code": 0
+    },
+    "focused_validation_and_tdm_pytest": {
+      "passed": 15,
+      "exit_code": 0
+    }
+  },
+  "setup_note": "Earlier temporary environment was unavailable. Created a fresh environment; installed missing research/test dependencies. Initial missing-dependency attempts were followed by successful reruns."
+}

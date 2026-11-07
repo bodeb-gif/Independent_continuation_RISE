@@ -1,0 +1,22 @@
+{
+  "date_local": "2026-11-07",
+  "method": "Observed native Chrome accessibility view of authenticated ProQuest TDM workbench dashboard",
+  "query": "(recession OR downturn OR depression OR recovery OR slump) NEAR/10 (predict* OR expect* OR forecast* OR outlook OR likely OR coming OR ahead OR fear*)",
+  "datasets": [
+    {
+      "name": "allnews",
+      "date_start": "1900-01-01",
+      "date_end": "2010-12-31",
+      "documents": 156436,
+      "created": "2026-07-29"
+    },
+    {
+      "name": "moderndayreal",
+      "date_start": "2011-01-01",
+      "date_end": "2026-09-01",
+      "documents": 46248,
+      "created": "2026-09-16"
+    }
+  ],
+  "limitation": "Current dashboard observation, not immutable proof of every original request or corpus processing denominator."
+}

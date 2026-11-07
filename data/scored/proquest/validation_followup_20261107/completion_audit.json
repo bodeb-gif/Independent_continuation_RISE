@@ -1,0 +1,28 @@
+{
+  "date_local": "2026-11-07",
+  "paper_hashes_unchanged": true,
+  "analysis_inputs_unchanged": true,
+  "snapshot_matches_original_analysis": true,
+  "main_checks_passed": 163,
+  "new_tests_passed": 15,
+  "existing_rescore_tests_passed": 4,
+  "optional_neural_compatibility_test_skipped": 1,
+  "covariance_matches_statsmodels": true,
+  "workpack_manifest_verified": true,
+  "notebook_unexecuted": true,
+  "live_tdm_access": true,
+  "source_reviews_completed": 30,
+  "new_human_reviews_completed": 0,
+  "consensus_adjudications_completed": 0,
+  "archive_to_human_mapping_reconciled": "author_attested_location_correction; original conflicting metadata retained",
+  "sourcefree_workpack_sha256": "46f2ea8bb88ab2a09dcd89851027fbad93344e0b89cce87cd8b033b01d0f2a85",
+  "remote_categorical_export_downloaded": false,
+  "local_categories_transcribed": true,
+  "remaining_source_tasks": [
+    "25 human inclusion adjudications",
+    "semantic inventory matching and full reviewer-2 pipeline recall",
+    "8 missing exclusion reasons",
+    "100 new human modern reviews"
+  ],
+  "paper_hashes_unchanged_note": "This records the original offline run comparison. Other user tasks subsequently changed paper files; this follow-up did not edit them."
+}

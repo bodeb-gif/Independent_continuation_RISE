@@ -1,0 +1,64 @@
+{
+  "date_local": "2026-11-07",
+  "review_completion_status": "Two completed human reviews, as confirmed by the author",
+  "reviewer2_independence": "Author confirms independent annotation of the same 215 articles",
+  "artifact_identity_status": "Archive location identified by author; correction is supported by author attestation, with conflicting technical metadata preserved",
+  "artifact_evidence": [
+    {
+      "file": "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/bundle_manifest.json",
+      "field": "newest_pass_method",
+      "value": "model_extraction"
+    },
+    {
+      "file": "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/README.txt",
+      "description": "Identifies the newest pass as model extraction using gpt-4o-2024-08-06, describes source-only requests and schema-error repairs, and distinguishes it from a human review"
+    }
+  ],
+  "reconciliation_required": "Use the dated author correction alongside original archive metadata. Do not erase model logs or imply that a matching manual override history was recovered. Semantic matching and pipeline source links remain separate unfinished work.",
+  "not_inferred": [
+    "Human review was incomplete",
+    "Human work was solely model-generated",
+    "The independent 463-claim inventory is the older reference-exposed second_review_20261026 pass",
+    "The author correction itself establishes complete semantic matching or pipeline recall"
+  ],
+  "new_human_review_performed_by_assistant": false,
+  "author_correction": {
+    "date_local": "2026-11-07",
+    "author": "Bode Bosell",
+    "context": "Reply to question explicitly identifying the empty human_passes folder and the 463-forecast archive marked model_extraction",
+    "verbatim_statement": "no the model extraction pass is wrong. That's where we did the human extraction.",
+    "author_identifies_human_extraction_location": true,
+    "interpretation": "The author identifies the questioned archive location as where the human extraction was performed and says its model-extraction description is wrong.",
+    "prior_confirmations": [
+      "Diego Mardian independently annotated the same 215 articles",
+      "Both reviewers performed the work themselves"
+    ],
+    "evidence_level": "Author-confirmed provenance correction; conflicting original technical metadata is preserved",
+    "original_archives_modified": false,
+    "additional_inference": "No new per-claim decisions, timestamps, or override logs are inferred from this statement."
+  },
+  "live_inspection": {
+    "human_passes_directory_file_count": 0,
+    "newest_summary": {
+      "requested_articles": 215,
+      "completed_articles": 215,
+      "definite_forecasts": 463,
+      "method": "model_extraction",
+      "requested_model": "gpt_4o",
+      "prior_reference_labels_supplied": false,
+      "prior_pipeline_candidates_supplied": false
+    },
+    "older_second_review_summary": {
+      "completed_articles": 215,
+      "supported": 323,
+      "additional_forecasts": 120,
+      "prior_reference_exposure": true,
+      "prior_review_saved_decisions_recovered": false
+    },
+    "original_reference_example_metadata": {
+      "review_type": "machine_assisted",
+      "human_review_status": "pending"
+    },
+    "interpretation": "These are preserved archive descriptions. The author explicitly corrects the newest archive label and confirms independent human extraction at that location. Older second_review_20261026 is reference-exposed and must not be substituted for the independent inventory."
+  }
+}

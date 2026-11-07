@@ -1,0 +1,30 @@
+{
+  "date_local": "2026-11-07",
+  "sample_size": 30,
+  "frame_size": 8397,
+  "annotator_type": "assistant",
+  "source_review_method": "Read verified claim and surrounding original article OCR visually in authorized TDM workspace; expanded fuzzy context when needed",
+  "remote_export_path": "/home/ec2-user/SageMaker/election_arm/validation_followup_20261107/prices30_categorical_export.json",
+  "remote_export_records": 30,
+  "remote_export_sha256_visually_verified": "b6322d70195a1fb6cc82801422244070aaaf3c7905f2ed981bf39e8127a64c4",
+  "remote_export_downloaded": false,
+  "local_table_method": "Transcribed the exact category tuples entered through computer control; this is not a byte-for-byte copy of the remote event export",
+  "target_counts": {
+    "aggregate_price_level": 4,
+    "inflation_rate": 8,
+    "ambiguous_or_other": 7,
+    "foreign_price_or_currency": 1,
+    "commodity_or_sector_price": 7,
+    "not_forecast": 1,
+    "single_asset_price": 2
+  },
+  "decision_counts": {
+    "unclear": 1,
+    "include": 23,
+    "exclude": 6
+  },
+  "included_national_aggregate_price_decline_forecasts": 3,
+  "source_prose_exported": false,
+  "new_human_reviews": 0,
+  "limitation": "Small assistant spot-check, not independent human validation, a corrected corpus-wide deflation rate, or an economic rescore. Remote receipt includes source/quote hashes and timestamps; that file remains in TDM because coordinate control subsequently failed."
+}
