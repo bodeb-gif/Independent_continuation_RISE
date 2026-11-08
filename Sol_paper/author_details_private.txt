@@ -3,7 +3,7 @@ Keep outside the anonymous manuscript and reviewer-facing ZIP.
 
 ARTICLE TITLE
 Validating newspaper forecasts extracted by a large language model: Selection,
-recovered meaning, and economic evaluation
+completeness, meaning, and economic evaluation
 
 AUTHOR AND CORRESPONDING AUTHOR
 Bode Bosell
@@ -48,7 +48,8 @@ decision log, analysis code references, and reproducible figure materials.
 Licensed newspaper text and quotations remain in ProQuest TDM Studio and require
 authorized access. The research repository and archived source hashes preserve
 lineage; no unrestricted public access to licensed article text is offered.
-A permanent public deposition identifier has not been supplied.
+A permanent public deposition identifier and anonymous repository URL have not
+been supplied. Online Resources 1-3 provide the reviewer-facing materials.
 
 REVIEWER PROTOCOL
 Reviewer 1: Bode Bosell. Machine labels were exposed for the first 100 historical
@@ -64,7 +65,10 @@ supplement contains the short provenance note.
 COMPUTATIONAL ASSISTANCE
 Language models support extraction, verification, and source matching. The
 archived implementation uses GPT-4o mini; the separately logged additional
-verifier uses GPT-4o-mini-2024-07-18. An AI coding and writing assistant supported
+verifier uses GPT-4o-mini-2024-07-18. GPT-4o-2024-08-06 performed first-reference matching and field grading.
+OpenAI Codex performed second-reference matching, source reassessment, and
+coding/writing assistance; its matching runtime model snapshot is unrecorded.
+An AI coding and writing assistant supported
 analysis implementation, figure generation, drafting, and editorial checks.
 The author is responsible for source interpretation and the final manuscript.
 

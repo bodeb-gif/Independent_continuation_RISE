@@ -1,0 +1,57 @@
+{
+  "delivered": {
+    "/Users/bodebosell/Downloads/Quality_Quantity_anonymous_Overleaf.zip": "a2233c3d30ca9a70f8de31687aa86688ecba8c801fda28bbcf5132aecd381023",
+    "/Users/bodebosell/Downloads/Bode_Econ_Overleaf_2026-11-07_updated_validation.zip": "a2233c3d30ca9a70f8de31687aa86688ecba8c801fda28bbcf5132aecd381023",
+    "/Users/bodebosell/Downloads/Quality_Quantity_revised_manuscript.pdf": "4abde47f573415295b1f2750be293f7fbdedf54e35db0ab63e784374002c419d",
+    "/Users/bodebosell/Downloads/Quality_Quantity_OnlineResource1.pdf": "6e4ef0661697bc9ea8fcb5c82b8a376adc6cb377bbae769dd25d8d63dda3447d",
+    "/Users/bodebosell/Downloads/Quality_Quantity_OnlineResource2_replication.zip": "b6fbd31ab828c725a19116be3102d600d3ba433c3bb7ecee6f1725641f30a1e9",
+    "/Users/bodebosell/Downloads/Quality_Quantity_OnlineResource3_recall_log.zip": "f5cd1427f2a95a14197aad3aeb9bb0eff5a7d29b819280d0ed9f4cbc08d167f7",
+    "/Users/bodebosell/Downloads/Quality_Quantity_title_page_PRIVATE.pdf": "1372a7d60d4f78b49d5f1fff5c00fe6c9e4e440d8fd750ef2643c4c7ebeac0b3",
+    "/Users/bodebosell/Downloads/Quality_Quantity_critique_response_2026-11-07.txt": "b0a512ae8b003385f64acc691d1e1f88a63219c06e4ef06c86bf5219ae72112c",
+    "/Users/bodebosell/Downloads/Bode_Econ_private_submission_details.txt": "03e34bda668aebef2b96bdf21dd00c41138585da2f34e3eac67b7d2e89256596",
+    "/Users/bodebosell/Downloads/Diego_review_statement_TEMPLATE_PRIVATE.txt": "23cd168f43c7954e2f5e1d01e4b939502b032ff455b8be266f85c4b36deb0a68"
+  },
+  "source_exports_modified": false,
+  "tests": {
+    "offline": 97,
+    "scoring": 33,
+    "forecasts": 33,
+    "new_numerical_and_anonymity_tests": 6
+  },
+  "visual_qa": {
+    "main_pages": 30,
+    "online_resource1_pages": 5,
+    "private_title_pages": 1,
+    "all_pages_contact_sheets_reviewed": true,
+    "changed_pages_full_size_reviewed": true,
+    "latex_warnings": [],
+    "final_main_pdf_sha256": "4abde47f573415295b1f2750be293f7fbdedf54e35db0ab63e784374002c419d"
+  },
+  "external_items": [
+    "Anonymous repository URL is unavailable; upload-ready archive supplied",
+    "Direct dated statement from reviewer 2 has not been supplied; unsigned template supplied",
+    "Real-time persistence requires authenticated vintages and release dates"
+  ],
+  "build": {
+    "pages": 30,
+    "citation_keys": 55,
+    "all_references_cited": true,
+    "abstract_words": 194,
+    "keyword_count": 6,
+    "abstract_minus_fonts": [
+      "CMSY9"
+    ],
+    "manuscript_words": 9463,
+    "word_count_convention": "Abstract, prose, headings, captions, table text and notes; references and symbolic mathematics excluded",
+    "author_metadata_empty": true,
+    "drafting_prompts_absent": true,
+    "warnings": [],
+    "pdf_sha256": "4abde47f573415295b1f2750be293f7fbdedf54e35db0ab63e784374002c419d"
+  },
+  "anonymity": {
+    "resource2_files": 63,
+    "resource3_files": 6,
+    "recall_events": 1389,
+    "identity_findings": []
+  }
+}

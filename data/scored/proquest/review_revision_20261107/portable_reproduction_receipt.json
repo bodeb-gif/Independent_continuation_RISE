@@ -1,0 +1,22 @@
+[
+  {
+    "script": "reproduce_estimators.py",
+    "exit_code": 0,
+    "output": "Reproduced all 18 historical estimator rows and intervals."
+  },
+  {
+    "script": "reproduce_review_checks.py",
+    "exit_code": 0,
+    "output": "Verified all 15 block-t intervals, three-category scores, field tables, interpretation decomposition, era counts and planning arithmetic; reproduced coverage figure."
+  },
+  {
+    "script": "reproduce_figures.py",
+    "exit_code": 0,
+    "output": "Precision counts, selection table and directional block intervals verified; both figures reproduced."
+  },
+  {
+    "isolated_overleaf_compile": true,
+    "passes": 3,
+    "warnings": []
+  }
+]

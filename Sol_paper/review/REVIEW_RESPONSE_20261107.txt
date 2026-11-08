@@ -1,0 +1,250 @@
+REVIEW ASSESSMENT AND IMPLEMENTATION - NOVEMBER 7, 2026
+
+The critique is substantially supported. Its strongest points concern selective
+estimator reporting, AI matching disclosure, the missing human field benchmark,
+uneven historical support, and the manuscript's implied generalization beyond
+retained candidates. Those fixes are implemented. Several proposed explanations
+require qualification rather than adoption as established facts.
+
+1. ESTIMATOR CHOICE - IMPLEMENTED AND REPRODUCED
+The original human-only and full-DSL historical estimates and standard errors
+were independently reproduced to numerical tolerance before editing the paper.
+The manuscript reports both reviewers under all three estimators:
+                         Reviewer 1 gap [95% interval], percentage points
+Human sample only        -10.9 [-20.8, -1.0]
+Full DSL                  -1.8 [-16.6, 12.9]
+Power-tuned sensitivity   -8.0 [-16.4,  0.4]
+                         Reviewer 2
+Human sample only         -7.2 [-17.1,  2.7]
+Full DSL                  +1.8 [-12.8, 16.3]
+Power-tuned sensitivity   -4.3 [-12.7,  4.1]
+
+The paired-score correlations are approximately 0.53. Tuning coefficients for
+the paired gap are 0.319 and 0.324. Giving the machine residual full weight is
+inefficient in this example. The abstract reports the range across estimators
+and reviewers instead of privileging full DSL. It no longer implies that all
+reasonable corrections are centered at zero or yield the same inference.
+
+The new sensitivity follows the control-variate/power-tuning principle in
+Angelopoulos, Duchi and Zrnic's PPI++ preprint. Because this study has probability
+sampling from a known finite machine frame and a ratio estimand, it adapts the
+score equation and finite-population variance. It is explicitly described as a
+design-aware PPI++-inspired sensitivity, not a direct implementation of the iid
+PPI++ theorem or a finite-sample efficiency guarantee. The coefficient is
+bounded, positive eligibility denominators are required, and the methods and
+portable implementation are supplied. Tuning is per estimand: separately tuned
+accuracy minus separately tuned baseline need not equal the directly tuned gap.
+No forecasting model was fitted.
+
+Modern reporting is consistent across both frames. The original 50-case review
+reports human-only gaps (-3.3 and -3.5) alongside unstable full-DSL gaps (-10.2
+and -10.7). The additional 100-case A/B sets report human-only gaps (+2.4 and
+-6.3) alongside full-DSL gaps (-20.5 and -27.3), with their actual intervals,
+eligibility counts, weights and distinct conditional frame.
+
+The statement that a narrow paired interval is automatically incredible with
+16 eligible observations is too strong. Both original modern references have
+only one model-baseline correctness disagreement, a model loss; the other 15
+agree on correctness. This explains the narrow estimated paired variance even
+though each individual accuracy is uncertain. The manuscript now discloses
+that fact, effective weighted eligible sizes of 12.2 and 12.6, and within-year
+joint-bootstrap intervals [-9.6, 0.0] and [-10.2, 0.0]. Neither normal nor
+bootstrap intervals can discover unobserved discordance patterns from tiny
+year strata. The findings are treated as fragile diagnostics. No arbitrary
+interval widening or false claim that bootstrap solves the problem is used.
+
+2. AI-PERFORMED MATCHING - IMPLEMENTED
+All 1,389 events retain annotator_type=assistant and the original event bytes.
+Methods and Results state directly that OpenAI Codex performed the matching
+and the author reviewed and approved the exported decisions. The exact Codex
+runtime snapshot is unrecorded and is not invented. First-reference matches
+and interpretation grades (including 340/532) are attributed separately to
+GPT-4o-2024-08-06. Human inventories are distinguished from AI matching against
+them. The separate 124-event, 42-article Codex reassessment remains explicitly
+without separate human approval; it is not silently merged into the approved
+log or represented as another human review.
+
+3. HUMAN REFERENCES AND BENCHMARKS - IMPLEMENTED WITH CAUSAL QUALIFICATION
+Reviewer 1 is explicitly identified as the sole author. Both whole-article
+inventories remain human-confirmed inventories, without relabeling completed
+human work as pending. Their underlying metadata discrepancy is described
+briefly in Online Resource 1, S2.
+
+On identical support of 166 historical candidates accepted by both reviewers:
+                 Machine-R1  Machine-R2  Human-human
+Topic              147/166     147/166      159/166
+Direction          145/166     143/166      150/166
+Horizon            107/166     115/166      147/166
+Scope              109/166     111/166      157/166
+The horizon and scope differences are substantial. The manuscript retains the
+old reviewer-specific before/after table, adds this common-support comparison,
+and includes all fields and exposure groups in Online Resource 2.
+
+Reviewer 1's visible versus concealed machine agreement is direction 65/71
+(91.5%) versus 89/106 (84.0%), and horizon 51/71 (71.8%) versus 64/106 (60.4%).
+These are observational batch contrasts: exposure and composition change
+together. The manuscript does not adopt the assertion that these data prove
+seeing labels inflated agreement causally.
+
+Whole-inventory Dice overlap is 61.0-67.6% for 307 certain and at most 33
+additional pairs across inventories of 543 and 463. Reference-specific overlap
+and pipeline detection are presented together, before downstream recall
+interpretation. Neither inventory is a known ceiling, and forecasts missed by
+both remain unidentified.
+
+The 15.0% supported-interpretation result is decomposed. Among 273 certain
+retained matches, horizon fails/is unclear/unassessable in 152, scope in 60,
+direction in 24, target in 9, and conditions in 2/66 applicable cases. Failures
+overlap. An ordered decomposition of all 532 reference assertions gives 259
+undetected, then 9 target, 20 direction, 52 scope and 112 horizon first failures,
+0 first failing condition, and 80 fully supported. Its ordering is explicit;
+these are diagnostic allocations, not causal error contributions. Candidate
+human agreement is a different population, not an equivalent full-article
+human-supported-interpretation recall estimate.
+
+4. HISTORICAL DEPTH - IMPLEMENTED
+The decade figure distinguishes retained corpus, scored corpus and reviewed
+sample. Counts verify 205/250 (82.0%) reviewed cases from 1970 onward and only
+3 from 1900-1929. Retained corpus concentration after 1970 is 81.5%.
+
+Pre-1970 precision is 24/45 (53.3%) and 23/45 (51.1%) for the two references,
+versus 153/205 (74.6%) and 148/205 (72.2%) later. Exploratory unadjusted Fisher
+p-values are 0.0064 and 0.0078. Filtering drops 11/45 (24.4%) early and 25/205
+(12.2%) late candidates. The early post-filter precision is 23/34 (67.6%) for
+both reviewers. OCR error is discussed and cited, but the manuscript does not
+claim to isolate OCR causally without a standardized quality measure. Archive
+coverage back to 1900 is distinguished from equally strong early validation.
+
+5. RETRIEVAL - IMPLEMENTED AS STAGE 0
+The framework diagram and checklist show retrieval as stage 0. The complete
+historical query is unrecorded in the checked provenance, and archive/search
+coverage is not estimated. The modern query includes recession, downturn,
+depression, recovery and slump terms near forecasting terms. The critique's
+short description omits recovery, so the manuscript does not describe the query
+as containing only negative terms. Economic-news asymmetry is cited to Soroka
+(2006) as a plausible selection concern. Neither query selection nor news
+negativity is claimed to explain the 60.2% decline-prediction share numerically.
+
+6. WHAT THE FRAMEWORK AND ECONOMIC ESTIMAND ESTABLISH - IMPLEMENTED
+The framework is presented as an ordered diagnostic and reporting design, not
+a joint total-error estimator. The human-corrected accuracy estimand is genuine
+national forecasts within the retained scoring frame. Missing forecasts are
+not imputed and recall is not propagated into economic accuracy estimates.
+The paper therefore does not identify accuracy of newspaper forecasts generally.
+
+Raw detection is 149/230 (64.8%) improvement, 160/252 (63.5%) deterioration and
+26/42 (61.9%) no-change. Retention among raw detections uses actual overlapping
+matches: 122/149 (81.9%), 132/160 (82.5%) and 14/26 (53.8%), respectively. The
+retained/raw sets are not perfectly nested; using retained/raw naively would
+miscount two retained-only matches. No-change's reference share is 7.9% and
+retained-detection share 5.1%. The modern 44.0% flat-outcome share has a different
+period, population and denominator; this shift is not treated as its explanation.
+
+7. COMPARATORS AND THREE-CATEGORY SKILL - PARTLY IMPLEMENTED, DEFERRAL EXPLAINED
+The unsupported term prespecified is removed. The scoring protocol predates
+human-label outcome calculations but follows inspection of machine results;
+this is disclosed instead of manufacturing preregistration.
+
+A three-category Peirce diagnostic retains flat outcomes under the original
+bands. Weighted contingency cells and the explicit formula are supplied.
+Unemployment directions are oriented as economic improvement/deterioration
+before pooling with the other topics. Article-weighted scores are 0.081 pooled,
+0.117 employment, 0.082 business, -0.009 markets and 0.040 prices. These are
+descriptive association diagnostics, distinct from sign-only binary skill or
+baseline-relative accuracy; no new significance claim is made.
+
+A valid print-time persistence comparator cannot be reconstructed from the
+revised outcome snapshots alone. It requires then-available releases, their
+vintages, release dates and an explicit forecasting rule. Adding a revised-data
+comparator as though it were real-time would violate the project's print-time
+information requirement. The limitation and the required next evidence are
+stated directly. This suggestion is deferred, not falsely marked implemented.
+
+8. UNCERTAINTY METHOD - IMPLEMENTED; SUBSTANTIVE CONCLUSION CHANGED
+All 15 original percentile intervals are retained. A complementary calendar-
+block CR1 score variance with t_(blocks-1) critical values uses the same five
+populations, three block lengths and 15-test Bonferroni family. The method,
+assumptions and source-free block totals are explicit.
+
+At five years, the adjusted price interval is [-40.6, -16.6] percentage points;
+the market interval is [-39.9, 0.7]. Price remains below zero at all three block
+lengths in both methods. Market crosses zero at five and ten years under block-t.
+The abstract, results and conclusion now recognize method-sensitive market
+inference. More bootstrap draws do not create more independent historical
+information; neither method guarantees coverage with heterogeneous few blocks.
+
+9. ORGANIZATION AND USABILITY - IMPLEMENTED
+Results follow Selection -> Completeness -> Meaning -> Target/comparator.
+Retrieval is bounded separately as stage 0. A reporting checklist states unit,
+denominator, estimator and uncertainty at each stage. The figure uses full
+population labels and explicit human-review counts/frames; forced word breaks
+were removed. A new decade figure has readable tick labels. The title includes
+completeness, the abstract has a practical takeaway and fewer headline numbers,
+and machine-economic claims are qualified by their interpretation source.
+
+The sentence fragment in the reviewer-2 rescore paragraph is replaced. Revision-
+history phrasing is reduced; factual timing that establishes exposure, data
+vintage or analytic ordering remains. Percentage-point estimates and intervals
+use one decimal; skill coefficients and p-values retain meaningful precision.
+Default horizons have their full 142,810/274,070 denominator. Historical flow is
+274,070 verified -> 193,887 national -> 175,855 scored. The 32,604 modern
+unsupported candidates are defined by scope/topic/direction/horizon eligibility.
+A/B are attributed to the same two reviewers, with the individual mapping and
+independence unrecorded. No new pooled independence or consensus is asserted.
+
+Precision guidance is conditional: approximately 706-708 labels power-tuned,
+977-983 human-only and 2,114-2,166 full DSL for a five-point 95% half-width,
+assuming unchanged composition, eligibility and surrogate quality and 1/n
+variance scaling. These are reviewed candidates, not guaranteed eligible cases,
+and neither a power analysis nor an era/topic precision guarantee.
+
+10. CITATIONS - CHECKED AND ADDED SELECTIVELY
+Fourteen references were added: PPI++; Groves and Lyberg; Amaya et al.; Sen et
+al.; Song et al.; Krippendorff; Fong and Tyler; Knox, Lucas and Cho; Hill and
+Hengchen; Ollion et al.; Palmer, Smith and Spirling; Kalamara et al.; Thorsrud;
+and Soroka. Publisher pages, DOI records, author/institutional copies and
+Crossref publisher-deposited metadata were checked. The final published Song
+paper has nine authors and a longer title than the conference repository entry;
+the final citation uses that record. Krippendorff's fourth edition is cited as
+2018 following SAGE's publication record. PPI++ is cited as the verified 2023
+preprint with its March 2024 v2 identified; an unverified latest journal record
+was not substituted. Prior required methods citations remain. All 55 references
+are cited; no padding references were added solely because they were suggested.
+
+11. ANONYMITY, SUPPLEMENTS AND SUBMISSION MATERIALS - IMPLEMENTED
+The identifying repository path and commit were removed from the reviewer copy
+of pipeline documentation. Original research sources remain unchanged. The
+Overleaf archive includes only the two figures actually used by the manuscript;
+unused verification.pdf is excluded. A recursive scan inspects nested ZIPs,
+text files, PDF text and PDF metadata for known names, personal paths, contacts
+and repository fingerprints. Private author details and templates are excluded.
+
+Numbered Online Resources 1-3 replace vague supplementary pointers. Resource 2
+includes FILE_INDEX.csv, requirements and portable numerical checks; Resource 3
+contains the complete original event log, summary and clearly separate matching
+sensitivity. These files are ready for reviewer distribution or an anonymous
+repository upload. No nonexistent repository URL is inserted.
+
+Statements and Declarations include no funding, no competing interests and the
+actual ethics statement: no institutional review was sought, without claiming
+approval or exemption. The sole author remains Bode Bosell (Boston University).
+Diego Mardian (Arizona State University), Vincent Wang and Jeremy Liu (both
+Boston University) remain acknowledged contributors. Their private contacts
+remain separate. A private title page is supplied as a fallback. Current journal
+guidelines say some details must be entered directly in the new portal and
+still contain older separate-title-page instructions; they do not establish
+that the live portal automatically generates a title page. No such claim is made.
+
+The provenance note says author confirmations, not reviewer attestations. No
+dated statement written directly by Diego was supplied or located. An unsigned
+private template is prepared for him to review and complete. It is not evidence
+and is not included in anonymous files. No message was sent to him.
+
+EXTERNAL ITEMS STILL OUTSTANDING
+- The user confirmed that no anonymous repository URL exists yet. The anonymous
+  replication archive is prepared; an external upload/link has not been created.
+- A direct dated reviewer-2 statement must come from Diego. The manuscript's
+  present provenance accurately relies on author confirmation.
+- A print-time persistence analysis requires authenticated vintage/release data.
+
+These limits are reported openly; none is silently presented as completed.

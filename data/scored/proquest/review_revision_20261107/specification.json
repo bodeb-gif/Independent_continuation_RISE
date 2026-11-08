@@ -1,0 +1,19 @@
+{
+  "date_local": "2026-11-07",
+  "status": "Exploratory response to external critique after prior results were inspected; not preregistration",
+  "estimator_reporting": "Keep human-only and unit-coefficient DSL for both original reviewers. Add a bounded power-tuned estimating-equation sensitivity using known finite frame totals. Never select a method by its sign.",
+  "power_tuning": "Single coefficient per estimand, clip [0,1], minimize linearized residual variance via fixed-point score covariance; refuse nonpositive corrected eligibility denominator; report tuning uncertainty as asymptotic limitation.",
+  "modern_intervals": "Audit paired discordance, weighted eligibility and stratified linearization; add joint within-year resampling of whole reviewed rows, count zero-denominator draws, no forced interval widening.",
+  "human_benchmarks": "All fields on shared included cases and separately on each reviewer support. Split original reviewer-1 visible and concealed batches; no causal exposure claim.",
+  "historical_era": "1900-1969 vs 1970-2010; decade counts of retained and machine-scored claims and reviewed candidates; frame-specific descriptive precision and exploratory two-sided Fisher tests.",
+  "interpretation": "Original-reference paired 203-article support. Count undetected, first failure in fixed target-direction-scope-horizon-condition order, and overlapping field failures among certain detections. Human-human candidate benchmark is a different population.",
+  "reference_overlap": "Dice and reference-specific identification bounds, not a human recall ceiling.",
+  "direction_retention": "Use exact raw-and-retained IDs and original direction groups; distinguish sample direction shares from modern outcome shares.",
+  "multiclass": "Assess three-category Peirce skill on unchanged outcome supports with matched fixed-direction comparator; verify formula before implementation.",
+  "historical_uncertainty": "Add CR1 calendar-block t intervals for the same 15-contrast family, retaining original percentile intervals; report differences without selecting the favorable method.",
+  "persistence": "Require contemporaneously available vintages and release calendars; do not treat revised historical series as authenticated print-time predictors.",
+  "precision_planning": "Illustrative n scaled from observed SE for a 95% half-width of 5 percentage points, conditional on current composition and eligibility, not a guaranteed sample-size requirement.",
+  "preservation": "Source exports, original labels and prior results remain unchanged. No new forecasting-model fits.",
+  "disclosure": "Original first-reference matching provenance and Codex second-reference matching are reported separately. Model snapshots are named only when recorded.",
+  "anonymous_delivery": "Remove personal paths, repository URLs/commits and unused figures; create numbered Online Resources and a portable reproduction bundle. Never invent a public repository URL or a directly signed reviewer statement."
+}

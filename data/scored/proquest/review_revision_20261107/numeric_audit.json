@@ -1,0 +1,14 @@
+{
+  "source_exports_unchanged": true,
+  "original_historical_estimators_reproduced": true,
+  "no_forecasting_model_fits": true,
+  "code_sha256": "422f7bfac7e87a03756fd579eb4042e3c81aef9c092ccbe910290c9601e44990",
+  "input_sha256": {
+    "data/scored/proquest/reverify300_20261022/paired_comparison.json": "ca5fe8e60f7abda44c30c4dbd1bd047343f2e00e5e70bd8c22d9386ffb86b2a6",
+    "data/scored/proquest/recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/earlier_validations/comparison/proquest_recall215_comparison_20261027.json": "ab80f9dbf2a9e4062fd00d14331c749aa1da8c21bc5521684dac53fc875d04ce",
+    "data/scored/proquest/descriptive/scored_claims.csv.gz": "a3e85bd008073343e49efadd72ad542965ccc4e704ba893b9e6e2c84695cc9bf",
+    "data/scored/proquest/source_review_pilot_v1/pack.json": "a736f86c1b8486606fe5636585fa0da1c1236fac22487f6687b2a48b794179df",
+    "data/scored/proquest/validation_followup_20261107/rescore_both_reviewers_claims.csv": "0e0cfd79da6aed532eb6971f1fcd92c202e7dd3e7afa9d1719a1bb72bea3eeac",
+    "data/scored/proquest/validation_completion_20261107/fresh_human_analysis/reviewed_rescored.csv": "8684200416a9bbcf4e2a5817d2ed87a8389bff133bd4a2c54a7f0ac674946e82"
+  }
+}

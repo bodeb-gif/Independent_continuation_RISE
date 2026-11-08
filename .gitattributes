@@ -1,3 +1,5 @@
 # Derived research artifacts have recorded byte hashes. Preserve original line
 # endings (including CSV CRLF) and source-page formatting across checkouts.
 data/scored/proquest/** -text -whitespace
+# Compiled manuscripts are binary artifacts even when PDF streams contain no NUL.
+*.pdf binary

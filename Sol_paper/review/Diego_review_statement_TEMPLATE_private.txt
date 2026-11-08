@@ -1,0 +1,22 @@
+PRIVATE DRAFT FOR DIEGO MARDIAN TO REVIEW AND COMPLETE
+This is an unsigned template, not evidence of a statement made by Diego.
+Do not include it in the anonymous review package or describe it as obtained.
+
+I, Diego Mardian (Arizona State University), confirm the following only to the
+extent that each statement accurately describes my own work:
+- I reviewed newspaper source context for the original candidate validation.
+- I independently inventoried forecasts in the 215 whole articles assigned to me.
+- My original candidate-review protocol concealed claim-level machine labels,
+  reviewer 1 labels and realized outcomes, with prior aggregate-result exposure.
+- The human inventory and form responses attributed to my review describe my
+  completed work. I have checked the attached source-free inventory counts and
+  file checksums and any metadata discrepancy described in the provenance note.
+
+Please correct these statements, identify the actual files reviewed and their
+SHA256 values, specify your role in follow-up response sets A/B if recoverable,
+and distinguish independent annotation from joint review or approval. Confirm
+whether you approved the original AI-performed recall matching decisions.
+
+Corrections / qualifications:
+Date written by reviewer:
+Signature or dated written confirmation:

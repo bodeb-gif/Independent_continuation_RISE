@@ -48,7 +48,7 @@ archived templates and marks the deployment gaps explicitly.
 
 ## Archived extract_gpt.py prompt
 
-Documentation snapshot: integration commit `774b68f`, `JeremysStuff/election_arm/extract_gpt.py`.
+Archived extraction-script documentation snapshot (identifying repository path and commit omitted for anonymous review).
 Script SHA256: `4af19b0494fd4fd3ce4f768e0399375102759d9488651d9a44544cdb8c3a72cc`.
 
 ```text
@@ -118,7 +118,7 @@ Text:
 
 ## Archived verify_gpt.py prompt
 
-Documentation snapshot: integration commit `774b68f`, `JeremysStuff/election_arm/verify_gpt.py`.
+Archived verifier-script documentation snapshot (identifying repository path and commit omitted for anonymous review).
 Script SHA256: `74f481589eec2da1448443d1dae3b972acafafe91e86fc9dc6fcf31113fad236`.
 
 ```text

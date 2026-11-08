@@ -1,0 +1,57 @@
+1. The choice of estimator drives the headline corrected gap. The abstract leads with the design-corrected gap of −1.8 [−16.6, 12.9]. That estimator gives the machine scores full weight even though they track the human scores only moderately (r ≈ 0.53 in my check), which is why its interval is wider than the human-only one. I reproduced the paper's two estimates exactly and added a power-tuned version (PPI++):
+"Inconclusive" still stands, but the efficient estimates are clearly negative rather than centred near zero. Your own methods file says to report all estimators without picking by result, yet the abstract picks one.
+- Fix: report the power-tuned estimate (citing Angelopoulos, Duchi & Zrnic 2023, "PPI++"), or report the range across estimators.
+- The modern frames are also reported inconsistently. The original 50 cases get human-only accuracy. The additional 100 get only design-corrected gaps (−20.5, −27.3), although their human-only gaps are +2.4 and −6.3.
+- The modern human-only gap rests on 16 eligible claims, so its interval of [−9.8, 3.1] is not credible.
+2. AI-performed matching is described too vaguely (main.tex:196-200). Every one of the 1,389 events in recall_decision_log.json has annotator_type: "assistant" and reviewer: "codex_semantic_resolution". The text calls this "source-based semantic alignment" and "manual assistant source-matching", and "manual" reads as human. A language model is grading a language-model pipeline here, so state plainly that an AI coding agent did the matching and the author approved it. Also say who matched the first-reference results (340/532).
+3. The human references need disclosure and a human benchmark.
+- Disclose that reviewer 1 is an author. The anonymous text never says so. "Reviewer 1 is an author of this study" doesn't break anonymity.
+- Seeing machine labels inflates agreement. Table 2 pools the 100 cases where reviewer 1 saw the machine labels. Machine agreement there vs. hidden-label cases: direction 92% vs 84%, horizon 72% vs 60% (n = 71 vs 106). Report them separately.
+- Human-to-human field agreement is never reported. I computed it on the 166 candidates both reviewers accepted:
+This is your strongest "meaning" evidence: horizon and scope are where the machine falls well short of the humans. (The supports differ slightly, so caveat it.)
+- The whole-article reference is itself unstable. The two human lists of forecasts overlap only 61–68% (Dice). Raw extraction finds 63.9% of reference 1, about the same as reviewer 2 does (56.5–62.6%). A reviewer will spot this, so the completeness section should present it before they do.
+- Break down the 15.0% headline. Show which field fails most often in the supported-interpretation criterion, and compare it with a human benchmark.
+4. The historical depth is thin. In the 250-claim historical sample, 205 claims (82%) are from 1970 or later and only 3 are from 1900–1929. The corpus is similar: about 81% of verified claims are from 1970 onward. Precision also differs sharply by era:
+Unadjusted Fisher p ≈ 0.006 to 0.008 (exploratory). The extra pass also drops 24% of pre-1970 candidates vs 12% later. The pooled ~70% hides this, and "1900–2026" oversells how well the early decades are validated. Report precision by era, add a figure of claims by decade, and treat OCR quality as a source of error.
+5. Retrieval is missing from the framework. The modern query requires recession words (recession, downturn, slump), and the historical query is unknown (main.tex:70). That plausibly contributes to predicted declines running at 60.2% against 12.5% realized. Add retrieval as a stage 0, or bound it explicitly, and cite the news-negativity literature (e.g., Soroka 2006).
+6. The "linked" framework promises more than the analysis delivers.
+- Completeness is never carried into the economic estimates.
+- Your own data are clearer than the text (main.tex:192). Raw detection is flat across directions (62–65%), and the loss of no-change forecasts happens at verification: 14/26 retained vs about 82% for improve or worsen forecasts. Report that retention rate.
+- Selection explains only a little of the flat-forecast scarcity. No-change forecasts are 7.9% of the reference and 5.1% of retained output, while 44% of modern outcomes are flat.
+- State the estimand: accuracy of genuine national forecasts among what the pipeline retained, not accuracy of newspaper forecasts in general.
+7. Comparators. Only constant forecasts are used as comparators. Consider:
+- a persistence comparator using information available at print time;
+- a three-category skill score (Gerrity or Peirce), since accuracy is capped when forecasts almost never predict "flat";
+- a dated protocol to back the word "prespecified" (main.tex:270).
+8. It reads like an audit log, not an article.
+- The results don't follow the four stages of Figure 1.
+- Revision-history wording runs throughout: "now", "added", "later", "earlier", "frozen", "inherited". Line 232, for example, says "now also supplies".
+- Almost every paragraph ends with a hedge.
+- Quality & Quantity readers will want something usable. Add a reporting-checklist table (stage → unit → denominator → estimator → uncertainty). Sample-size guidance would also help: resolving the gap to ±5 pp needs roughly 700 (power-tuned), 1,000 (human-only) or 2,200 (design-corrected) human labels.
+- Identity leaks in the anonymous ZIP: pipeline_documentation.md contains the path JeremysStuff/election_arm/... and commit 774b68f, which is searchable if the repository is public.
+- Statements and Declarations: Springer requires them. Confirm the portal generates a title page; otherwise supply a separate one. Funding "none" and competing interests "none" don't identify anyone and could also go in the manuscript.
+- AI-use statement: name the tools and versions, including the coding/writing assistants and the matching agent.
+- Supplementary files: use Springer's "Online Resource 1…n" naming. Phrases like "accompany the paper" or "supplied separately" aren't usable pointers to roughly 40 CSV files.
+- Data availability: give an anonymized repository link (for example an OSF view-only link).
+- Other: Note S2 says "Reviewer attestations", but the records show author confirmations; get a dated statement directly from reviewer 2. The unused figures/verification.pdf is still in the ZIP.
+- main.tex:230 is a sentence fragment with no verb.
+- Number style is inconsistent: "91 to eighty", "forty-seven", "twenty-two to twenty-three percent". Decimals vary too (6.77 vs 14.2 vs −12.37); use one decimal place for percentage points.
+- main.tex:108: "142,810 default-horizon claims" needs its denominator (274,070 verified), because 90,162 of 175,855 appears later.
+- Add the historical attrition flow (274,070 verified → 193,887 national → 175,855 scored); only the modern flow is given.
+- Define "unsupported" for the 32,604 modern claims excluded at main.tex:59.
+- The abstract's "price and market deficits persist" needs "under machine interpretations". The abstract has about 13 numbers and no takeaway sentence.
+- The subtitle leaves out completeness, one of the four stages.
+- Figure 1 has awkward line breaks ("fore-/casts", "historical / 250/175,843"). Its "samples" are actually full populations.
+- Table 1's interval columns run together at the narrow column spacing.
+- Say that response sets A and B came from the same two reviewers, with the set-to-reviewer link unrecorded.
+- Percentile intervals from 14–23 time blocks, with 0.167% tails, will draw criticism; consider a different resampling method.
+The literature review is thin (2–3 sentences per topic). Candidates to add, each to be checked before citing:
+- total-error frameworks: Groves & Lyberg 2010; Amaya et al. 2020; Sen et al. 2021
+- imperfect human references and content-analysis reliability: Song et al. 2020; Krippendorff
+- measurement error in downstream inference: Fong & Tyler 2021; Knox et al. 2022
+- OCR error: Hill & Hengchen 2019
+- proprietary-model reproducibility: Ollion et al. 2024; Palmer, Smith & Spirling 2024
+- forecasting from news text: Kalamara et al. 2022; Thorsrud 2020
+- news negativity: Soroka 2006
+What I'd do first: fix the identity leaks and the AI-matching description (#2), then the estimator reporting (#1). Next add the human benchmarks (#3) and the era split (#4), and restructure the results to follow the framework (#8).
+My new figures (era split, human-to-human agreement, power-tuned estimates, effect of seeing machine labels) are quick checks, not frozen results, and adding them to the paper is your call. I can put this review into a shareable doc, or start on the fixes

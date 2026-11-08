@@ -1,0 +1,133 @@
+\documentclass[10pt]{article}
+
+\usepackage[T1]{fontenc}
+
+\usepackage[margin=.8in]{geometry}
+
+\usepackage{booktabs,tabularx,amsmath,microtype,pdfpages}
+
+\usepackage[pdfauthor={},pdftitle={Online Resource 1: Supplementary results and methods}]{hyperref}
+
+\setlength{\emergencystretch}{2em}
+
+\newcommand{\solnote}[1]{\par\smallskip{\footnotesize\textit{Notes:} #1\par}}
+
+\begin{document}
+
+\renewcommand{\thetable}{S\arabic{table}}\setcounter{table}{2}
+
+\includepdf[pages=-]{supplementary/recall_direction_selection.pdf}
+
+\includepdf[pages=-]{supplementary/provenance_note.pdf}
+
+\section*{S3. Interpretation failures and human benchmarks}
+
+\begin{table}[htbp]
+\caption{Applicable interpretation fields among 273 retained matches}\label{tab:s3}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}\toprule
+Field & Applicable & Incorrect & Unclear & Unassessable & Correct\\\midrule
+target & 273 & 9 & 0 & 0 & 264\\
+direction & 273 & 24 & 0 & 0 & 249\\
+scope & 273 & 60 & 0 & 0 & 213\\
+horizon & 273 & 56 & 22 & 74 & 121\\
+condition & 66 & 2 & 0 & 0 & 64\\
+\bottomrule\end{tabularx}
+\solnote{Failures overlap. All 532 reference forecasts form the supported-interpretation denominator. In a fixed target, direction, scope, horizon, condition ordering: 259 undetected; 9, 20, 52, 112 and 0 first failures; 80 fully supported. These field grades use GPT-4o-2024-08-06 matching, distinct from candidate-level human agreement.}
+\end{table}
+
+
+\begin{table}[htbp]
+\caption{Field agreement on identical human-accepted historical candidates}\label{tab:humanbenchmark}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
+Field & Machine--R1 & Machine--R2 & R1--R2\\\midrule
+Topic & 147/166 & 147/166 & 159/166\\
+Direction & 145/166 & 143/166 & 150/166\\
+Horizon & 107/166 & 115/166 & 147/166\\
+Scope & 109/166 & 111/166 & 157/166\\
+\bottomrule\end{tabularx}
+\solnote{All 166 candidates are accepted by both reviewers. Literal field matches; unresolved fields receive zero match credit. This common support differs from the reviewer-specific before/after table and from whole-article interpretation grading.}
+\end{table}
+
+
+\begin{table}[htbp]
+\caption{Era-specific historical candidate precision}\label{tab:era}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Era & Reviewer & Before & After & Dropped\\\midrule
+1900--1969 & 1 & 24/45 & 23/34 & 24.4\%\\
+1900--1969 & 2 & 23/45 & 23/34 & 24.4\%\\
+1970--2010 & 1 & 153/205 & 143/180 & 12.2\%\\
+1970--2010 & 2 & 148/205 & 141/180 & 12.2\%\\
+\bottomrule\end{tabularx}
+\solnote{Unclear counts as invalid. Pre-1970 includes 45 cases, later years 205. Exploratory pre-filter Fisher p=0.0064 and 0.0078; post-filter p=0.1766 and 0.1887. No adjustment across the wider analysis or causal era claim.}
+\end{table}
+
+
+\clearpage\section*{S4. Ratio correction, tuning and sparse paired support}
+
+Let $h_G=aG$, $h_X=aX$ be human eligibility and numerator scores, and $m_G,m_X$ the machine equivalents. Write $H=T_H(h_G)$, $K=T_H(h_X)$, $\delta_G=T_F(m_G)-T_M(m_G)$ and $\delta_X=T_F(m_X)-T_M(m_X)$. The corrected ratio is $\theta_\lambda=(K+\lambda\delta_X)/(H+\lambda\delta_G)$. Human-only and full DSL set $\lambda=0,1$.
+
+For stratum $s$, population size $N_s$, reviewed sample $n_s$ and sampling fraction $f_s=n_s/N_s$, define the design covariance functional
+\[
+C(u,v)=\sum_s \frac{N_s^2(1-f_s)}{n_s}\widehat{\mathrm{Cov}}_s(u,v).
+\]
+At $\theta_\lambda$, set $u=h_X-\theta_\lambda h_G$ and $v=m_X-\theta_\lambda m_G$. The tuning equation is
+\[
+\lambda=\mathrm{clip}_{[0,1]}\left\{\frac{C(u,v)}{\sum_s N_s^2(1-f_s)S^2_{F,s}(v)/n_s}\right\},
+\]
+where $S^2_{F,s}$ is the known finite-frame machine-score variance. The admissible interval is shortened if necessary to keep corrected eligibility positive. The implementation solves this scalar equation numerically. No forecasting model is fitted. The plug-in standard error is $\sqrt{C(u-\lambda v,u-\lambda v)}/(H+\lambda\delta_G)$; normal intervals use 1.96 standard errors.
+
+This is a design-aware estimating-equation sensitivity inspired by PPI++, not the independent-sample PPI++ procedure. Estimated tuning contributes only second-order uncertainty under regular asymptotics, but no finite-sample variance or coverage guarantee is asserted. With $X=Y-B$ the paired gap is tuned directly; separately tuned accuracy and baseline need not subtract to that gap. Human references are treated as truth. The portable code in Online Resource 2 reproduces all 18 original and tuned historical estimate rows from anonymous review scores and four machine-frame cells.
+
+\begin{table}[htbp]
+\caption{Historical paired gap across human references and estimators}\label{tab:humanrescore}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}lXrrr@{}}\toprule
+Reviewer & Estimator & $\lambda$ & Gap, pp & 95\% interval, pp\\\midrule
+1 & Human only & 0.000 & $-10.9$ & $[-20.8,\,-1.0]$\\
+1 & Full DSL & 1.000 & $-1.8$ & $[-16.6,\,12.9]$\\
+1 & Power tuned & 0.319 & $-8.0$ & $[-16.4,\,0.4]$\\
+2 & Human only & 0.000 & $-7.2$ & $[-17.1,\,2.7]$\\
+2 & Full DSL & 1.000 & $+1.8$ & $[-12.8,\,16.3]$\\
+2 & Power tuned & 0.324 & $-4.3$ & $[-12.7,\,4.1]$\\
+\bottomrule\end{tabularx}
+\solnote{Historical frame 175,843 retained scored candidates; 250 reviewed. Eligibility is 110 for reviewer 1 and 111 for reviewer 2. Claim weights, review-design linearized normal intervals, finite-population correction. Human labels are treated as truth; intervals omit reviewer error and generalization across business cycles. Tuning uses the paired gap directly, so its estimate need not equal separately tuned accuracy minus separately tuned baseline.}
+\end{table}
+
+
+The original modern review contains 16 eligible cases per reviewer and only one model--baseline correctness disagreement, a model loss. Equal correctness in the other 15 includes both joint successes and joint failures. Effective weighted eligible sizes are 12.2 and 12.6. Within-year paired bootstrap intervals are $[-9.6,0.0]$ and $[-10.2,0.0]$ percentage points; the normal intervals span zero. These sparse-sample calculations cannot discover unobserved discordance patterns. Additional sets A/B contain 25/27 eligible cases and 11/9 discordances; their paired-bootstrap gap intervals are $[-23.9,27.5]$ and $[-28.3,14.7]$. All use 50,000 draws, joint row resampling within year, retaining eligibility and outcome pairing; no finite-population correction is applied to the bootstrap. Online Resource 2 supplies the complete diagnostic JSON and the design-based estimates.
+
+\clearpage\section*{S5. Calendar-block uncertainty and planning}
+
+\begin{table}[htbp]
+\caption{Block-t sensitivity on unchanged historical machine-score populations}\label{tab:blockt}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Population & Years & Blocks & Gap, pp & Adjusted interval, pp\\\midrule
+All topics & 2 & 56 & $-12.7$ & $[-26.0,\,0.6]$\\
+All topics & 5 & 23 & $-12.7$ & $[-28.6,\,3.3]$\\
+All topics & 10 & 12 & $-12.7$ & $[-36.7,\,11.3]$\\
+Business & 2 & 56 & $-12.4$ & $[-27.6,\,2.8]$\\
+Business & 5 & 23 & $-12.4$ & $[-30.4,\,5.7]$\\
+Business & 10 & 12 & $-12.4$ & $[-38.0,\,13.2]$\\
+Markets & 2 & 56 & $-19.6$ & $[-35.2,\,-3.9]$\\
+Markets & 5 & 23 & $-19.6$ & $[-39.9,\,0.7]$\\
+Markets & 10 & 12 & $-19.6$ & $[-50.2,\,11.0]$\\
+Prices & 2 & 50 & $-28.6$ & $[-37.7,\,-19.5]$\\
+Prices & 5 & 21 & $-28.6$ & $[-40.6,\,-16.6]$\\
+Prices & 10 & 11 & $-28.6$ & $[-46.5,\,-10.6]$\\
+Employment & 2 & 32 & $+13.7$ & $[-12.6,\,40.1]$\\
+Employment & 5 & 14 & $+13.7$ & $[-9.5,\,36.9]$\\
+Employment & 10 & 8 & $+13.7$ & $[-20.1,\,47.6]$\\
+\bottomrule\end{tabularx}
+\solnote{Let $d_i=hit_i-baseline_i$, $w_i$ be article-equal weights and $\hat\Delta=\sum w_i d_i/\sum w_i$. Block scores are $U_g=\sum_{i\in g}w_i(d_i-\hat\Delta)$. Variance is $[G/(G-1)]\sum_g U_g^2/(\sum_i w_i)^2$. Intervals use the $t_{G-1}$ critical value at $1-0.05/(2\cdot15)$. Calendar blocks are nonoverlapping, anchored at 1900. Approximate independence and regularity remain assumptions; this alternative is not a guarantee with few heterogeneous blocks.}
+\end{table}
+
+
+For planning only, scaling the present historical standard errors as $n^{-1/2}$ gives approximately 706--708 reviewed labels for a five-point 95\% half-width using the tuned estimator, 977--983 human-only and 2,114--2,166 full DSL. These are labels drawn from the retained scoring frame, including ineligible candidates. They assume unchanged composition, eligibility and surrogate quality, no reviewer error and the same sampling design. They are neither a power calculation nor a guarantee of era/topic precision. Stratification or targeted early-era recruitment requires a new probability design and weights.
+
+For the three-category diagnostic, joint weighted frequencies have forecast rows and outcome columns ordered economic improvement (including falling unemployment), flat, economic deterioration (including rising unemployment). The score is $(\mathrm{trace}(P)-f^\top o)/(1-o^\top o)$. It retains all original categories and outcomes, including the early business proxy. The score is undefined for a degenerate observed distribution. Source-free cells in Online Resource 2 reproduce each value; no uncertainty or significance claim is attached.
+
+\end{document}

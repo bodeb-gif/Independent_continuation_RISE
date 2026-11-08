@@ -1,0 +1,305 @@
+[
+  {
+    "DOI": "10.1080/10584609.2020.1723752",
+    "title": [
+      "In Validations We Trust? The Impact of Imperfect Human Annotations as a Gold Standard on the Quality of Validation of Automated Content Analysis"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-7752-3035",
+        "authenticated-orcid": false,
+        "given": "Hyunjin",
+        "family": "Song",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Vienna",
+            "place": [
+              "Vienna, Austria"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5971-8816",
+        "authenticated-orcid": false,
+        "given": "Petro",
+        "family": "Tolochko",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Vienna",
+            "place": [
+              "Vienna, Austria"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5613-760X",
+        "authenticated-orcid": false,
+        "given": "Jakob-Moritz",
+        "family": "Eberl",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Vienna",
+            "place": [
+              "Vienna, Austria"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6604-3498",
+        "authenticated-orcid": false,
+        "given": "Olga",
+        "family": "Eisele",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Vienna",
+            "place": [
+              "Vienna, Austria"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Esther",
+        "family": "Greussing",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Technische Universit\u00e4t Braunschweig",
+            "place": [
+              "Braunschweig, Germany"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9070-0550",
+        "authenticated-orcid": false,
+        "given": "Tobias",
+        "family": "Heidenreich",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Vienna",
+            "place": [
+              "Vienna, Austria"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fabienne",
+        "family": "Lind",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Vienna",
+            "place": [
+              "Vienna, Austria"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sebastian",
+        "family": "Galyga",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Vienna",
+            "place": [
+              "Vienna, Austria"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5260-1284",
+        "authenticated-orcid": false,
+        "given": "Hajo G.",
+        "family": "Boomgaarden",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Vienna",
+            "place": [
+              "Vienna, Austria"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          3,
+          5
+        ]
+      ]
+    },
+    "container-title": [
+      "Political Communication"
+    ],
+    "volume": "37",
+    "issue": "4",
+    "page": "550-572",
+    "URL": "https://doi.org/10.1080/10584609.2020.1723752"
+  },
+  {
+    "DOI": "10.1017/pan.2020.38",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "DOI": "10.1080/07350015.2018.1506344",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "DOI": "10.1038/s42256-023-00783-6",
+    "title": [
+      "The dangers of using proprietary LLMs for research"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3099-5240",
+        "authenticated-orcid": false,
+        "given": "\u00c9tienne",
+        "family": "Ollion",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5504-6108",
+        "authenticated-orcid": false,
+        "given": "Rubing",
+        "family": "Shen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0800-5271",
+        "authenticated-orcid": false,
+        "given": "Ana",
+        "family": "Macanovic",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-6450-2176",
+        "authenticated-orcid": false,
+        "given": "Arnault",
+        "family": "Chatelain",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          17
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Machine Intelligence"
+    ],
+    "volume": "6",
+    "issue": "1",
+    "page": "4-5",
+    "URL": "https://doi.org/10.1038/s42256-023-00783-6"
+  },
+  {
+    "DOI": "10.1093/jssam/smz056",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "DOI": "10.1093/llc/fqz024",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

@@ -1,0 +1,11 @@
+stage,field,detected_n,applicable_n,incorrect,unclear,not_assessable,correct,any_failure
+raw,target,340,340,11,0,0,329,11
+raw,direction,340,340,29,0,0,311,29
+raw,scope,340,340,73,0,0,267,73
+raw,horizon,340,340,71,32,99,138,202
+raw,condition,340,76,2,0,0,74,2
+verified,target,273,273,9,0,0,264,9
+verified,direction,273,273,24,0,0,249,24
+verified,scope,273,273,60,0,0,213,60
+verified,horizon,273,273,56,22,74,121,152
+verified,condition,273,66,2,0,0,64,2

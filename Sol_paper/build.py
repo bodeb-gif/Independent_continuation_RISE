@@ -253,6 +253,13 @@ def compile_paper():
         if proc.returncode:
             raise RuntimeError("Supplementary provenance note failed: " + proc.stdout[-2000:])
     shutil.copyfile(supplement_build / "provenance_note.pdf", HERE / "supplementary/provenance_note.pdf")
+    for _ in range(2):
+        proc = subprocess.run([compiler, "-interaction=nonstopmode", "-halt-on-error",
+            f"-output-directory={supplement_build}", "OnlineResource1.tex"],
+            cwd=HERE, capture_output=True, text=True)
+        if proc.returncode:
+            raise RuntimeError("Online Resource 1 failed: " + proc.stdout[-2500:])
+    shutil.copyfile(supplement_build / "OnlineResource1.pdf", HERE / "OnlineResource1.pdf")
     build = OUT / "latex"
     build.mkdir(exist_ok=True)
     for run in range(1, 4):
@@ -428,17 +435,24 @@ def assemble_modern():
 
 def package():
     """Keep author details and editorial history out of the review package."""
-    candidates = [HERE / name for name in ["main.tex", "references.tex", "evaluation_framework.tex", "sn-jnl.cls", "manuscript.pdf"]]
-    candidates += sorted((HERE / "figures").glob("*.pdf"))
-    candidates += sorted(p for p in (HERE / "supplementary").iterdir() if p.is_file())
+    from anonymous_packaging import package_resources, inspect_bytes
+    resources = package_resources()
+    candidates = [HERE / name for name in ["main.tex", "references.tex", "evaluation_framework.tex",
+        "review_agreement_tables.tex", "review_estimator_table.tex", "sn-jnl.cls", "manuscript.pdf",
+        "OnlineResource1.pdf", "OnlineResource2.zip", "OnlineResource3.zip"]]
+    candidates += [HERE / "figures" / name for name in ["measurement.pdf", "historical_coverage.pdf"]]
     with zipfile.ZipFile(HERE / "anonymous_submission.zip", "w", zipfile.ZIP_DEFLATED) as archive:
         for path in candidates:
             archive.write(path, path.relative_to(HERE).as_posix())
-        archive.writestr("README.txt", "Anonymous author-review manuscript for Quality & Quantity.\n"
-                          "Compile main.tex with pdflatex three times.\n"
-                          "See supplementary/README.md for source-free tables and figure reproduction.\n"
-                          "No private author worksheet or editorial history is included.\n"
-                          "Author approval and declarations are required before submission.\n")
+        archive.writestr("README.txt", "Anonymous manuscript and numbered resources for Quality & Quantity.\n"
+            "Compile main.tex with pdflatex three times.\n"
+            "OnlineResource1.pdf: supplementary results, methods and provenance.\n"
+            "OnlineResource2.zip: source-free replication tables, index and portable code.\n"
+            "OnlineResource3.zip: full categorical AI recall matching log and sensitivity.\n"
+            "Private title page, author details and unsigned reviewer statement are excluded.\n")
+    findings = inspect_bytes("anonymous_submission.zip", (HERE / "anonymous_submission.zip").read_bytes())
+    assert not findings, findings
+    (BASE / "review_revision_20261107/anonymity_audit.json").write_text(json.dumps(resources, indent=2)+"\n")
     manifest = {p.relative_to(HERE).as_posix(): sha(p) for p in candidates}
     manifest["anonymous_submission.zip"] = sha(HERE / "anonymous_submission.zip")
     (HERE / "review" / "final_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
@@ -456,5 +470,7 @@ if __name__ == "__main__":
     assemble_selection()
     from validation_evidence import assemble_validation
     assemble_validation()
+    from review_evidence import assemble_review
+    assemble_review()
     compile_paper()
     package()
