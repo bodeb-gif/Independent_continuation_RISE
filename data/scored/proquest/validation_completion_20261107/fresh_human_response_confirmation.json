@@ -1,0 +1,28 @@
+{
+  "date_local": "2026-11-07",
+  "timezone": "America/Chicago",
+  "reviewers": [
+    "Bode Bosell",
+    "Diego Mardian"
+  ],
+  "author_statement": "no those were the Fresh Human form responses",
+  "interpretation": "The author identifies the previously exported validation/adjudication responses as the fresh human form responses by Bode and Diego. They are completed responses, not pending human tasks.",
+  "scope": {
+    "additional_modern_candidates": 100,
+    "inclusion_adjudications": 25,
+    "original_reason_closures": 8
+  },
+  "fresh_human_form_responses_author_confirmed": true,
+  "blank_repaired_clone_is_not_evidence_of_missing_original_responses": true,
+  "original_export_metadata_preserved": true,
+  "export_metadata_note": "The original exports retain assistant/demo labels. The author clarification supplies the human-response attribution overlay; immutable source exports are unchanged.",
+  "response_set_to_individual_reviewer_mapping": "not specified for sets A and B; both attributed jointly to Bode and Diego",
+  "independence_of_new_response_sets": "not newly inferred from this clarification",
+  "consensus_for_eight_differing_modern_responses": "not supplied; both response sets retained",
+  "excludes": "Subsequent assistant source reassessment of 124 recall events; it remains separately attributed.",
+  "input_sha256": {
+    "data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_a/categorical_transcription.json": "c39ffcc62b7740663607ee6970a1447c278ce999bedbba83098ed6b82c89afce",
+    "data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_b/categorical_transcription_corrected_candidate.json": "ea08ca225137821cf1325bcd9ce4febd8d8f44c50d1c8d7f4ce397f8a4567472",
+    "data/scored/proquest/validation_resolution_20261107/disagreements25_assistant_recommendations_transcribed.csv": "76590872ba3cbf7eb142c730982fd5b0256d55c8379061abc6fc2fed7e6a893f"
+  }
+}

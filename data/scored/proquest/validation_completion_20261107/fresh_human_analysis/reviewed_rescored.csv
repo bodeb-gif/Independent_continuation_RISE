@@ -1,0 +1,201 @@
+response_set,audit_id,record_id,frame,stratum,batch,decision,page_id,human_topic,human_scope,human_pred,human_horizon_used,G,Y,B,human_reason,a,mG,mY,mB
+a,verified:2011:23009,2011:23009,modern,2011,fresh_modern_100,include,1931839296,general_business,national,flat,12.0,1,0,1,scored,1.0,1,0,1
+a,verified:2011:23189,2011:23189,modern,2011,fresh_modern_100,exclude,1938718415,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2011:23569,2011:23569,modern,2011,fresh_modern_100,include,1938848377,employment,unclear,down,6.0,0,0,0,human scope unclear,1.0,0,0,0
+a,verified:2011:23604,2011:23604,modern,2011,fresh_modern_100,include,1938897501,general_business,foreign,improve,12.0,0,0,0,human scope foreign,1.0,0,0,0
+a,verified:2011:25629,2011:25629,modern,2011,fresh_modern_100,include,1943161681,general_business,foreign,worsen,12.0,0,0,0,human scope foreign,1.0,0,0,0
+a,verified:2011:28356,2011:28356,modern,2011,fresh_modern_100,exclude,1976095373,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2011:29320,2011:29320,modern,2011,fresh_modern_100,include,868736931,general_business,national,improve,12.0,1,1,1,scored,1.0,0,0,0
+a,verified:2012:1432,2012:1432,modern,2012,fresh_modern_100,include,1019568323,prices,industry,down,12.0,0,0,0,human scope industry,1.0,1,0,1
+a,verified:2012:3129,2012:3129,modern,2012,fresh_modern_100,exclude,1705904163,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2012:5725,2012:5725,modern,2012,fresh_modern_100,exclude,1940488729,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2012:5871,2012:5871,modern,2012,fresh_modern_100,include,1940495212,general_business,foreign,worsen,12.0,0,0,0,human scope foreign,1.0,1,0,0
+a,verified:2012:7871,2012:7871,modern,2012,fresh_modern_100,exclude,915502038,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2012:8038,2012:8038,modern,2012,fresh_modern_100,exclude,919625857,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2013:1293,2013:1293,modern,2013,fresh_modern_100,exclude,1286856982,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2013:1872,2013:1872,modern,2013,fresh_modern_100,exclude,1366440173,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2013:4429,2013:4429,modern,2013,fresh_modern_100,include,1941715421,general_business,unclear,,12.0,0,0,0,human scope unclear,1.0,1,1,1
+a,verified:2013:5643,2013:5643,modern,2013,fresh_modern_100,include,1961519770,other,national,improve,6.0,0,0,0,human topic other,1.0,1,0,0
+a,verified:2013:5759,2013:5759,modern,2013,fresh_modern_100,include,1961541956,employment,regional,down,12.0,0,0,0,human scope regional,1.0,0,0,0
+a,verified:2013:5842,2013:5842,modern,2013,fresh_modern_100,include,1961552469,general_business,industry,improve,6.0,0,0,0,human scope industry,1.0,1,1,1
+a,verified:2014:1138,2014:1138,modern,2014,fresh_modern_100,exclude,1502977916,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2014:1728,2014:1728,modern,2014,fresh_modern_100,exclude,1544958628,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2014:1847,2014:1847,modern,2014,fresh_modern_100,exclude,1553283340,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2014:1993,2014:1993,modern,2014,fresh_modern_100,exclude,1566962827,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2014:4576,2014:4576,modern,2014,fresh_modern_100,include,1963559501,general_business,national,improve,12.0,1,0,0,scored,1.0,1,0,0
+a,verified:2014:4833,2014:4833,modern,2014,fresh_modern_100,include,1963659042,markets,national,worsen,24.0,1,0,1,scored,1.0,1,0,1
+a,verified:2015:1639,2015:1639,modern,2015,fresh_modern_100,include,1696533069,general_business,industry,worsen,12.0,0,0,0,human scope industry,1.0,1,1,0
+a,verified:2015:2131,2015:2131,modern,2015,fresh_modern_100,include,1744532617,general_business,unclear,improve,12.0,0,0,0,human scope unclear,1.0,1,0,0
+a,verified:2015:2144,2015:2144,modern,2015,fresh_modern_100,include,1744625360,markets,national,worsen,12.0,1,0,1,scored,1.0,0,0,0
+a,verified:2015:2387,2015:2387,modern,2015,fresh_modern_100,include,1933923780,other,foreign,,12.0,0,0,0,human scope foreign,1.0,0,0,0
+a,verified:2015:2582,2015:2582,modern,2015,fresh_modern_100,exclude,1933948151,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2015:3764,2015:3764,modern,2015,fresh_modern_100,include,1943260788,general_business,national,flat,12.0,1,1,0,scored,1.0,1,1,0
+a,verified:2016:1091,2016:1091,modern,2016,fresh_modern_100,include,1758835732,employment,national,flat,12.0,1,1,0,scored,1.0,1,0,0
+a,verified:2016:1999,2016:1999,modern,2016,fresh_modern_100,exclude,1806426046,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2016:2150,2016:2150,modern,2016,fresh_modern_100,exclude,1816095198,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2016:4394,2016:4394,modern,2016,fresh_modern_100,exclude,1959305414,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2016:4676,2016:4676,modern,2016,fresh_modern_100,exclude,1974649109,,,,,0,0,0,human_exclude,1.0,1,0,1
+a,verified:2016:931,2016:931,modern,2016,fresh_modern_100,exclude,1756072473,,,,,0,0,0,human_exclude,1.0,1,1,1
+a,verified:2017:1042,2017:1042,modern,2017,fresh_modern_100,include,1875725823,markets,national,worsen,12.0,1,0,1,scored,1.0,1,0,1
+a,verified:2017:1605,2017:1605,modern,2017,fresh_modern_100,include,1935985149,prices,national,,1.0,0,0,0,human direction not scorable,1.0,1,0,0
+a,verified:2017:1847,2017:1847,modern,2017,fresh_modern_100,include,1943300804,general_business,industry,improve,12.0,0,0,0,human scope industry,1.0,1,0,1
+a,verified:2017:1964,2017:1964,modern,2017,fresh_modern_100,include,1951510299,prices,national,up,12.0,1,1,1,scored,1.0,1,1,1
+a,verified:2017:2072,2017:2072,modern,2017,fresh_modern_100,exclude,1971726729,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2017:2901,2017:2901,modern,2017,fresh_modern_100,include,2463617234,markets,national,improve,12.0,1,1,1,scored,1.0,1,1,1
+a,verified:2018:1239,2018:1239,modern,2018,fresh_modern_100,exclude,2036305117,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2018:1928,2018:1928,modern,2018,fresh_modern_100,include,2093407813,general_business,industry,worsen,6.0,0,0,0,human scope industry,1.0,1,0,1
+a,verified:2018:2018,2018:2018,modern,2018,fresh_modern_100,include,2103818338,prices,national,up,12.0,1,1,1,scored,1.0,1,1,1
+a,verified:2018:2551,2018:2551,modern,2018,fresh_modern_100,exclude,2149648842,,,,,0,0,0,human_exclude,1.0,1,1,0
+a,verified:2018:2891,2018:2891,modern,2018,fresh_modern_100,exclude,2165356270,,,,,0,0,0,human_exclude,1.0,1,1,1
+a,verified:2018:3557,2018:3557,modern,2018,fresh_modern_100,include,2174772545,general_business,national,improve,12.0,1,0,0,scored,1.0,0,0,0
+a,verified:2019:1369,2019:1369,modern,2019,fresh_modern_100,exclude,2189082664,,,,,0,0,0,human_exclude,1.0,1,1,0
+a,verified:2019:2118,2019:2118,modern,2019,fresh_modern_100,include,2216240844,general_business,national,worsen,12.0,1,1,0,scored,1.0,1,0,0
+a,verified:2019:2134,2019:2134,modern,2019,fresh_modern_100,exclude,2217409146,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2019:3594,2019:3594,modern,2019,fresh_modern_100,include,2279895159,general_business,national,worsen,12.0,1,1,0,scored,1.0,1,1,0
+a,verified:2019:3603,2019:3603,modern,2019,fresh_modern_100,exclude,2281033564,,,,,0,0,0,human_exclude,1.0,1,1,0
+a,verified:2019:6067,2019:6067,modern,2019,fresh_modern_100,exclude,2355871136,,,,,0,0,0,human_exclude,1.0,1,0,1
+a,verified:2020:11995,2020:11995,modern,2020,fresh_modern_100,include,2482580158,general_business,national,improve,12.0,1,1,1,scored,1.0,1,1,1
+a,verified:2020:1267,2020:1267,modern,2020,fresh_modern_100,exclude,2362270731,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2020:3405,2020:3405,modern,2020,fresh_modern_100,include,2398541219,general_business,unclear,worsen,12.0,0,0,0,human scope unclear,1.0,0,0,0
+a,verified:2020:4520,2020:4520,modern,2020,fresh_modern_100,include,2407297433,general_business,national,improve,12.0,1,1,1,scored,1.0,1,0,1
+a,verified:2020:4650,2020:4650,modern,2020,fresh_modern_100,include,2407301506,general_business,foreign,worsen,12.0,0,0,0,human scope foreign,1.0,0,0,0
+a,verified:2020:6038,2020:6038,modern,2020,fresh_modern_100,include,2413525578,employment,national,up,12.0,1,0,1,scored,1.0,1,0,1
+a,verified:2020:8616,2020:8616,modern,2020,fresh_modern_100,include,2437206481,general_business,national,improve,12.0,1,1,1,scored,1.0,1,1,1
+a,verified:2021:1756,2021:1756,modern,2021,fresh_modern_100,include,2500265750,prices,national,up,12.0,1,1,1,scored,1.0,1,1,1
+a,verified:2021:2574,2021:2574,modern,2021,fresh_modern_100,exclude,2513443124,,,,,0,0,0,human_exclude,1.0,1,0,1
+a,verified:2021:4812,2021:4812,modern,2021,fresh_modern_100,exclude,2563297010,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2021:5006,2021:5006,modern,2021,fresh_modern_100,include,2566141142,markets,national,worsen,12.0,1,1,0,scored,1.0,1,1,0
+a,verified:2021:5658,2021:5658,modern,2021,fresh_modern_100,include,2583343029,prices,unclear,,12.0,0,0,0,human scope unclear,1.0,1,0,1
+a,verified:2021:6067,2021:6067,modern,2021,fresh_modern_100,include,2607905967,markets,national,flat,12.0,1,0,0,scored,1.0,1,0,0
+a,verified:2022:11767,2022:11767,modern,2022,fresh_modern_100,include,3295944064,other,national,worsen,12.0,0,0,0,human topic other,1.0,0,0,0
+a,verified:2022:1886,2022:1886,modern,2022,fresh_modern_100,include,2647098819,prices,industry,up,12.0,0,0,0,human scope industry,1.0,0,0,0
+a,verified:2022:3436,2022:3436,modern,2022,fresh_modern_100,exclude,2676454086,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2022:5913,2022:5913,modern,2022,fresh_modern_100,include,2698682501,employment,industry,up,12.0,0,0,0,human scope industry,1.0,1,0,0
+a,verified:2022:6148,2022:6148,modern,2022,fresh_modern_100,exclude,2701240139,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2022:838,2022:838,modern,2022,fresh_modern_100,include,2616397151,general_business,national,improve,12.0,1,0,0,scored,1.0,1,0,0
+a,verified:2022:849,2022:849,modern,2022,fresh_modern_100,include,2616866488,markets,national,,12.0,0,0,0,human direction not scorable,1.0,1,1,0
+a,verified:2023:1726,2023:1726,modern,2023,fresh_modern_100,include,2771237398,employment,national,,12.0,0,0,0,human direction not scorable,1.0,1,0,0
+a,verified:2023:2337,2023:2337,modern,2023,fresh_modern_100,exclude,2777769839,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2023:4410,2023:4410,modern,2023,fresh_modern_100,unclear,2812942119,,,,,0,0,0,human_unclear,1.0,1,0,0
+a,verified:2023:5229,2023:5229,modern,2023,fresh_modern_100,exclude,2825725759,,,,,0,0,0,human_exclude,1.0,1,1,1
+a,verified:2023:7120,2023:7120,modern,2023,fresh_modern_100,include,2859582926,general_business,national,flat,12.0,1,1,0,scored,1.0,1,0,0
+a,verified:2023:763,2023:763,modern,2023,fresh_modern_100,exclude,2761344372,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2023:7893,2023:7893,modern,2023,fresh_modern_100,exclude,2877657595,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2024:1341,2024:1341,modern,2024,fresh_modern_100,exclude,3055901550,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2024:1606,2024:1606,modern,2024,fresh_modern_100,exclude,3079146158,,,,,0,0,0,human_exclude,1.0,1,0,0
+a,verified:2024:1769,2024:1769,modern,2024,fresh_modern_100,include,3090871606,employment,industry,down,6.0,0,0,0,human scope industry,1.0,1,0,0
+a,verified:2024:3432,2024:3432,modern,2024,fresh_modern_100,include,3331338252,general_business,foreign,flat,12.0,0,0,0,human scope foreign,1.0,0,0,0
+a,verified:2024:530,2024:530,modern,2024,fresh_modern_100,include,2908274740,general_business,national,worsen,12.0,1,0,0,scored,1.0,1,0,0
+a,verified:2024:703,2024:703,modern,2024,fresh_modern_100,include,2914900843,general_business,national,improve,12.0,1,0,0,scored,1.0,1,0,0
+a,verified:2025:1478,2025:1478,modern,2025,fresh_modern_100,include,3198919140,markets,national,improve,24.0,0,0,0,unmatured,1.0,0,0,0
+a,verified:2025:2067,2025:2067,modern,2025,fresh_modern_100,include,3239746999,general_business,industry,improve,12.0,0,0,0,human scope industry,1.0,0,0,0
+a,verified:2025:2150,2025:2150,modern,2025,fresh_modern_100,exclude,3253120870,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2025:2270,2025:2270,modern,2025,fresh_modern_100,exclude,3264340271,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2025:658,2025:658,modern,2025,fresh_modern_100,exclude,3160133999,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2025:930,2025:930,modern,2025,fresh_modern_100,exclude,3178245502,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2026:285,2026:285,modern,2026,fresh_modern_100,exclude,3292912402,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2026:379,2026:379,modern,2026,fresh_modern_100,exclude,3295791259,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2026:408,2026:408,modern,2026,fresh_modern_100,exclude,3296364964,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2026:430,2026:430,modern,2026,fresh_modern_100,exclude,3297856089,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2026:844,2026:844,modern,2026,fresh_modern_100,exclude,3335062774,,,,,0,0,0,human_exclude,1.0,0,0,0
+a,verified:2026:959,2026:959,modern,2026,fresh_modern_100,exclude,3350994229,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2011:23009,2011:23009,modern,2011,fresh_modern_100,include,1931839296,general_business,national,flat,12.0,1,0,1,scored,1.0,1,0,1
+b,verified:2011:23189,2011:23189,modern,2011,fresh_modern_100,exclude,1938718415,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2011:23569,2011:23569,modern,2011,fresh_modern_100,include,1938848377,employment,unclear,down,6.0,0,0,0,human scope unclear,1.0,0,0,0
+b,verified:2011:23604,2011:23604,modern,2011,fresh_modern_100,include,1938897501,general_business,foreign,improve,12.0,0,0,0,human scope foreign,1.0,0,0,0
+b,verified:2011:25629,2011:25629,modern,2011,fresh_modern_100,include,1943161681,general_business,foreign,worsen,12.0,0,0,0,human scope foreign,1.0,0,0,0
+b,verified:2011:28356,2011:28356,modern,2011,fresh_modern_100,exclude,1976095373,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2011:29320,2011:29320,modern,2011,fresh_modern_100,include,868736931,general_business,national,improve,12.0,1,1,1,scored,1.0,0,0,0
+b,verified:2012:1432,2012:1432,modern,2012,fresh_modern_100,include,1019568323,prices,industry,down,12.0,0,0,0,human scope industry,1.0,1,0,1
+b,verified:2012:3129,2012:3129,modern,2012,fresh_modern_100,exclude,1705904163,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2012:5725,2012:5725,modern,2012,fresh_modern_100,exclude,1940488729,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2012:5871,2012:5871,modern,2012,fresh_modern_100,include,1940495212,general_business,foreign,worsen,12.0,0,0,0,human scope foreign,1.0,1,0,0
+b,verified:2012:7871,2012:7871,modern,2012,fresh_modern_100,exclude,915502038,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2012:8038,2012:8038,modern,2012,fresh_modern_100,exclude,919625857,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2013:1293,2013:1293,modern,2013,fresh_modern_100,exclude,1286856982,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2013:1872,2013:1872,modern,2013,fresh_modern_100,exclude,1366440173,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2013:4429,2013:4429,modern,2013,fresh_modern_100,include,1941715421,general_business,unclear,,12.0,0,0,0,human scope unclear,1.0,1,1,1
+b,verified:2013:5643,2013:5643,modern,2013,fresh_modern_100,include,1961519770,other,national,improve,6.0,0,0,0,human topic other,1.0,1,0,0
+b,verified:2013:5759,2013:5759,modern,2013,fresh_modern_100,include,1961541956,employment,regional,down,12.0,0,0,0,human scope regional,1.0,0,0,0
+b,verified:2013:5842,2013:5842,modern,2013,fresh_modern_100,include,1961552469,general_business,industry,worsen,12.0,0,0,0,human scope industry,1.0,1,1,1
+b,verified:2014:1138,2014:1138,modern,2014,fresh_modern_100,unclear,1502977916,,,,,0,0,0,human_unclear,1.0,1,0,0
+b,verified:2014:1728,2014:1728,modern,2014,fresh_modern_100,exclude,1544958628,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2014:1847,2014:1847,modern,2014,fresh_modern_100,exclude,1553283340,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2014:1993,2014:1993,modern,2014,fresh_modern_100,exclude,1566962827,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2014:4576,2014:4576,modern,2014,fresh_modern_100,include,1963559501,general_business,national,improve,12.0,1,0,0,scored,1.0,1,0,0
+b,verified:2014:4833,2014:4833,modern,2014,fresh_modern_100,include,1963659042,markets,national,worsen,24.0,1,0,1,scored,1.0,1,0,1
+b,verified:2015:1639,2015:1639,modern,2015,fresh_modern_100,include,1696533069,general_business,industry,worsen,12.0,0,0,0,human scope industry,1.0,1,1,0
+b,verified:2015:2131,2015:2131,modern,2015,fresh_modern_100,include,1744532617,general_business,unclear,improve,12.0,0,0,0,human scope unclear,1.0,1,0,0
+b,verified:2015:2144,2015:2144,modern,2015,fresh_modern_100,include,1744625360,markets,national,worsen,12.0,1,0,1,scored,1.0,0,0,0
+b,verified:2015:2387,2015:2387,modern,2015,fresh_modern_100,exclude,1933923780,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2015:2582,2015:2582,modern,2015,fresh_modern_100,exclude,1933948151,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2015:3764,2015:3764,modern,2015,fresh_modern_100,include,1943260788,general_business,national,flat,12.0,1,1,0,scored,1.0,1,1,0
+b,verified:2016:1091,2016:1091,modern,2016,fresh_modern_100,include,1758835732,employment,national,flat,12.0,1,1,0,scored,1.0,1,0,0
+b,verified:2016:1999,2016:1999,modern,2016,fresh_modern_100,include,1806426046,markets,industry,worsen,12.0,0,0,0,human scope industry,1.0,1,0,0
+b,verified:2016:2150,2016:2150,modern,2016,fresh_modern_100,exclude,1816095198,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2016:4394,2016:4394,modern,2016,fresh_modern_100,exclude,1959305414,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2016:4676,2016:4676,modern,2016,fresh_modern_100,exclude,1974649109,,,,,0,0,0,human_exclude,1.0,1,0,1
+b,verified:2016:931,2016:931,modern,2016,fresh_modern_100,exclude,1756072473,,,,,0,0,0,human_exclude,1.0,1,1,1
+b,verified:2017:1042,2017:1042,modern,2017,fresh_modern_100,include,1875725823,markets,national,worsen,12.0,1,0,1,scored,1.0,1,0,1
+b,verified:2017:1605,2017:1605,modern,2017,fresh_modern_100,include,1935985149,prices,national,up,6.0,1,0,0,scored,1.0,1,0,0
+b,verified:2017:1847,2017:1847,modern,2017,fresh_modern_100,include,1943300804,general_business,industry,improve,12.0,0,0,0,human scope industry,1.0,1,0,1
+b,verified:2017:1964,2017:1964,modern,2017,fresh_modern_100,include,1951510299,prices,national,up,6.0,1,1,1,scored,1.0,1,1,1
+b,verified:2017:2072,2017:2072,modern,2017,fresh_modern_100,exclude,1971726729,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2017:2901,2017:2901,modern,2017,fresh_modern_100,include,2463617234,markets,national,improve,6.0,1,1,1,scored,1.0,1,1,1
+b,verified:2018:1239,2018:1239,modern,2018,fresh_modern_100,exclude,2036305117,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2018:1928,2018:1928,modern,2018,fresh_modern_100,include,2093407813,general_business,industry,worsen,12.0,0,0,0,human scope industry,1.0,1,0,1
+b,verified:2018:2018,2018:2018,modern,2018,fresh_modern_100,include,2103818338,prices,national,up,12.0,1,1,1,scored,1.0,1,1,1
+b,verified:2018:2551,2018:2551,modern,2018,fresh_modern_100,exclude,2149648842,,,,,0,0,0,human_exclude,1.0,1,1,0
+b,verified:2018:2891,2018:2891,modern,2018,fresh_modern_100,exclude,2165356270,,,,,0,0,0,human_exclude,1.0,1,1,1
+b,verified:2018:3557,2018:3557,modern,2018,fresh_modern_100,include,2174772545,general_business,national,improve,12.0,1,0,0,scored,1.0,0,0,0
+b,verified:2019:1369,2019:1369,modern,2019,fresh_modern_100,exclude,2189082664,,,,,0,0,0,human_exclude,1.0,1,1,0
+b,verified:2019:2118,2019:2118,modern,2019,fresh_modern_100,include,2216240844,general_business,national,worsen,6.0,1,0,0,scored,1.0,1,0,0
+b,verified:2019:2134,2019:2134,modern,2019,fresh_modern_100,include,2217409146,general_business,foreign,improve,12.0,0,0,0,human scope foreign,1.0,0,0,0
+b,verified:2019:3594,2019:3594,modern,2019,fresh_modern_100,include,2279895159,general_business,national,worsen,12.0,1,1,0,scored,1.0,1,1,0
+b,verified:2019:3603,2019:3603,modern,2019,fresh_modern_100,exclude,2281033564,,,,,0,0,0,human_exclude,1.0,1,1,0
+b,verified:2019:6067,2019:6067,modern,2019,fresh_modern_100,exclude,2355871136,,,,,0,0,0,human_exclude,1.0,1,0,1
+b,verified:2020:11995,2020:11995,modern,2020,fresh_modern_100,include,2482580158,general_business,national,improve,12.0,1,1,1,scored,1.0,1,1,1
+b,verified:2020:1267,2020:1267,modern,2020,fresh_modern_100,exclude,2362270731,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2020:3405,2020:3405,modern,2020,fresh_modern_100,include,2398541219,general_business,foreign,worsen,12.0,0,0,0,human scope foreign,1.0,0,0,0
+b,verified:2020:4520,2020:4520,modern,2020,fresh_modern_100,include,2407297433,general_business,national,improve,12.0,1,1,1,scored,1.0,1,0,1
+b,verified:2020:4650,2020:4650,modern,2020,fresh_modern_100,include,2407301506,general_business,foreign,worsen,12.0,0,0,0,human scope foreign,1.0,0,0,0
+b,verified:2020:6038,2020:6038,modern,2020,fresh_modern_100,include,2413525578,employment,national,up,12.0,1,0,1,scored,1.0,1,0,1
+b,verified:2020:8616,2020:8616,modern,2020,fresh_modern_100,include,2437206481,general_business,national,improve,6.0,1,1,1,scored,1.0,1,1,1
+b,verified:2021:1756,2021:1756,modern,2021,fresh_modern_100,include,2500265750,prices,national,up,12.0,1,1,1,scored,1.0,1,1,1
+b,verified:2021:2574,2021:2574,modern,2021,fresh_modern_100,exclude,2513443124,,,,,0,0,0,human_exclude,1.0,1,0,1
+b,verified:2021:4812,2021:4812,modern,2021,fresh_modern_100,exclude,2563297010,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2021:5006,2021:5006,modern,2021,fresh_modern_100,include,2566141142,markets,national,worsen,12.0,1,1,0,scored,1.0,1,1,0
+b,verified:2021:5658,2021:5658,modern,2021,fresh_modern_100,include,2583343029,prices,industry,,12.0,0,0,0,human scope industry,1.0,1,0,1
+b,verified:2021:6067,2021:6067,modern,2021,fresh_modern_100,include,2607905967,markets,national,improve,12.0,1,0,0,scored,1.0,1,0,0
+b,verified:2022:11767,2022:11767,modern,2022,fresh_modern_100,include,3295944064,other,national,worsen,12.0,0,0,0,human topic other,1.0,0,0,0
+b,verified:2022:1886,2022:1886,modern,2022,fresh_modern_100,include,2647098819,prices,industry,up,12.0,0,0,0,human scope industry,1.0,0,0,0
+b,verified:2022:3436,2022:3436,modern,2022,fresh_modern_100,exclude,2676454086,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2022:5913,2022:5913,modern,2022,fresh_modern_100,include,2698682501,employment,industry,up,12.0,0,0,0,human scope industry,1.0,1,0,0
+b,verified:2022:6148,2022:6148,modern,2022,fresh_modern_100,include,2701240139,general_business,foreign,worsen,6.0,0,0,0,human scope foreign,1.0,1,0,0
+b,verified:2022:838,2022:838,modern,2022,fresh_modern_100,include,2616397151,general_business,national,improve,12.0,1,0,0,scored,1.0,1,0,0
+b,verified:2022:849,2022:849,modern,2022,fresh_modern_100,include,2616866488,markets,national,,12.0,0,0,0,human direction not scorable,1.0,1,1,0
+b,verified:2023:1726,2023:1726,modern,2023,fresh_modern_100,include,2771237398,employment,national,down,6.0,1,0,0,scored,1.0,1,0,0
+b,verified:2023:2337,2023:2337,modern,2023,fresh_modern_100,exclude,2777769839,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2023:4410,2023:4410,modern,2023,fresh_modern_100,include,2812942119,markets,national,,6.0,0,0,0,human direction not scorable,1.0,1,0,0
+b,verified:2023:5229,2023:5229,modern,2023,fresh_modern_100,exclude,2825725759,,,,,0,0,0,human_exclude,1.0,1,1,1
+b,verified:2023:7120,2023:7120,modern,2023,fresh_modern_100,include,2859582926,general_business,national,improve,12.0,1,0,0,scored,1.0,1,0,0
+b,verified:2023:763,2023:763,modern,2023,fresh_modern_100,exclude,2761344372,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2023:7893,2023:7893,modern,2023,fresh_modern_100,exclude,2877657595,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2024:1341,2024:1341,modern,2024,fresh_modern_100,exclude,3055901550,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2024:1606,2024:1606,modern,2024,fresh_modern_100,exclude,3079146158,,,,,0,0,0,human_exclude,1.0,1,0,0
+b,verified:2024:1769,2024:1769,modern,2024,fresh_modern_100,include,3090871606,employment,industry,down,12.0,0,0,0,human scope industry,1.0,1,0,0
+b,verified:2024:3432,2024:3432,modern,2024,fresh_modern_100,include,3331338252,general_business,foreign,flat,12.0,0,0,0,human scope foreign,1.0,0,0,0
+b,verified:2024:530,2024:530,modern,2024,fresh_modern_100,include,2908274740,general_business,national,worsen,12.0,1,0,0,scored,1.0,1,0,0
+b,verified:2024:703,2024:703,modern,2024,fresh_modern_100,include,2914900843,general_business,national,improve,12.0,1,0,0,scored,1.0,1,0,0
+b,verified:2025:1478,2025:1478,modern,2025,fresh_modern_100,include,3198919140,markets,national,improve,24.0,0,0,0,unmatured,1.0,0,0,0
+b,verified:2025:2067,2025:2067,modern,2025,fresh_modern_100,include,3239746999,general_business,industry,improve,12.0,0,0,0,human scope industry,1.0,0,0,0
+b,verified:2025:2150,2025:2150,modern,2025,fresh_modern_100,exclude,3253120870,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2025:2270,2025:2270,modern,2025,fresh_modern_100,exclude,3264340271,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2025:658,2025:658,modern,2025,fresh_modern_100,exclude,3160133999,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2025:930,2025:930,modern,2025,fresh_modern_100,exclude,3178245502,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2026:285,2026:285,modern,2026,fresh_modern_100,exclude,3292912402,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2026:379,2026:379,modern,2026,fresh_modern_100,exclude,3295791259,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2026:408,2026:408,modern,2026,fresh_modern_100,include,3296364964,markets,industry,improve,12.0,0,0,0,human scope industry,1.0,0,0,0
+b,verified:2026:430,2026:430,modern,2026,fresh_modern_100,exclude,3297856089,,,,,0,0,0,human_exclude,1.0,0,0,0
+b,verified:2026:844,2026:844,modern,2026,fresh_modern_100,include,3335062774,general_business,foreign,worsen,12.0,0,0,0,human scope foreign,1.0,0,0,0
+b,verified:2026:959,2026:959,modern,2026,fresh_modern_100,exclude,3350994229,,,,,0,0,0,human_exclude,1.0,0,0,0

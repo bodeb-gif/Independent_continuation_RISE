@@ -6,7 +6,8 @@
     "tdm_followup": 10,
     "human_review_ui": 5,
     "recall_source_review": 10,
-    "validation_completion": 3
+    "validation_completion": 3,
+    "fresh_human_conditional_frame": 3
   },
   "all_passed": true,
   "working_python": "/tmp/proquest-validation-20261107-venv/bin/python",
@@ -14,5 +15,7 @@
   "pdf_pages": 23,
   "latex_warnings": [],
   "full_log_original_sha256_matched": true,
-  "source_exports_unchanged": true
+  "source_exports_unchanged": true,
+  "fresh_human_response_analysis_rerun": true,
+  "fresh_human_responses_completed_author_confirmed": true
 }

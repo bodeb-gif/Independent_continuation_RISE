@@ -27,6 +27,9 @@
     "modern": 100,
     "adjudication": 25
   },
-  "scope": "Technical repair and live rendering check; no human identifiers, attestations or judgments entered.",
-  "module_sha256": "976444d1b0403fd9cebe7bc1f77bc74f5af05450af63c0b160c1e42430ef1ce3"
+  "scope": "Technical repair and rendering check of a blank replacement copy. Its empty response folder does not invalidate or supersede the completed fresh human responses identified by the author.",
+  "module_sha256": "976444d1b0403fd9cebe7bc1f77bc74f5af05450af63c0b160c1e42430ef1ce3",
+  "checked_instance": "Newly repaired copy human_followup_v3_20261107, not the original completed response export",
+  "fresh_human_form_responses_author_confirmed": true,
+  "original_export_human_review_status": "completed_author_confirmed"
 }

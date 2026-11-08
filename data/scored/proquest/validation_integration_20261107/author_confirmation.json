@@ -11,11 +11,14 @@
   },
   "author_statement": "This validation and adjudication was done by Bode and Diego. If it doesn't say that, update it.",
   "clarification": "We reviewed and approved the exported decisions",
-  "process": "Bode Bosell and Diego Mardian reviewed and approved the exported validation and adjudication decisions; assistant-assisted original generation is preserved.",
+  "process": "Bode Bosell and Diego Mardian completed the exported fresh human form responses and reviewed and approved the exported validation/adjudication decisions, as clarified by Bode. Original technical metadata is preserved.",
   "independent_new_human_labels_inferred": false,
   "new_human_kappa_inferred": false,
   "new_claim_level_overrides_supplied": false,
   "original_exports_modified": false,
-  "full_recall_event_log_locally_available": false,
-  "scope": "November 7 validation export; original independent human reviews remain separate from later joint approval of assistant-assisted records."
+  "full_recall_event_log_locally_available": true,
+  "scope": "November 7 exported fresh human responses; later assistant recall reassessment remains separate.",
+  "latest_clarification": "no those were the Fresh Human form responses",
+  "fresh_human_form_responses_author_confirmed": true,
+  "fresh_response_confirmation": "data/scored/proquest/validation_completion_20261107/fresh_human_response_confirmation.json"
 }

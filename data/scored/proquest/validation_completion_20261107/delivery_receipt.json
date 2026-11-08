@@ -1,12 +1,14 @@
 {
   "path": "/Users/bodebosell/Downloads/Bode_Econ_Overleaf_2026-11-07_updated_validation.zip",
-  "bytes": 1048755,
-  "members": 78,
-  "sha256": "0d926070bf6acee5bacc226da3af8db7810ea861216cca57dc94a56412c9d458",
+  "bytes": 1067066,
+  "members": 87,
+  "sha256": "b7402e620441eca5016be03062aded5883c3941a4aa75d8ca5cd00572ef1f89c",
   "all_member_hashes_verified": true,
   "full_log_included": true,
-  "original_log_sha256": "0a67f3e0a44e410eccc7e00c5822e6d2e881a650b9d8f0381b87c33c91bad6ed",
-  "prior_download_preserved": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_completion_20261107/before/Bode_Econ_Overleaf_2026-11-07_updated_validation.zip",
-  "standalone_overleaf_three_pass_compile": true,
-  "latex_warnings": []
+  "fresh_human_responses_completed_author_confirmed": true,
+  "fresh_human_analysis_included": true,
+  "prior_download_preserved": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_completion_20261107/before/Overleaf_before_fresh_human_correction.zip",
+  "pdf_sha256": "fe04e96bae8598973ce2a07d17edc3955c02eef744b301c3858dedb125c50ee2",
+  "latex_warnings": [],
+  "standalone_overleaf_three_pass_compile": true
 }

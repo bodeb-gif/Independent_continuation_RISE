@@ -2,9 +2,12 @@
 
 Bode Bosell and Diego Mardian performed the validation and adjudication by
 reviewing and approving the exported decisions, as explicitly confirmed by the
-author on November 7, 2026. Original assistant-generated records and status
-snapshots are preserved; this confirmation supersedes their pending-approval
-status. It does not convert assistant passes into independent human labels.
+author on November 7, 2026. Bode subsequently clarified: “no those were the
+Fresh Human form responses.” The exported responses are therefore recorded
+as completed fresh human responses by Bode and Diego. Original assistant/demo
+labels and earlier status snapshots remain preserved as technical metadata.
+The blank repaired form copy used for QA is not evidence that those completed
+responses were missing; repeat form entry is not required.
 
 All 131 manifest entries and their original ZIP content were hash verified.
 The source exports were not modified. The incoming Overleaf archive matches
@@ -39,10 +42,18 @@ remain preserved. These later source checks are assistant work without a new
 human approval or independent reliability claim.
 
 The additional 100 modern candidates are separate from the original 50. Both
-exported assistant passes have author review and approval. Their inclusion
-decisions coincide for 92/100 and differ for eight; approval alone does not
-supply a single consensus decision for those eight. Consequently no new human
-kappa, 150-case consensus precision, or economic accuracy estimate is inferred.
+exported response sets are author-confirmed fresh human form responses. Their
+inclusion decisions coincide for 92/100 and differ for eight. Sets A and B
+remain separately reported because the clarification does not map each set
+to an individual reviewer or choose a consensus for differing answers.
+Deterministic rescoring and year-weighted inclusion are now rerun separately
+for both completed sets on their actual conditional frame: 91,068 retained
+modern candidates after excluding the previously reviewed 50. All four
+pre-existing modern scoring variants are reported. No 150-case consensus or
+new independent-review kappa is inferred. Year-weighted inclusion is 56.8%
+and 61.3% (unclear counted excluded). Primary human-scorable shares are 26.4%
+and 28.2%, and human-sample accuracy is 59.6% and 47.4%. DSL baseline gaps are
+-20.5 points [-52.9, 11.8] and -27.3 [-55.4, 0.8]; both include zero.
 The saved price-direction erratum and B transcription correction remain
 explicit in the original export. Original missing exclusion reasons are not
 recovered by the later source assessments. All eight are now closed as

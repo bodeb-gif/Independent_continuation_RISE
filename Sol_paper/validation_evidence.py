@@ -1,8 +1,8 @@
 """Integrate author-approved November 7 validation without rewriting frozen inputs.
 
-The author confirmed joint review and approval by Bode and Diego. Generated
-passes retain their AI origin; approval supplies neither independent human
-annotations nor unrecorded resolutions of differences between those passes.
+The author confirms the exported decisions are fresh human form responses by
+Bode and Diego. Conflicting original export labels are preserved as metadata;
+individual set mapping, independence and a consensus are not inferred.
 """
 from collections import Counter
 import csv
@@ -50,6 +50,8 @@ def assemble_validation():
                 assert hashlib.sha256(local.read_bytes()).hexdigest() == item['sha256'], name
     confirmation = json.loads((OUT/'author_confirmation.json').read_text())
     assert confirmation['clarification'] == 'We reviewed and approved the exported decisions'
+    fresh_confirmation=json.loads((COMP/'fresh_human_response_confirmation.json').read_text())
+    assert fresh_confirmation['fresh_human_form_responses_author_confirmed'] is True
     paired = json.loads((BASE/'reverify300_20261022/paired_comparison.json').read_text())
     decisions = read_csv(RES/'disagreements25_assistant_recommendations_transcribed.csv')
     assert len(decisions) == 25
@@ -61,7 +63,8 @@ def assemble_validation():
         approved.append(dict(audit_id=row['audit_id'], frame=row['frame'],
             reviewer1_original=row['reviewer1_decision'], reviewer2_original=row['reviewer2_decision'],
             approved_decision=row['assistant_decision'], reason_category=row['assistant_reason_category'],
-            original_generation='assistant_source_check', approval='joint_author_review_and_approval',
+            original_generation='original_export_assistant_label',
+            response_provenance='author_confirmed_fresh_human_form_response', approval='joint_author_review_and_approval',
             approved_by='Bode Bosell; Diego Mardian', approval_date='2026-11-07'))
     write_csv('approved_adjudications.csv', approved)
     anonymous=[dict(case=f'D{i:02d}', **{k:v for k,v in r.items() if k not in ['audit_id','approved_by']}) for i,r in enumerate(approved,1)]
@@ -123,7 +126,8 @@ def assemble_validation():
         modern.append(dict(case=f'M{len(modern)+1:03d}',year=int(key[1].split(':')[1]),
             pass_a_decision=x['decision'],pass_b_decision=y['decision'],
             same_decision=int(x['decision']==y['decision']),
-            any_field_difference=int(x!=y),origin='two_assistant_passes',
+            any_field_difference=int(x!=y),origin='author_confirmed_fresh_human_form_responses',
+            original_export_annotator_type='assistant',
             approval='joint_author_review_and_approval',
             consensus_decision='not_inferred'))
     assert len(modern)==100 and sum(r['same_decision'] for r in modern)==92
@@ -134,8 +138,13 @@ def assemble_validation():
         counts=Counter(v['answers']['decision'] for k,v in events.items() if k[0]=='modern')
         pass_counts.append(dict(frame='modern_2011_2026',pass_id=label,n_candidates=100,
             include=counts['include'],exclude=counts['exclude'],unclear=counts['unclear'],
-            interpretation='Author-reviewed assistant pass; neither independent human reliability nor pooled consensus precision'))
+            interpretation='Author-confirmed fresh human response set; original technical metadata preserved; sets separate'))
     write_csv('additional_modern_pass_counts.csv',pass_counts)
+    fresh_audit=json.loads((COMP/'fresh_human_analysis/audit.json').read_text())
+    assert fresh_audit['conditional_frame_n']==91068
+    for source,dest in [('inclusion.csv','additional_modern_fresh_human_inclusion.csv'),
+                        ('primary_estimates.csv','additional_modern_fresh_human_rescore.csv')]:
+        shutil.copyfile(COMP/'fresh_human_analysis'/source,OUT/dest)
     rescoring=read_csv(FOLLOW/'rescore_both_reviewers_estimates.csv')
     primary=[r for r in rescoring if r['variant']=='primary' and r['estimator'] in ['human_sample_only','dsl']]
     write_csv('reviewer_specific_rescore_primary.csv',primary)
@@ -146,9 +155,12 @@ def assemble_validation():
 
 Bode Bosell and Diego Mardian performed the validation and adjudication by
 reviewing and approving the exported decisions, as explicitly confirmed by the
-author on November 7, 2026. Original assistant-generated records and status
-snapshots are preserved; this confirmation supersedes their pending-approval
-status. It does not convert assistant passes into independent human labels.
+author on November 7, 2026. Bode subsequently clarified: “no those were the
+Fresh Human form responses.” The exported responses are therefore recorded
+as completed fresh human responses by Bode and Diego. Original assistant/demo
+labels and earlier status snapshots remain preserved as technical metadata.
+The blank repaired form copy used for QA is not evidence that those completed
+responses were missing; repeat form entry is not required.
 
 All 131 manifest entries and their original ZIP content were hash verified.
 The source exports were not modified. The incoming Overleaf archive matches
@@ -183,10 +195,18 @@ remain preserved. These later source checks are assistant work without a new
 human approval or independent reliability claim.
 
 The additional 100 modern candidates are separate from the original 50. Both
-exported assistant passes have author review and approval. Their inclusion
-decisions coincide for 92/100 and differ for eight; approval alone does not
-supply a single consensus decision for those eight. Consequently no new human
-kappa, 150-case consensus precision, or economic accuracy estimate is inferred.
+exported response sets are author-confirmed fresh human form responses. Their
+inclusion decisions coincide for 92/100 and differ for eight. Sets A and B
+remain separately reported because the clarification does not map each set
+to an individual reviewer or choose a consensus for differing answers.
+Deterministic rescoring and year-weighted inclusion are now rerun separately
+for both completed sets on their actual conditional frame: 91,068 retained
+modern candidates after excluding the previously reviewed 50. All four
+pre-existing modern scoring variants are reported. No 150-case consensus or
+new independent-review kappa is inferred. Year-weighted inclusion is 56.8%
+and 61.3% (unclear counted excluded). Primary human-scorable shares are 26.4%
+and 28.2%, and human-sample accuracy is 59.6% and 47.4%. DSL baseline gaps are
+-20.5 points [-52.9, 11.8] and -27.3 [-55.4, 0.8]; both include zero.
 The saved price-direction erratum and B transcription correction remain
 explicit in the original export. Original missing exclusion reasons are not
 recovered by the later source assessments. All eight are now closed as
@@ -210,9 +230,11 @@ fit; no LOC or crisis-window results enter this analysis.
         RES/'demonstrations/sol61_a/categorical_transcription.json',RES/'demonstrations/sol61_b/categorical_transcription_corrected_candidate.json',
         FOLLOW/'rescore_both_reviewers_estimates.csv',OUT/'author_confirmation.json',full_log,
         COMP/'reassessment_audit.json',COMP/'archive_provenance_resolution.json',
-        COMP/'eight_exclusion_reasons_closed.json',COMP/'live_form_qa.json']
+        COMP/'eight_exclusion_reasons_closed.json',COMP/'live_form_qa.json',
+        COMP/'fresh_human_response_confirmation.json',COMP/'fresh_human_analysis/audit.json']
     audit=dict(manifest_entries_verified=len(manifest['files']),original_exports_modified=False,
         author_approval_confirmed=True,original_generation_preserved=True,full_recall_event_log_local=True,
+        fresh_human_form_responses_author_confirmed=True,human_form_response_status='completed_exported_author_confirmed',
         flagged_recall_events_source_checked=124,new_assistant_reassessment_human_approved=False,
         new_human_independent_agreement_estimated=False,adjudications=25,additional_modern_candidates=100,
         original_modern_candidates=50,additional_modern_pass_decision_matches=92,
@@ -220,7 +242,8 @@ fit; no LOC or crisis-window results enter this analysis.
     (OUT/'integration_audit.json').write_text(json.dumps(audit,indent=2)+'\n')
     for name in ['approved_adjudications_anonymous.csv','adjudicated_inclusion.csv','second_reference_capture.csv',
                  'additional_modern_approved_passes_anonymous.csv','additional_modern_pass_counts.csv',
-                 'reviewer_specific_rescore_primary.csv','second_reference_reassessment.csv']:
+                 'reviewer_specific_rescore_primary.csv','second_reference_reassessment.csv',
+                 'additional_modern_fresh_human_inclusion.csv','additional_modern_fresh_human_rescore.csv']:
         # Names belong in the identified Overleaf receipt; keep the existing
         # anonymous submission's case tables free of author identities.
         shutil.copyfile(OUT/name,HERE/'supplementary'/name)

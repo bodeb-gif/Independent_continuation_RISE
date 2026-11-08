@@ -4,6 +4,8 @@
   "author_approval_confirmed": true,
   "original_generation_preserved": true,
   "full_recall_event_log_local": true,
+  "fresh_human_form_responses_author_confirmed": true,
+  "human_form_response_status": "completed_exported_author_confirmed",
   "flagged_recall_events_source_checked": 124,
   "new_assistant_reassessment_human_approved": false,
   "new_human_independent_agreement_estimated": false,
@@ -17,11 +19,13 @@
     "data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_a/categorical_transcription.json": "c39ffcc62b7740663607ee6970a1447c278ce999bedbba83098ed6b82c89afce",
     "data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_b/categorical_transcription_corrected_candidate.json": "ea08ca225137821cf1325bcd9ce4febd8d8f44c50d1c8d7f4ce397f8a4567472",
     "data/scored/proquest/validation_followup_20261107/rescore_both_reviewers_estimates.csv": "97dafbee85550662aa42016d659ab0ce7146d4e0f58123458eaa81a04c3c1794",
-    "data/scored/proquest/validation_integration_20261107/author_confirmation.json": "eeccb33bfe154b67337079f2d08032b6b4c6dd444970c95e7624e0543d79907f",
+    "data/scored/proquest/validation_integration_20261107/author_confirmation.json": "5a0fe2d960bdf6ff2fd7bf4a7e5c2be549b2a9f05101c3108edb73edd4ba11de",
     "data/scored/proquest/validation_completion_20261107/received/recall_categorical_results_20261107.json": "0a67f3e0a44e410eccc7e00c5822e6d2e881a650b9d8f0381b87c33c91bad6ed",
     "data/scored/proquest/validation_completion_20261107/reassessment_audit.json": "d49bc840ad375d03dd189dc05f0cafe0b6f27deef1771b89d00f4379cb23fd5b",
     "data/scored/proquest/validation_completion_20261107/archive_provenance_resolution.json": "1b2d76f20bfcd697e08850faf2273d1cc12b41b5052d96542693340ada150256",
     "data/scored/proquest/validation_completion_20261107/eight_exclusion_reasons_closed.json": "4345fb26494708de5ba9032f76c2222afcdfd764d23899c5752219dfc43539e9",
-    "data/scored/proquest/validation_completion_20261107/live_form_qa.json": "f3fd2ab3e6a577cc1b18a221a235d689d617ee29531f93f2b97ac09a539fe29b"
+    "data/scored/proquest/validation_completion_20261107/live_form_qa.json": "5260df6848b2ba6b7b1e602605282bcffa4c922acc82883a5ea49eefa46670ea",
+    "data/scored/proquest/validation_completion_20261107/fresh_human_response_confirmation.json": "13b2e047ef262e6201c1089688876665645f047e553e5e3e3c6ed0f87cb4b29b",
+    "data/scored/proquest/validation_completion_20261107/fresh_human_analysis/audit.json": "1b9a23dd4c8b69d7e2ab988b3053984576bd38c55e65b4784efe6e5fecaee752"
   }
 }
