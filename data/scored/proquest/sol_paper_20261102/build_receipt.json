@@ -1,11 +1,17 @@
 {
-  "pages": 23,
-  "citation_keys": 30,
+  "pages": 24,
+  "citation_keys": 41,
   "all_references_cited": true,
-  "manuscript_words": 8191,
+  "abstract_words": 188,
+  "keyword_count": 6,
+  "abstract_minus_fonts": [
+    "CMSY9",
+    "CMSY9"
+  ],
+  "manuscript_words": 7774,
   "word_count_convention": "Abstract, prose, headings, captions, table text and notes; references and symbolic mathematics excluded",
   "author_metadata_empty": true,
   "drafting_prompts_absent": true,
   "warnings": [],
-  "pdf_sha256": "fe04e96bae8598973ce2a07d17edc3955c02eef744b301c3858dedb125c50ee2"
+  "pdf_sha256": "cf1633c6bc12798c0adbfaf5072ea7c60448f7b5659d5a73af85923eb4f5ac3d"
 }

@@ -1,0 +1,51 @@
+PRIVATE AUTHOR WORKSHEET - QUALITY & QUANTITY
+For portal preparation; not part of the anonymous reviewer-facing manuscript.
+
+ARTICLE TITLE
+[Final title; keep consistent with main.tex]
+
+AUTHOR IDENTITIES
+[Full name, confirmed affiliation/address or applicable unaffiliated details,
+corresponding email, and available ORCID for each author]
+[Complete author order, corresponding author, and agreement of all co-authors]
+
+FUNDING
+[Actual agency/grant support, or the authors' confirmed no-funding statement]
+
+COMPETING INTERESTS
+[Actual financial/non-financial interests, or a confirmed no-interest statement]
+
+CONTRIBUTIONS AND ACKNOWLEDGMENTS
+[Actual roles for each author and acknowledgment of others' contributions]
+
+ETHICS AND CONSENT
+[Applicable confirmed review determination and consent obligations for this
+study, including human annotation participation where relevant. Do not invent
+an approval, exemption, or consent statement.]
+
+REVIEWER PROVENANCE
+Reviewer 1: Bode Bosell (author). Initial 100 candidate comparisons were edited
+with machine labels exposed; next 50 concealed. On November 5, 2026, the author
+confirmed machine labels were hidden for the additional 150-claim batch and
+identified reviewer 2 as Diego Mardian: "Diego Mardian, yes they were hidden.
+Me and Diego Mardian did it all by themselves".
+Both precision and recall reviews are confirmed human and complete. The author
+confirms they performed the work themselves. Original archives and attestations
+remain unchanged. Reviewer 2's relevant training and relationship to the project
+have not been supplied; complete these details before submission. The recall
+archive's model-extraction metadata discrepancy remains unreconciled; the paper
+reports it alongside the author's human-review confirmation.
+
+DATA/CODE ACCESS
+[Permanent permitted archive and access conditions; anonymous review access
+where needed. Restricted ProQuest source text is not included in this package.]
+
+AI USE
+[Actual extraction, verification, matching, coding and writing assistance;
+model/version and prompt provenance; author review and accountability.]
+
+SUBMISSION HANDOFF
+Enter identity and declaration details in the current submission-system fields.
+The journal's recent portal notice updates its older separate-title-page wording.
+Use any non-reviewer-facing title-page slot only if requested by the portal.
+Keep this file and the evidence-linked planning outline out of review materials.

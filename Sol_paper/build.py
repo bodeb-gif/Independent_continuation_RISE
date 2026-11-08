@@ -243,6 +243,16 @@ def assemble():
 
 
 def compile_paper():
+    supplement_build = (OUT / "provenance_latex").resolve()
+    supplement_build.mkdir(exist_ok=True)
+    compiler = shutil.which("pdflatex") or "/Library/TeX/texbin/pdflatex"
+    for run in range(2):
+        proc = subprocess.run([compiler, "-interaction=nonstopmode", "-halt-on-error",
+            f"-output-directory={supplement_build}", "provenance_note.tex"],
+            cwd=HERE / "supplementary", capture_output=True, text=True)
+        if proc.returncode:
+            raise RuntimeError("Supplementary provenance note failed: " + proc.stdout[-2000:])
+    shutil.copyfile(supplement_build / "provenance_note.pdf", HERE / "supplementary/provenance_note.pdf")
     build = OUT / "latex"
     build.mkdir(exist_ok=True)
     for run in range(1, 4):
@@ -270,12 +280,27 @@ def compile_paper():
     refs = (HERE / "references.tex").read_text()
     keys = re.findall(r"\\bibitem\[[^\n]*?\]\{([^}]+)\}", refs)
     cites = {key.strip() for group in re.findall(r"\\cite\w*\{([^}]+)\}", (HERE / "main.tex").read_text()) for key in group.split(",")}
-    assert len(keys) == len(set(keys)) == 30 and set(keys) == cites
+    assert len(keys) == len(set(keys)) and set(keys) == cites
+    assert {"egami2023", "angelopoulos2023", "adcock2001", "cohen1960", "kunsch1989",
+            "holm1979", "mcnemar1947", "hanssen1965", "tornberg2024",
+            "pangakis2023", "reiss2023"} <= cites
     counter = shutil.which("texcount") or "/Library/TeX/texbin/texcount"
-    counted = subprocess.run([counter, "-sum=1,1,1,0,0,0,0", "-brief", "main.tex"],
+    counted = subprocess.run([counter, "-merge", "-sum=1,1,1,0,0,0,0", "-brief", "main.tex"],
                              cwd=HERE, capture_output=True, text=True, check=True)
     words = int(re.search(r"^(\d+): File:", counted.stdout, re.M).group(1))
+    source = (HERE / "main.tex").read_text()
+    abstract = re.search(r"\\abstract\{(.*?)\}\s*\\keywords", source, re.S).group(1)
+    abstract = re.sub(r"\\[A-Za-z]+", "", abstract)
+    abstract_words = len(abstract.split())
+    keywords = re.search(r"\\keywords\{([^}]+)\}", source).group(1).split(",")
+    assert 150 <= abstract_words <= 250 and 4 <= len(keywords) <= 6
+    minus_fonts = [span["font"] for block in document[0].get_text("dict")["blocks"]
+                   for line in block.get("lines", []) for span in line["spans"]
+                   if "−" in span["text"]]
+    assert minus_fonts and all(not any(x in f for x in ["Bold", "CMSYB", "CMB"]) for f in minus_fonts)
+    assert "Four-stage evaluation framework" in text
     receipt = dict(pages=len(document), citation_keys=len(keys), all_references_cited=True,
+                   abstract_words=abstract_words, keyword_count=len(keywords), abstract_minus_fonts=minus_fonts,
                    manuscript_words=words,
                    word_count_convention="Abstract, prose, headings, captions, table text and notes; references and symbolic mathematics excluded",
                    author_metadata_empty=True, drafting_prompts_absent=True, warnings=warnings,
@@ -403,7 +428,7 @@ def assemble_modern():
 
 def package():
     """Keep author details and editorial history out of the review package."""
-    candidates = [HERE / name for name in ["main.tex", "references.tex", "sn-jnl.cls", "manuscript.pdf"]]
+    candidates = [HERE / name for name in ["main.tex", "references.tex", "evaluation_framework.tex", "sn-jnl.cls", "manuscript.pdf"]]
     candidates += sorted((HERE / "figures").glob("*.pdf"))
     candidates += sorted(p for p in (HERE / "supplementary").iterdir() if p.is_file())
     with zipfile.ZipFile(HERE / "anonymous_submission.zip", "w", zipfile.ZIP_DEFLATED) as archive:
