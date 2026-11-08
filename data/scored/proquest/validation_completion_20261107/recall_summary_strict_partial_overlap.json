@@ -1,0 +1,62 @@
+{
+  "second_inventory_size": 463,
+  "first_inventory_size": 543,
+  "relation_records": 463,
+  "relation_review_complete": true,
+  "certain_one_to_one_overlap": 309,
+  "possible_additional_one_to_one_overlap": 23,
+  "unresolved_or_split_merge": 39,
+  "human_recall_ceiling": null,
+  "stages": {
+    "raw": {
+      "records": 463,
+      "complete": true,
+      "certain_matches": 269,
+      "no_match_in_observed_output": 176,
+      "unclear": 18,
+      "not_observed": 0,
+      "possible_additional_observed_matches": 9,
+      "interpretation_recovery_assessed": false,
+      "certain_frozen_export_capture": 0.5809935205183585,
+      "capture_identification_bounds": [
+        0.5809935205183585,
+        0.6004319654427646
+      ],
+      "match_share_conditional_on_stage_record": 0.5809935205183585
+    },
+    "verified": {
+      "records": 463,
+      "complete": true,
+      "certain_matches": 209,
+      "no_match_in_observed_output": 238,
+      "unclear": 16,
+      "not_observed": 0,
+      "possible_additional_observed_matches": 8,
+      "interpretation_recovery_assessed": false,
+      "certain_frozen_export_capture": 0.4514038876889849,
+      "capture_identification_bounds": [
+        0.4514038876889849,
+        0.468682505399568
+      ],
+      "match_share_conditional_on_stage_record": 0.4514038876889849
+    }
+  },
+  "annotation_overlap_bounds": {
+    "relative_to_first": [
+      0.569060773480663,
+      0.6114180478821363
+    ],
+    "relative_to_second": [
+      0.6673866090712743,
+      0.7170626349892009
+    ]
+  },
+  "full_review_complete": true,
+  "limitations": [
+    "Assistant semantic assessments, not additional human reviews.",
+    "Neither inventory establishes forecasts missed by both reviewers or an absolute human recall ceiling.",
+    "Bounds describe uncertain one-to-one annotation alignment; split/merge cases are retained.",
+    "Frozen-export capture does not prove successful processing of every sampled article.",
+    "Missing-stage records are unobserved, not model failures; interpretation recovery is not graded here."
+  ]
+}

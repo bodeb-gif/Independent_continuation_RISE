@@ -1,0 +1,62 @@
+{
+  "second_inventory_size": 463,
+  "first_inventory_size": 543,
+  "relation_records": 463,
+  "relation_review_complete": true,
+  "certain_one_to_one_overlap": 309,
+  "possible_additional_one_to_one_overlap": 28,
+  "unresolved_or_split_merge": 47,
+  "human_recall_ceiling": null,
+  "stages": {
+    "raw": {
+      "records": 463,
+      "complete": true,
+      "certain_matches": 269,
+      "no_match_in_observed_output": 164,
+      "unclear": 30,
+      "not_observed": 0,
+      "possible_additional_observed_matches": 17,
+      "interpretation_recovery_assessed": false,
+      "certain_frozen_export_capture": 0.5809935205183585,
+      "capture_identification_bounds": [
+        0.5809935205183585,
+        0.6177105831533477
+      ],
+      "match_share_conditional_on_stage_record": 0.5809935205183585
+    },
+    "verified": {
+      "records": 463,
+      "complete": true,
+      "certain_matches": 209,
+      "no_match_in_observed_output": 229,
+      "unclear": 25,
+      "not_observed": 0,
+      "possible_additional_observed_matches": 14,
+      "interpretation_recovery_assessed": false,
+      "certain_frozen_export_capture": 0.4514038876889849,
+      "capture_identification_bounds": [
+        0.4514038876889849,
+        0.4816414686825054
+      ],
+      "match_share_conditional_on_stage_record": 0.4514038876889849
+    }
+  },
+  "annotation_overlap_bounds": {
+    "relative_to_first": [
+      0.569060773480663,
+      0.6206261510128913
+    ],
+    "relative_to_second": [
+      0.6673866090712743,
+      0.7278617710583153
+    ]
+  },
+  "full_review_complete": true,
+  "limitations": [
+    "Assistant semantic assessments, not additional human reviews.",
+    "Neither inventory establishes forecasts missed by both reviewers or an absolute human recall ceiling.",
+    "Bounds describe uncertain one-to-one annotation alignment; split/merge cases are retained.",
+    "Frozen-export capture does not prove successful processing of every sampled article.",
+    "Missing-stage records are unobserved, not model failures; interpretation recovery is not graded here."
+  ]
+}

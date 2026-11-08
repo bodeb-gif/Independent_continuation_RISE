@@ -1,0 +1,14 @@
+{
+  "status": "resolved_by_author_attestation",
+  "reviewer1": "Bode Bosell",
+  "reviewer2": "Diego Mardian",
+  "reviewers_independent_original_extraction_author_confirmed": true,
+  "reviewed_same_215_articles": true,
+  "archived_inventory": "recall_215_20261025_v1/source_extraction_20261031/export_20261101/received/categorical_claims.csv",
+  "archived_inventory_sha256": "f330a0099af4be03b0f9c95dc0ae8c95408de75135d51784b5c418d0e8469948",
+  "author_correction": "no the model extraction pass is wrong. That's where we did the human extraction.",
+  "later_approval": "We reviewed and approved the exported decisions",
+  "original_machine_metadata_preserved": true,
+  "contemporaneous_per_claim_human_override_log_recovered": false,
+  "evidence_level": "author-confirmed provenance correction; not an independent forensic reconstruction"
+}

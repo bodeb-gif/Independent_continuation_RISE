@@ -1,0 +1,7 @@
+scenario,stage,denominator,certain_matches,possible_additional_matches,lower,upper,inventory_certain_overlap,inventory_possible_additional_overlap,interpretation
+original_approved,raw,463,267,25,0.5766738660907127,0.6306695464362851,307,33,Reference-specific identification bounds; new reassessment is assistant work; no interpretation grading
+original_approved,verified,463,207,18,0.4470842332613391,0.48596112311015116,307,33,Reference-specific identification bounds; new reassessment is assistant work; no interpretation grading
+assistant_reassessment,raw,463,269,17,0.5809935205183585,0.6177105831533477,309,28,Reference-specific identification bounds; new reassessment is assistant work; no interpretation grading
+assistant_reassessment,verified,463,209,14,0.4514038876889849,0.4816414686825054,309,28,Reference-specific identification bounds; new reassessment is assistant work; no interpretation grading
+assistant_strict_partial_overlap,raw,463,269,9,0.5809935205183585,0.6004319654427646,309,23,Reference-specific identification bounds; new reassessment is assistant work; no interpretation grading
+assistant_strict_partial_overlap,verified,463,209,8,0.4514038876889849,0.468682505399568,309,23,Reference-specific identification bounds; new reassessment is assistant work; no interpretation grading

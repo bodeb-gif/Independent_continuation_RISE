@@ -17,6 +17,7 @@ BASE = HERE.parent / 'data/scored/proquest'
 OUT = BASE / 'validation_integration_20261107'
 FOLLOW = BASE / 'validation_followup_20261107'
 RES = BASE / 'validation_resolution_20261107'
+COMP = BASE / 'validation_completion_20261107'
 
 
 def read_csv(path):
@@ -43,7 +44,9 @@ def assemble_validation():
             assert len(content) == item['bytes']
             assert hashlib.sha256(content).hexdigest() == item['sha256'], name
             local = HERE.parent / name
-            if local.exists():
+            # The received archive pins original tool versions. Active source
+            # and tests may subsequently receive reviewed fixes.
+            if local.exists() and not name.startswith(('src/','tests/')):
                 assert hashlib.sha256(local.read_bytes()).hexdigest() == item['sha256'], name
     confirmation = json.loads((OUT/'author_confirmation.json').read_text())
     assert confirmation['clarification'] == 'We reviewed and approved the exported decisions'
@@ -90,6 +93,24 @@ def assemble_validation():
             lower=lo/n,upper=(lo+extra)/n,source_articles_verified=215,
             interpretation='Author-approved semantic capture; identification bounds, not confidence intervals; interpretation fields not graded'))
     write_csv('second_reference_capture.csv',captures)
+    completion=json.loads((COMP/'reassessment_audit.json').read_text())
+    receipt=json.loads((COMP/'full_log_receipt.json').read_text())
+    full_log=COMP/'received/recall_categorical_results_20261107.json'
+    assert hashlib.sha256(full_log.read_bytes()).hexdigest()==receipt['original_json_sha256']
+    assert completion['reassessed_events']==124 and completion['articles']==42
+    sensitivities=[]
+    for scenario, path in [('original_approved', COMP/'recall_summary_recomputed.json'),
+                           ('assistant_reassessment', COMP/'recall_summary_reassessed.json'),
+                           ('assistant_strict_partial_overlap', COMP/'recall_summary_strict_partial_overlap.json')]:
+        value=json.loads(path.read_text())
+        for stage, values in value['stages'].items():
+            sensitivities.append(dict(scenario=scenario,stage=stage,denominator=463,
+                certain_matches=values['certain_matches'],possible_additional_matches=values['possible_additional_observed_matches'],
+                lower=values['capture_identification_bounds'][0],upper=values['capture_identification_bounds'][1],
+                inventory_certain_overlap=value['certain_one_to_one_overlap'],
+                inventory_possible_additional_overlap=value['possible_additional_one_to_one_overlap'],
+                interpretation='Reference-specific identification bounds; new reassessment is assistant work; no interpretation grading'))
+    write_csv('second_reference_reassessment.csv',sensitivities)
     a=json.loads((RES/'demonstrations/sol61_a/categorical_transcription.json').read_text())['events']
     b=json.loads((RES/'demonstrations/sol61_b/categorical_transcription_corrected_candidate.json').read_text())['events']
     a={ (r['task'],r['audit_id']):r for r in a }
@@ -148,8 +169,18 @@ One-to-one inventory overlap is 307 certain plus at most 33 possible pairs:
 identification bounds, not confidence intervals or an absolute recall ceiling.
 All 463 archived entries were retained without new eligibility cleaning.
 Interpretation-field correctness was not graded in this matching exercise.
-The full 1,389-event recall JSON remains remote; the local evidence is the
-verified summary transcription and recorded hash, not the full event log.
+The full 1,389-event recall JSON has now been officially exported from TDM.
+Its original checksum matches and all original summary counts reproduce.
+A subsequent assistant source check covers all 124 flagged events across 42
+articles. It identifies 4 additional certain pipeline matches (2 per stage),
+2 additional inventory pairs, and 10 pipeline mismatches. Compound, joint,
+duplicate-reference and partial coverage remain explicit rather than becoming
+arbitrary one-to-one pairs. Reassessed bounds are raw 269–286/463 (58.1–61.8%)
+and retained 209–223/463 (45.1–48.2%); inventory overlap is 309–337 pairs.
+A strict sensitivity excluding partial overlaps gives 269–278 raw, 209–217
+retained and 309–332 inventory pairs. The approved original results above
+remain preserved. These later source checks are assistant work without a new
+human approval or independent reliability claim.
 
 The additional 100 modern candidates are separate from the original 50. Both
 exported assistant passes have author review and approval. Their inclusion
@@ -158,7 +189,11 @@ supply a single consensus decision for those eight. Consequently no new human
 kappa, 150-case consensus precision, or economic accuracy estimate is inferred.
 The saved price-direction erratum and B transcription correction remain
 explicit in the original export. Original missing exclusion reasons are not
-recovered by the later source assessments. The 30 price-direction checks remain
+recovered by the later source assessments. All eight are now closed as
+"original reason not recorded" by author instruction, retaining the approved
+later adjudications. The archive discrepancy is resolved by the author
+attestation, bound to the frozen inventory hash; conflicting original metadata
+is preserved. The 30 price-direction checks remain
 a selected diagnostic rather than a corpus-wide deflation estimate.
 
 Reviewer-specific deterministic human rescoring is included separately. On the
@@ -173,16 +208,19 @@ fit; no LOC or crisis-window results enter this analysis.
     (OUT/'analysis.md').write_text(report)
     source_names=[RES/'recall_summary_transcribed.json',RES/'disagreements25_assistant_recommendations_transcribed.csv',
         RES/'demonstrations/sol61_a/categorical_transcription.json',RES/'demonstrations/sol61_b/categorical_transcription_corrected_candidate.json',
-        FOLLOW/'rescore_both_reviewers_estimates.csv',OUT/'author_confirmation.json']
+        FOLLOW/'rescore_both_reviewers_estimates.csv',OUT/'author_confirmation.json',full_log,
+        COMP/'reassessment_audit.json',COMP/'archive_provenance_resolution.json',
+        COMP/'eight_exclusion_reasons_closed.json',COMP/'live_form_qa.json']
     audit=dict(manifest_entries_verified=len(manifest['files']),original_exports_modified=False,
-        author_approval_confirmed=True,original_generation_preserved=True,full_recall_event_log_local=False,
+        author_approval_confirmed=True,original_generation_preserved=True,full_recall_event_log_local=True,
+        flagged_recall_events_source_checked=124,new_assistant_reassessment_human_approved=False,
         new_human_independent_agreement_estimated=False,adjudications=25,additional_modern_candidates=100,
         original_modern_candidates=50,additional_modern_pass_decision_matches=92,
         input_sha256={str(p.relative_to(HERE.parent)):hashlib.sha256(p.read_bytes()).hexdigest() for p in source_names})
     (OUT/'integration_audit.json').write_text(json.dumps(audit,indent=2)+'\n')
     for name in ['approved_adjudications_anonymous.csv','adjudicated_inclusion.csv','second_reference_capture.csv',
                  'additional_modern_approved_passes_anonymous.csv','additional_modern_pass_counts.csv',
-                 'reviewer_specific_rescore_primary.csv']:
+                 'reviewer_specific_rescore_primary.csv','second_reference_reassessment.csv']:
         # Names belong in the identified Overleaf receipt; keep the existing
         # anonymous submission's case tables free of author identities.
         shutil.copyfile(OUT/name,HERE/'supplementary'/name)

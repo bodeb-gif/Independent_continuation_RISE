@@ -1,0 +1,13 @@
+{
+  "schema": "proquest-workpack-v3",
+  "files": {
+    "proquest_followup_tdm.py": "976444d1b0403fd9cebe7bc1f77bc74f5af05450af63c0b160c1e42430ef1ce3",
+    "workpack.json": "074508bedf2403e2f963b9707800afd11bb66398ecf7ac5b5ecdea46d0dbadec",
+    "Human_Review_20261107.ipynb": "c9a652889e5298c52f2a3b943c9730f38c09d090f8c6e135b59ac8ec7f5e2dba",
+    "proquest_human_review_ui.py": "e994b82fc9b56519ff82537550ce61b6863acb7251c8786d2102c7fd288176cd",
+    "README.txt": "ec7f5a84793f5987a503aa1dacb5b42f1b0b6f6a09f092ca59981c1605dc6e47"
+  },
+  "notebook_sources_sha256": {
+    "Human_Review_20261107.ipynb": "d82db89ea706f5d02d3ce9cd01eb0b1d5ccb8d9099f8d3086f538f1f0e4cad30"
+  }
+}

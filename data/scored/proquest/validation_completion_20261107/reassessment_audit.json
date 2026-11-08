@@ -1,0 +1,44 @@
+{
+  "original_events": 1389,
+  "reassessed_events": 124,
+  "articles": 42,
+  "all_flagged_events_source_checked": true,
+  "new_human_reviews_created": false,
+  "approved_original_log_modified": false,
+  "full_original_summary_reproduced": true,
+  "resolution_counts": {
+    "confirmed_component_capture": 27,
+    "confirmed_no_match": 10,
+    "confirmed_partial_overlap": 29,
+    "confirmed_match": 4,
+    "confirmed_joint_capture": 4,
+    "confirmed_duplicate_reference_capture": 3,
+    "confirmed_split_merge": 39,
+    "confirmed_distinct_assertion": 6,
+    "confirmed_same_assertion": 2
+  },
+  "by_task": {
+    "recall_relation": {
+      "confirmed_split_merge": 39,
+      "confirmed_distinct_assertion": 6,
+      "confirmed_partial_overlap": 8,
+      "confirmed_same_assertion": 2
+    },
+    "pipeline_recall": {
+      "confirmed_component_capture": 27,
+      "confirmed_no_match": 10,
+      "confirmed_partial_overlap": 21,
+      "confirmed_match": 4,
+      "confirmed_joint_capture": 4,
+      "confirmed_duplicate_reference_capture": 3
+    }
+  },
+  "partial_overlap_policy": "Retain original bounds; strict sensitivity excludes partial overlaps.",
+  "unit_policy": "Retain split/merge and compound coverage bounds; never assign arbitrary maximizing pairs.",
+  "generator_sha256": "d4b295a6662a8ba8446146beab4d8f13d20a199b3167863e86b2391b7ca0fc90",
+  "input_sha256": {
+    "data/scored/proquest/validation_completion_20261107/received/recall_categorical_results_20261107.json": "0a67f3e0a44e410eccc7e00c5822e6d2e881a650b9d8f0381b87c33c91bad6ed",
+    "data/scored/proquest/validation_completion_20261107/source_reassessment_by_article.json": "91f2311a56bba3addc3928ae720ca51c3db47d6ab2f801a7eb2535a9caa2b4d7",
+    "data/scored/proquest/validation_followup_20261107/tdm_workpack/workpack.json": "4e4871eb20369d63f26d7d5267c36a1b9e672c52acf5d23895ae18a85a7caeeb"
+  }
+}

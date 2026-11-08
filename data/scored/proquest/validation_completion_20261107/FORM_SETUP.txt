@@ -1,0 +1,6 @@
+The repaired live notebook is in election_arm/human_followup_v3_20261107/Human_Review_20261107.ipynb.
+Use conda_python3 with ipywidgets 8.1.9 (and its Jupyter widget extensions).
+The source-free local human_review_pack_v3 is the tested tool bundle.
+Each actual human must enter their own identity, exposure declaration and judgments.
+The technical check created no human responses. Existing approved exported decisions remain valid and separate.
+Do not download an executed notebook containing source text.

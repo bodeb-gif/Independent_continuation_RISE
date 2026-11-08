@@ -1,0 +1,12 @@
+{
+  "path": "/Users/bodebosell/Downloads/Bode_Econ_Overleaf_2026-11-07_updated_validation.zip",
+  "bytes": 1048755,
+  "members": 78,
+  "sha256": "0d926070bf6acee5bacc226da3af8db7810ea861216cca57dc94a56412c9d458",
+  "all_member_hashes_verified": true,
+  "full_log_included": true,
+  "original_log_sha256": "0a67f3e0a44e410eccc7e00c5822e6d2e881a650b9d8f0381b87c33c91bad6ed",
+  "prior_download_preserved": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_completion_20261107/before/Bode_Econ_Overleaf_2026-11-07_updated_validation.zip",
+  "standalone_overleaf_three_pass_compile": true,
+  "latex_warnings": []
+}

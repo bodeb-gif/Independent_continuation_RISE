@@ -1,0 +1,13 @@
+{
+  "full_recall_event_log_locally_available": true,
+  "events": 1389,
+  "relation_events": 463,
+  "pipeline_events": 926,
+  "original_json_sha256": "0a67f3e0a44e410eccc7e00c5822e6d2e881a650b9d8f0381b87c33c91bad6ed",
+  "source_prose_included": false,
+  "download_method": "Official TDM export following installed Export_Instructions.ipynb; generated TDM notification link",
+  "downloaded_archive_sha256": "714a5016bb5911413d00a9d3ded02cccf5f9dbbadfe0b75ffa9fb12fde1b3d76",
+  "summary_reproduces_saved_original": true,
+  "uncertain_events": 124,
+  "affected_articles": 42
+}

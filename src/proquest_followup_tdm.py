@@ -67,13 +67,30 @@ def validate_response(task,answers):
 def sha(data):return hashlib.sha256(data).hexdigest()
 
 
+def notebook_source_sha(data):
+    """Bind executable code and review instructions, allowing runtime state."""
+    notebook=json.loads(data)
+    cells=[dict(cell_type=c['cell_type'],source=''.join(c['source']))
+           for c in notebook['cells']]
+    return sha(json.dumps(cells,sort_keys=True,ensure_ascii=False).encode())
+
+
+def verify_workpack(root,manifest):
+    for name,digest in manifest['files'].items():
+        content=(Path(root)/name).read_bytes()
+        if sha(content)==digest:continue
+        expected=manifest.get('notebook_sources_sha256',{}).get(name)
+        if name.endswith('.ipynb') and expected and notebook_source_sha(content)==expected:
+            continue
+        raise ValueError('Changed workpack '+name)
+
+
 class Workspace:
     def __init__(self,project,pack_dir):
         self.project=Path(project).resolve();self.root=Path(pack_dir).resolve()
         self.pack=json.loads((self.root/'workpack.json').read_text())
         manifest=json.loads((self.root/'manifest.json').read_text())
-        for name,digest in manifest['files'].items():
-            if sha((self.root/name).read_bytes())!=digest:raise ValueError('Changed workpack '+name)
+        verify_workpack(self.root,manifest)
         self.sources={};self.claim_sources={};self.events=self.root/'responses_vm_only'
         self.events.mkdir(exist_ok=True)
         self.address={r['audit_id']:r for r in self.pack['addresses']}

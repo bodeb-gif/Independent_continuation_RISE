@@ -25,8 +25,18 @@ One-to-one inventory overlap is 307 certain plus at most 33 possible pairs:
 identification bounds, not confidence intervals or an absolute recall ceiling.
 All 463 archived entries were retained without new eligibility cleaning.
 Interpretation-field correctness was not graded in this matching exercise.
-The full 1,389-event recall JSON remains remote; the local evidence is the
-verified summary transcription and recorded hash, not the full event log.
+The full 1,389-event recall JSON has now been officially exported from TDM.
+Its original checksum matches and all original summary counts reproduce.
+A subsequent assistant source check covers all 124 flagged events across 42
+articles. It identifies 4 additional certain pipeline matches (2 per stage),
+2 additional inventory pairs, and 10 pipeline mismatches. Compound, joint,
+duplicate-reference and partial coverage remain explicit rather than becoming
+arbitrary one-to-one pairs. Reassessed bounds are raw 269–286/463 (58.1–61.8%)
+and retained 209–223/463 (45.1–48.2%); inventory overlap is 309–337 pairs.
+A strict sensitivity excluding partial overlaps gives 269–278 raw, 209–217
+retained and 309–332 inventory pairs. The approved original results above
+remain preserved. These later source checks are assistant work without a new
+human approval or independent reliability claim.
 
 The additional 100 modern candidates are separate from the original 50. Both
 exported assistant passes have author review and approval. Their inclusion
@@ -35,7 +45,11 @@ supply a single consensus decision for those eight. Consequently no new human
 kappa, 150-case consensus precision, or economic accuracy estimate is inferred.
 The saved price-direction erratum and B transcription correction remain
 explicit in the original export. Original missing exclusion reasons are not
-recovered by the later source assessments. The 30 price-direction checks remain
+recovered by the later source assessments. All eight are now closed as
+"original reason not recorded" by author instruction, retaining the approved
+later adjudications. The archive discrepancy is resolved by the author
+attestation, bound to the frozen inventory hash; conflicting original metadata
+is preserved. The 30 price-direction checks remain
 a selected diagnostic rather than a corpus-wide deflation estimate.
 
 Reviewer-specific deterministic human rescoring is included separately. On the

@@ -1,0 +1,32 @@
+{
+  "status": "technical_live_check_complete",
+  "tdm_folder": "/home/ec2-user/SageMaker/election_arm/human_followup_v3_20261107",
+  "notebook": "Human_Review_20261107.ipynb",
+  "kernel": "conda_python3",
+  "issues_fixed": [
+    "Runtime notebook metadata and output changes incorrectly rejected by whole-file integrity check",
+    "Missing ipywidgets in the active kernel"
+  ],
+  "package_versions": {
+    "ipywidgets": "8.1.9",
+    "jupyterlab_widgets": "3.0.17",
+    "widgetsnbextension": "4.0.16"
+  },
+  "installation_source": "Official PyPI registry",
+  "checks": {
+    "workpack_integrity_load": true,
+    "modern_form_rendered": true,
+    "adjudication_form_rendered": true,
+    "kernel_idle_no_traceback": true,
+    "identity_fields_blank": true,
+    "responses_vm_only_empty": true
+  },
+  "new_human_reviews_entered": false,
+  "prior_export_approval_preserved": true,
+  "human_followup_tasks": {
+    "modern": 100,
+    "adjudication": 25
+  },
+  "scope": "Technical repair and live rendering check; no human identifiers, attestations or judgments entered.",
+  "module_sha256": "976444d1b0403fd9cebe7bc1f77bc74f5af05450af63c0b160c1e42430ef1ce3"
+}

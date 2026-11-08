@@ -1,0 +1,305 @@
+{
+  "0": {
+    "review_id": "PQ-R215-001",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_component_capture",
+    "reason_category": "compound_passage_contains_separate_geographic_assertions"
+  },
+  "1": {
+    "review_id": "PQ-R215-006",
+    "pipeline_resolution": "confirmed_no_match",
+    "reason_category": "price_firming_differs_from_profit_margin_recovery"
+  },
+  "2": {
+    "review_id": "PQ-R215-012",
+    "pipeline_resolution": "confirmed_no_match",
+    "reason_category": "current_valuation_differs_from_future_earnings_squeeze"
+  },
+  "3": {
+    "review_id": "PQ-R215-014",
+    "relation_resolution": "confirmed_distinct_assertion",
+    "reason_category": "future_financing_conditions_differ_from_past_interest_rate_changes"
+  },
+  "4": {
+    "review_id": "PQ-R215-020",
+    "relation_resolution": "confirmed_partial_overlap",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "directional_summary_and_specific_rate_target_have_different_commitments_and_attribution"
+  },
+  "5": {
+    "review_id": "PQ-R215-021",
+    "relation_resolution": "confirmed_distinct_assertion",
+    "reason_category": "uncommitted_scenario_list_differs_from_adopted_forecast"
+  },
+  "6": {
+    "review_id": "PQ-R215-031",
+    "relation_resolution": "confirmed_partial_overlap",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "generic_earnings_summary_differs_from_quantified_pretax_profit_assertion"
+  },
+  "7": {
+    "review_id": "PQ-R215-037",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "general_annual_building_outlook_differs_from_attributed_quantified_projection"
+  },
+  "8": {
+    "review_id": "PQ-R215-041",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "compound_annotations_join_distinct_maturities_targets_and_loan_products"
+  },
+  "9": {
+    "review_id": "PQ-R215-043",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "compound_quotation_combines_different_forecast_quarters"
+  },
+  "10": {
+    "review_id": "PQ-R215-044",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "compound_annotation_combines_spending_disruption_and_budget_deficits",
+    "overrides": {
+      "PQ-R215-044-S002": {
+        "relation_resolution": "confirmed_distinct_assertion",
+        "reason_category": "recession_occurrence_differs_from_conditional_budget_deficit_forecast"
+      }
+    }
+  },
+  "11": {
+    "review_id": "PQ-R215-056",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "generic_market_expectations_omit_the_specific_annual_sales_target",
+    "overrides": {
+      "PQ-R215-056-S003": {
+        "relation_resolution": "confirmed_distinct_assertion",
+        "pipeline_resolution": "confirmed_no_match",
+        "reason_category": "downturn_contingency_differs_from_unconditional_optimistic_base_case"
+      }
+    }
+  },
+  "12": {
+    "review_id": "PQ-R215-060",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "fund_types_are_separate_components_and_generic_caution_does_not_fully_capture_withdrawal"
+  },
+  "13": {
+    "review_id": "PQ-R215-063",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_component_capture",
+    "reason_category": "same_causal_passage_contains_separate_rate_cut_and_currency_assertions"
+  },
+  "14": {
+    "review_id": "PQ-R215-067",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "compound_quote_contrasts_oil_shock_with_gradual_energy_substitution"
+  },
+  "15": {
+    "review_id": "PQ-R215-071",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "slower_growth_is_not_equivalent_to_a_recession",
+    "overrides": {
+      "PQ-R215-071-S003": {
+        "relation_resolution": "confirmed_distinct_assertion",
+        "pipeline_resolution": "confirmed_no_match",
+        "reason_category": "current_inflation_risk_differs_from_central_bank_policy_capacity"
+      }
+    }
+  },
+  "16": {
+    "review_id": "PQ-R215-077",
+    "pipeline_resolution": "confirmed_match",
+    "reason_category": "exact_source_assertion_is_available_at_an_unassigned_candidate_address",
+    "candidate_ids": {
+      "raw": "raw:2001:11932",
+      "verified": "verified:2001:7851"
+    }
+  },
+  "17": {
+    "review_id": "PQ-R215-079",
+    "pipeline_resolution": "confirmed_component_capture",
+    "reason_category": "single_output_row_explicitly_contains_three_distinct_macro_forecasts"
+  },
+  "18": {
+    "review_id": "PQ-R215-082",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "target_revision_differs_from_difficulty_maintaining_targets"
+  },
+  "19": {
+    "review_id": "PQ-R215-086",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_joint_capture",
+    "reason_category": "separate_output_rows_jointly_capture_compound_sales_and_earnings_reference",
+    "overrides": {
+      "PQ-R215-086-S004": {
+        "relation_resolution": "confirmed_same_assertion",
+        "first_id": "claims:3",
+        "reason_category": "same_annual_overall_company_outlook_in_context"
+      }
+    }
+  },
+  "20": {
+    "review_id": "PQ-R215-103",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_joint_capture",
+    "reason_category": "compound_reference_joins_distinct_quarterly_and_next_year_earnings_forecasts"
+  },
+  "21": {
+    "review_id": "PQ-R215-114",
+    "relation_resolution": "confirmed_partial_overlap",
+    "reason_category": "beneficiary_outlook_differs_from_underlying_activity_or_savings_target"
+  },
+  "22": {
+    "review_id": "PQ-R215-116",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_component_capture",
+    "reason_category": "compound_passage_separately_forecasts_received_prices_and_input_costs",
+    "overrides": {
+      "PQ-R215-116-S007": {
+        "relation_resolution": "confirmed_partial_overlap",
+        "reason_category": "commodity_price_increase_differs_from_net_offset_of_production_costs"
+      }
+    }
+  },
+  "23": {
+    "review_id": "PQ-R215-137",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "compound_annotation_combines_growth_and_employment_outlooks"
+  },
+  "25": {
+    "review_id": "PQ-R215-140",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "reference_spans_paraphrase_and_direct_quotation_of_same_recovery_outlook"
+  },
+  "24": {
+    "review_id": "PQ-R215-138",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "qualitative_loss_or_small_profit_outlook_differs_from_quantified_range"
+  },
+  "26": {
+    "review_id": "PQ-R215-147",
+    "relation_resolution": "confirmed_partial_overlap",
+    "reason_category": "regional_optimism_differs_from_relative_performance",
+    "overrides": {
+      "PQ-R215-147-S002": {
+        "relation_resolution": "confirmed_split_merge",
+        "reason_category": "compound_annotation_combines_two_sector_sales_forecasts"
+      }
+    }
+  },
+  "27": {
+    "review_id": "PQ-R215-148",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "returning_investors_and_returning_capital_have_related_but_different_targets",
+    "overrides": {
+      "PQ-R215-148-S007": {
+        "pipeline_resolution": "confirmed_no_match",
+        "reason_category": "positive_profit_growth_does_not_assert_acceleration_of_growth_rate"
+      }
+    }
+  },
+  "28": {
+    "review_id": "PQ-R215-154",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_no_match",
+    "reason_category": "compound_business_and_price_outlook_and_truncated_pipeline_assertion"
+  },
+  "29": {
+    "review_id": "PQ-R215-158",
+    "pipeline_resolution": "confirmed_match",
+    "candidate_ids": {
+      "verified": "verified:1935:850"
+    },
+    "reason_category": "extended_steel_sector_context_confirms_recession_means_output_decline"
+  },
+  "30": {
+    "review_id": "PQ-R215-160",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "compound_references_combine_sales_or_production_and_earnings_targets"
+  },
+  "31": {
+    "review_id": "PQ-R215-166",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_component_capture",
+    "reason_category": "compound_passage_contains_both_recession_severity_and_inflation"
+  },
+  "32": {
+    "review_id": "PQ-R215-167",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "ending_sellers_market_differs_from_general_inflation_peak",
+    "overrides": {
+      "PQ-R215-167-S001": {
+        "pipeline_resolution": "confirmed_component_capture",
+        "reason_category": "compound_passage_contains_recession_and_no_major_depression_outlooks"
+      },
+      "PQ-R215-167-S004": {
+        "pipeline_resolution": "confirmed_no_match",
+        "reason_category": "extended_context_identifies_different_forecasters_and_different_rationales"
+      }
+    }
+  },
+  "33": {
+    "review_id": "PQ-R215-170",
+    "relation_resolution": "confirmed_partial_overlap",
+    "pipeline_resolution": "confirmed_match",
+    "candidate_ids": {
+      "raw": "raw:1953:397"
+    },
+    "reason_category": "complete_pipeline_quote_captures_sentiment_but_first_inventory_targets_past_conditions"
+  },
+  "34": {
+    "review_id": "PQ-R215-174",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_component_capture",
+    "reason_category": "compound_passage_contains_employment_inflation_and_payments_outlooks"
+  },
+  "35": {
+    "review_id": "PQ-R215-178",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_duplicate_reference_capture",
+    "reason_category": "lead_and_body_paraphrase_same_housing_outlook_with_one_output_already_assigned"
+  },
+  "36": {
+    "review_id": "PQ-R215-179",
+    "relation_resolution": "confirmed_partial_overlap",
+    "reason_category": "continued_october_lag_differs_from_no_increase_until_november"
+  },
+  "37": {
+    "review_id": "PQ-R215-181",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "compound_annotation_combines_directional_and_quantified_quarterly_growth_outlook"
+  },
+  "38": {
+    "review_id": "PQ-R215-183",
+    "relation_resolution": "confirmed_split_merge",
+    "reason_category": "compound_annotation_combines_conditional_recession_and_quantified_jobless_forecast"
+  },
+  "39": {
+    "review_id": "PQ-R215-187",
+    "pipeline_resolution": "confirmed_partial_overlap",
+    "reason_category": "prospect_of_federal_aid_reduction_omits_explicit_long_range_horizon_and_probability"
+  },
+  "40": {
+    "review_id": "PQ-R215-192",
+    "relation_resolution": "confirmed_distinct_assertion",
+    "reason_category": "past_yield_increase_differs_from_forecast_decline_in_new_issues",
+    "overrides": {
+      "PQ-R215-192-S004": {
+        "relation_resolution": "confirmed_same_assertion",
+        "first_id": "claims:4",
+        "reason_category": "same_attributed_forecast_of_declining_new_junk_bond_issues"
+      }
+    }
+  },
+  "41": {
+    "review_id": "PQ-R215-195",
+    "relation_resolution": "confirmed_split_merge",
+    "pipeline_resolution": "confirmed_component_capture",
+    "reason_category": "compound_output_contains_separate_yen_and_euro_directional_forecasts",
+    "overrides": {
+      "PQ-R215-195-S004": {
+        "pipeline_resolution": "confirmed_duplicate_reference_capture",
+        "reason_category": "reciprocal_yen_dollar_outlook_repeats_forecast_already_present_in_compound_output"
+      }
+    }
+  }
+}

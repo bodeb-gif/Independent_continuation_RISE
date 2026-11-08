@@ -6,13 +6,35 @@ import sys
 import tempfile
 import unittest
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from proquest_followup_tdm import Workspace,validate_response,MODERN_FIELDS
+from proquest_followup_tdm import Workspace,validate_response,MODERN_FIELDS,notebook_source_sha,verify_workpack
 
 
 def digest(b):return hashlib.sha256(b).hexdigest()
 
 
 class TDMFollowupTests(unittest.TestCase):
+    def test_notebook_execution_state_can_change_but_code_and_instructions_cannot(self):
+        original=dict(cells=[dict(cell_type='markdown',source=['Review your own source.']),
+            dict(cell_type='code',source=['x = 1'],execution_count=None,outputs=[])],metadata={})
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);path=root/'review.ipynb';path.write_text(json.dumps(original))
+            manifest=dict(files={path.name:digest(path.read_bytes())},
+                notebook_sources_sha256={path.name:notebook_source_sha(path.read_bytes())})
+            original['cells'][1].update(execution_count=1,outputs=[{'output_type':'stream','text':'fixture'}])
+            original['metadata']['widgets']={'runtime':'fixture'}
+            path.write_text(json.dumps(original));verify_workpack(root,manifest)
+            for index in [0,1]:
+                changed=json.loads(json.dumps(original));changed['cells'][index]['source']=['altered']
+                path.write_text(json.dumps(changed))
+                with self.assertRaises(ValueError):verify_workpack(root,manifest)
+
+    def test_old_manifests_and_non_notebook_files_still_require_exact_bytes(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);p=root/'workpack.json';p.write_text('{}')
+            manifest={'files':{p.name:digest(p.read_bytes())}}
+            p.write_text('{"changed":true}')
+            with self.assertRaises(ValueError):verify_workpack(root,manifest)
+
     def workspace(self,root):
         project=root/'project';pack=root/'pack';pack.mkdir()
         (project/'data/verified').mkdir(parents=True);(project/'data/raw').mkdir()
