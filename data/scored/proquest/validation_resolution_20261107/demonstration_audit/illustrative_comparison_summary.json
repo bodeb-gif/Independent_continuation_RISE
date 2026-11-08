@@ -1,0 +1,31 @@
+{
+  "status": "illustrative_AI_demonstration_only_provisional",
+  "human_records": 0,
+  "matched_cases": 131,
+  "unmatched_expected_cases": 2,
+  "by_task": [
+    {
+      "task": "modern",
+      "matched_cases": 99,
+      "same_decision": 91,
+      "different_decision": 8,
+      "any_field_difference": 45
+    },
+    {
+      "task": "adjudication",
+      "matched_cases": 25,
+      "same_decision": 19,
+      "different_decision": 6,
+      "any_field_difference": 6
+    },
+    {
+      "task": "exclusion",
+      "matched_cases": 7,
+      "same_decision": 5,
+      "different_decision": 2,
+      "any_field_difference": 2
+    }
+  ],
+  "raw_votes_compared": true,
+  "own_erratum_applied": false
+}

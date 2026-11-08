@@ -1,0 +1,20 @@
+{
+  "recall_articles": 215,
+  "recall_reference_forecasts": 543,
+  "paired_articles": 203,
+  "paired_reference_forecasts": 532,
+  "missing_stage_articles": 12,
+  "forecasts_in_missing_stage_articles": 11,
+  "reference_identity_checks": 543,
+  "source_certain_match_checks": 622,
+  "candidate_source_checks": 300,
+  "candidate_frames": {
+    "historical": 250,
+    "modern": 50
+  },
+  "original_recall_totals_reproduced": true,
+  "saved_panel_gini_reproduced": true,
+  "model_fits": 0,
+  "model_calls": 0,
+  "licensed_source_prose_exported": false
+}

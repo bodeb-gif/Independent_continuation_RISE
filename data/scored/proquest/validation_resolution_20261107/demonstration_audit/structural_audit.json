@@ -1,0 +1,49 @@
+{
+  "model": "gpt-6.1-sol",
+  "human_reviews_added": 0,
+  "used_in_human_validation": false,
+  "source_prose_included": false,
+  "comparison_status": "provisional_local_transcriptions",
+  "remote_b_canonical_verification": "pending",
+  "demo_a": {
+    "model": "gpt-6.1-sol",
+    "reviewer": "sol61_demo_a",
+    "records": 133,
+    "task_counts": {
+      "modern": 100,
+      "adjudication": 25,
+      "exclusion": 8
+    },
+    "human_records": 0,
+    "categorical_coverage_complete": true,
+    "source_judgment_quality_certified_by_audit": false,
+    "inference_scope": "AI demonstration only; excluded from human-validation estimates"
+  },
+  "demo_b": {
+    "records": 133,
+    "human_records": 0,
+    "categorical_coverage_complete": false,
+    "unknown_cases": [
+      [
+        "exclusion",
+        "verified:2020:8899"
+      ],
+      [
+        "modern",
+        "verified:2018:2751"
+      ]
+    ],
+    "missing_cases": [
+      [
+        "exclusion",
+        "verified:2025:2890"
+      ],
+      [
+        "modern",
+        "verified:2018:2551"
+      ]
+    ]
+  },
+  "original_votes_modified": false,
+  "own_erratum_preserved": true
+}

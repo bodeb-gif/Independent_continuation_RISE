@@ -1,0 +1,75 @@
+{
+  "originals_preserved": true,
+  "fresh_ui_used": false,
+  "corrections": [
+    {
+      "before": {
+        "task": "modern",
+        "audit_id": "verified:2018:2751",
+        "reviewer": "sol61_demo_b",
+        "annotator_type": "assistant",
+        "answers": {
+          "decision": "exclude",
+          "reason_category": "advertisement_or_fiction",
+          "topic": null,
+          "direction": null,
+          "price_direction": null,
+          "unemployment_direction": null,
+          "horizon_months": null,
+          "confidence": null,
+          "voice": null,
+          "scope": null,
+          "is_quoted_forecaster": null,
+          "current_state": null
+        }
+      },
+      "evidence": "Executed sm(46, tuple) derives audit_id from frozen modern task index 46. Parent frozen-pack audit identifies that ID as verified:2018:2551.",
+      "after": {
+        "task": "modern",
+        "audit_id": "verified:2018:2551",
+        "reviewer": "sol61_demo_b",
+        "annotator_type": "assistant",
+        "answers": {
+          "decision": "exclude",
+          "reason_category": "advertisement_or_fiction",
+          "topic": null,
+          "direction": null,
+          "price_direction": null,
+          "unemployment_direction": null,
+          "horizon_months": null,
+          "confidence": null,
+          "voice": null,
+          "scope": null,
+          "is_quoted_forecaster": null,
+          "current_state": null
+        }
+      }
+    },
+    {
+      "before": {
+        "task": "exclusion",
+        "audit_id": "verified:2020:8899",
+        "reviewer": "sol61_demo_b",
+        "annotator_type": "assistant",
+        "answers": {
+          "decision": "exclude",
+          "reason_category": "completed_period_or_retrospective_forecast"
+        }
+      },
+      "evidence": "Executed exclusion loop derives IDs from category_code==pending_source_review and answers from own adjudication mapping. Parent frozen audit identifies pending ID verified:2025:2890; executed sa(23) saved exclude/current_or_past_conditions for that ID.",
+      "after": {
+        "task": "exclusion",
+        "audit_id": "verified:2025:2890",
+        "reviewer": "sol61_demo_b",
+        "annotator_type": "assistant",
+        "answers": {
+          "decision": "exclude",
+          "reason_category": "current_or_past_conditions"
+        }
+      }
+    }
+  ],
+  "candidate_canonical_stripped_sha256": "44fa6d7db5cd4ae7782065948a29ec241e1b28c1fff19a4a6fcbd1b5cad6dd2e",
+  "remote_canonical_sha256_independently_observed": false,
+  "limitation": "This candidate checksum is derived offline. Remote export canonical hash cannot be independently established without inspecting the original export or a remote checksum receipt."
+}

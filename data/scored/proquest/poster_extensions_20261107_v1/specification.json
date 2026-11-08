@@ -1,0 +1,36 @@
+{
+  "date_local": "2026-11-07",
+  "status": "Exploratory extensions requested by the author after reviewing the earlier LOC poster. This specification is saved before calculating the new subgroup estimates; the corpus and aggregate results have already been inspected. This is not preregistration or a new holdout.",
+  "scope": "Annual ProQuest historical verified claims, raw extraction sensitivity, and authorized modern verified claims. No LOC observations, old crisis-window exports, source prose, new human review, model calls or fitted prediction models.",
+  "recall": {
+    "reference": "Original author-confirmed whole-article inventory only, never the second inventory or an invented consensus. Link original categorical candidates to saved matches by the documented common enumeration, checking article identity, counts and candidate-check quote hashes. No equality of stripped labels is used to infer identity.",
+    "support": "All 215 reviewed articles retained in audit. Main comparison requires both raw and retained records (203 articles, 532 reference forecasts). Twelve missing-stage articles remain unknown. Empty records do not establish successful processing.",
+    "groups": ["direction", "topic", "scope", "horizon_support", "conditionality", "economic_state"],
+    "metrics": ["certain detection recall", "supported interpretation recall", "retained detection among raw-detected forecasts", "verified-minus-raw detection recall", "verified-minus-raw interpretation recall"],
+    "composition": "Compare original categorical direction shares and net direction among the reference, raw-detected and retained-detected subsets. This isolates selection using reference labels, not the actual complete machine-output signal. Compare matched machine directions separately on identical detected forecasts to diagnose annotation effects. Direction means improvement/deterioration only for business, markets and employment; price direction is not economic welfare. Primary signal uses national general-business reference forecasts with readable improve/worsen/no_change labels; all-scope business is a sensitivity.",
+    "ambiguity": "Keep certain matches fixed. Export per-group possible detection upper counts using maximum-cardinality matching, without assigning ambiguous candidates. Bounds for different groups are not jointly attainable. Report retained-only matches and do not assume perfect nesting.",
+    "sensitivity": "Repeat grouped results on the saved supported-reference subset, explicitly reference-exposed and not an independent human reference. Its original categorical attributes are not presumed repaired. Keep full original reference primary. Signal comparisons use claim weighting and common fixed reference-article weights as a sensitivity; missing stage signal is never imputed as neutral."
+  },
+  "state_audit": {
+    "population": "Two separate candidate frames: 250 historical and 50 modern, each assessed against both reviewers. Date and machine labels checked against source-address metadata and immutable exports.",
+    "state": "Publication-month frozen USREC chronology, historical and modern snapshots separately. Expansion, recession and unknown; no forward fill past observed coverage. This is a retrospective error diagnostic, not a print-time predictor. No onset-window search.",
+    "metrics": ["human inclusion", "topic agreement conditional on human inclusion", "direction agreement conditional on human inclusion", "scope agreement conditional on human inclusion", "horizon-category agreement conditional on human inclusion"],
+    "agreement": "Unresolved and missing labels receive no credit. Horizon categories use existing review convention: machine 4-8 months maps to 6, 9-15 maps to 12, otherwise vague. Human codes remain 6/12/vague. Other fields use literal categorical agreement. Never substitute agreement for economic correctness.",
+    "weighting": "Historical reviewed-sample claim weights. Modern inverse recorded inclusion-probability weights, plus unweighted counts and rates. Modern year strata preserved in resampling. No historical-modern pooling.",
+    "support": "Export numerator, denominator, distinct articles, publication months and observed five-year blocks for every cell. Flag fewer than 20 denominator claims or fewer than five articles as sparse. Sparse cells remain descriptive; do not infer equivalence from intervals including zero."
+  },
+  "disagreement": {
+    "inputs": "Saved article-equal newspaper/topic/month panels; historical 1900-2010 and modern 2011-2026 sliced separately, without repeating historical rows in the modern panel.",
+    "measures": ["poster: 1-abs(positive_share-negative_share)", "normalized three-category Gini: 1.5*(1-sum(p*p))", "opposing-direction balance: 2*min(positive_share,negative_share)/(positive_share+negative_share)", "flat share"],
+    "support": "Primary observed cells with at least two articles; all observed cells exported as sensitivity. No claims of contradictory sources, individual speaker identity, predictive skill or population press attention.",
+    "outputs": "Constructed counterexamples, every observed panel cell, per-period/topic support and descriptive Spearman correlations. No model fitting or measure selected for forecasting performance."
+  },
+  "uncertainty": {
+    "draws": 5000,
+    "seed": 20261107,
+    "primary": "Joint article-cluster percentile bootstrap. Recall resamples the same 203 covered articles, including zero-reference articles, for all stages and groups. Candidate audit resamples historical articles and modern articles within publication-year strata. Denominators may be zero in resamples; report valid draw counts.",
+    "sensitivity": "Joint occupied five-year calendar blocks anchored at 1900, frame-specific, without refitting or new annotations. Report block support; fewer than five blocks flagged. Modern sampling weights retained; temporal sensitivity does not reproduce its stratified design.",
+    "interpretation": "Pointwise descriptive 95% intervals, no p-values, no multiplicity-protected discoveries. Conditional on fixed human inventories, categorical labels, saved source matching, frozen chronology, coverage and resampling assumptions. No correction for reviewer, source-matching or retrieval-selection uncertainty."
+  },
+  "outputs": "New directory only, input/code/output SHA-256 manifests, source-free case tables, grouped estimates, composition and state contrasts, disagreement diagnostics, figure, readable report and manuscript-use assessment. Original source exports, saved analyses and manuscript remain unchanged during analysis."
+}

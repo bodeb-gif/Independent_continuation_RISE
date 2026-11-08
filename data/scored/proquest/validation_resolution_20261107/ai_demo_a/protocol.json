@@ -1,0 +1,21 @@
+{
+  "reviewer": "ai_demo_a",
+  "annotator_type": "assistant",
+  "source_method": "Manual source inspection using CUA inside authorized ProQuest TDM; categorical-only local transcription.",
+  "intended_counts": {
+    "modern": 100,
+    "adjudication": 25,
+    "exclusion": 8
+  },
+  "prior_exposure": {
+    "claim_level_outcomes": false,
+    "other_ai_demonstration_labels": false,
+    "accidental_saved_reason_exposure": [
+      "verified:1930:1949",
+      "verified:1930:2156"
+    ]
+  },
+  "original_reviewer_reason_inferred": false,
+  "human_records": 0,
+  "status": "awaiting_source_review"
+}

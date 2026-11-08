@@ -1,0 +1,11 @@
+{
+  "reviewer": "sol61_demo_a",
+  "annotator_type": "assistant",
+  "task": "modern",
+  "audit_id": "verified:2024:530",
+  "field": "price_direction",
+  "entered_value": "down",
+  "recommended_value": null,
+  "reason_code": "inflation_rate_not_price_level",
+  "original_event_preserved": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "main_pages": 22,
+  "main_words": 7371,
+  "supplementary_table_pages": 1,
+  "new_selection_tests": 3,
+  "required_suites": {
+    "offline": 97,
+    "scoring": 33,
+    "forecasts": 33
+  },
+  "standalone_submission_compiles": true,
+  "standalone_supplement_compiles": true,
+  "portable_reproduction_exit_code": 0,
+  "packaged_pdf_matches_current": true,
+  "packaged_pdfs_text_identical_after_recompilation": true,
+  "private_files_excluded": true,
+  "main_latex_warnings": [],
+  "supplementary_latex_warnings": [],
+  "rendered_visual_review": "22 manuscript pages in contact sheets; changed page 11 and supplementary table at full size; no clipping or overlap",
+  "outputs_sha256": {
+    "Sol_paper/manuscript.pdf": "7bf0ddc4650408a622bf4b385223cdfa373feca6d781f144f782c0088943057b",
+    "Sol_paper/anonymous_submission.zip": "6b4c1ad4b2326c655f6bd3737c91d0487e00f6faa90b50f4e89f780d109a5b74",
+    "Sol_paper/supplementary/recall_direction_selection.pdf": "b79c088c1314f915441574df18d51b04d3c0bf0dd651d804f3b231c9a99a5af1"
+  },
+  "final_archive_integrity": "passed",
+  "final_archive_members": 38
+}

@@ -44,6 +44,29 @@ for i, e in enumerate(rows("modern_verification_effects.csv"), 1):
     assert abs(float(e["precision_after"]) - int(e["valid_after"])/43) < 1e-12
 for r in rows("modern_economic_comparisons.csv"):
     assert abs(float(r["hit_rate"]) - float(r["fixed_baseline"]) - float(r["gap_vs_fixed"])) < 1e-12
+# Verify Supplementary Table S1 without confidential source identifiers.
+selection = rows("recall_direction_selection.csv")
+assert len(selection) == 12
+for population in ["original_reference", "supported_subset_sensitivity"]:
+    selected = [r for r in selection if r["population"] == population]
+    total = next(r for r in selected if r["direction"] == "all")
+    parts = [r for r in selected if r["direction"] != "all"]
+    for field in ["reference_forecasts", "raw_detected", "retained_detected", "raw_and_retained_detected"]:
+        assert sum(int(r[field]) for r in parts) == int(total[field])
+    for r in selected:
+        for numerator, denominator, rate in [("raw_detected", "reference_forecasts", "raw_detection_rate"),
+            ("retained_detected", "reference_forecasts", "retained_detection_rate"),
+            ("raw_and_retained_detected", "raw_detected", "retention_among_raw_detected")]:
+            assert abs(int(r[numerator])/int(r[denominator])-float(r[rate])) < 1e-12
+    overlap = next(r for r in rows("recall_stage_overlap.csv") if r["population"] == population)
+    assert int(overlap["both"])+int(overlap["raw_only"]) == int(total["raw_detected"])
+    assert int(overlap["both"])+int(overlap["retained_only"]) == int(total["retained_detected"])
+    assert sum(int(overlap[k]) for k in ["both", "raw_only", "retained_only", "neither"]) == int(total["reference_forecasts"])
+original = {r["direction"]: r for r in selection if r["population"] == "original_reference"}
+assert [(int(original[d]["reference_forecasts"]), int(original[d]["retained_detected"]))
+        for d in ["improve", "worsen", "no_change"]] == [(230, 123), (252, 133), (42, 14)]
+for r in rows("recall_selection_signal_check.csv"):
+    assert float(r["article_low"]) < 0 < float(r["article_high"])
 # Reproduce the exploratory temporal intervals from source-free block cells.
 block_rows = rows("directional_blocks.csv")
 rng = np.random.default_rng(20261105)
@@ -100,4 +123,4 @@ axes[1].set(yticks=[1, 0], yticklabels=["Unemployment", "Payroll"], xlabel="Gap 
 fig.savefig(OUT / "measurement.pdf")
 plt.close(fig)
 
-print("Precision counts and directional block intervals verified; both figures reproduced.")
+print("Precision counts, selection table and directional block intervals verified; both figures reproduced.")

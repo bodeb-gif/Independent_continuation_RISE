@@ -1,0 +1,100 @@
+{
+  "date_local": "2026-11-07",
+  "purpose": "Complete source follow-up and two AI demonstrations, outside paper and outside human review records",
+  "user_clarification": "Bode and Diego will both perform actual human review afterwards; requested two fresh-context GPT-6.1 Sol examples now",
+  "no_mislabelled_human_records": true,
+  "root_source_assessments": {
+    "adjudication_recommendations": 25,
+    "missing_reason_case_assessments": 8,
+    "new_human_reviews": 0,
+    "decisions25": {
+      "include": 3,
+      "exclude": 20,
+      "unclear": 2
+    }
+  },
+  "recall": {
+    "inventories": [
+      543,
+      463
+    ],
+    "source_snapshots_verified": 215,
+    "pipeline_record_instances_sha_and_article_verified": 1045,
+    "new_semantic_matches_saved": 307,
+    "root_panel_attempt": "All 108 active articles read manually; complete 1389-event categorical export verified in TDM.",
+    "reader_module": "src/proquest_recall_source_review.py",
+    "reader_sha256": "f24e6246d8bce370ff890af6a3157423eae7f2a0696330ea226d451c4f195d60",
+    "reader_features": [
+      "Archived-quote and whitespace-aware anchors",
+      "Exact source line SHA checks",
+      "Compact display keeps all IDs; no automatic matching/deduplication",
+      "save_article accepts explicit manual first/raw/verified indices",
+      "Uncertainty and missing coverage preserved",
+      "Full export requires463 relation and926 pipeline records"
+    ],
+    "review_articles_with_second_labels_completed": 108,
+    "relation_records": 463,
+    "pipeline_records": 926,
+    "full_review_complete": true,
+    "remote_export": "/home/ec2-user/SageMaker/election_arm/recall_resolution_20261107/recall_categorical_results_20261107.json",
+    "remote_export_sha256": "0a67f3e0a44e410eccc7e00c5822e6d2e881a650b9d8f0381b87c33c91bad6ed",
+    "summary_local": "recall_summary_transcribed.json",
+    "full_events_transferred_to_local": false
+  },
+  "ui_owner": "none; computer work ended for export request",
+  "demonstrations": {
+    "sol61_demo_a": {
+      "status": "complete133 assistant records, UI released",
+      "remote_export_sha256": "f1e12333ac9e25d1c530184a07ddfbb92ef36ff31beaf40a0b2fb6586426495b",
+      "canonical_category_sha256": "eed5a48689f04223cee2819fcfee1ad086071b6d719fb3dca707c8cefbb4d7b5",
+      "local_audit_passed": true,
+      "own_erratum": "modern verified:2024:530 price_direction down -> recommended None; original preserved; categorical only; other own downward-price case audited and supported"
+    },
+    "sol61_demo_b": "Complete133; corrected categorical transcription canonical SHA matches remote; originals preserved",
+    "legacy_preparations": "ai_demo_a/ai_demo_b superseded with zero source judgments; exclude from results"
+  },
+  "ui_focus_fallback": {
+    "authorized": true,
+    "scope": "Only activate existing Google Chrome via AppleScript, then all source review through CUA",
+    "command": "osascript -e 'tell application \"Google Chrome\" to activate'"
+  },
+  "remaining": [
+    "Actual human review and adjudication by Bode and Diego",
+    "Retrieve the full 1389-event categorical recall JSON from TDM; local export includes visually transcribed verified aggregate counts and SHA only",
+    "Verify blank human form rendering in TDM"
+  ],
+  "code_prepared": [
+    "src/proquest_followup_tdm.py (v2 SHA77d7cdb91eb967989b14a879287820c10519b245d54c27a81b780f4d293ff972)",
+    "src/proquest_human_review_ui.py",
+    "src/proquest_recall_source_review.py",
+    "src/proquest_demo_audit.py"
+  ],
+  "last_tests": {
+    "focused_checks": 36,
+    "required_main_checks": 163,
+    "all_passed": true,
+    "main_test_invocation": "Run each of tests/test_offline.py, tests/test_scoring.py, tests/test_forecasts.py as a Python script; test_forecasts.py exits during import and is not pytest-collectable."
+  },
+  "human_controls": {
+    "zip": "data/scored/proquest/validation_resolution_20261107/human_review_controls_20261107.zip",
+    "zip_sha256": "0c7bd93ff7c4fce0b07700b12e8bb8eed1b824307b81f3470c33114f573c6ebb",
+    "status": "Installed and manifest verified in TDM. Notebook opened and conda_python3 selected. Full blank form rendering was not verified after input failed; no identities, exposure attestations or human judgments entered.",
+    "features": [
+      "Source-only125 cases",
+      "No AI example labels in pack",
+      "Own human folders, no other review decisions read",
+      "Explicit AI-label exposure declaration",
+      "Original-reviewer vs joint vs third-human process distinguished",
+      "Actual operator source affirmation, no automatic human judgments",
+      "Categorical export bundles exposure protocol"
+    ]
+  },
+  "transfer_tools": {
+    "zip": "data/scored/proquest/validation_resolution_20261107/source_review_tools_20261107.zip",
+    "sha256": "c142921dda4682cb7687475a02eda5ce03f32e7ebe625d186fcfe19ffc8ea64d",
+    "human_folder": "human_followup_20261107",
+    "recall_folder": "recall_resolution_20261107",
+    "status": "Uploaded to TDM, SHA verified, extracted, per-file manifest verified",
+    "completed_results_transfer": "81,667-byte categorical-only result ZIP created in TDM, downloaded to remote Windows Documents/Downloads, and copied to AppStream Temporary Files. Transfer from AppStream to local Mac was not completed."
+  }
+}

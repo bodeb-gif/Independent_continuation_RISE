@@ -1,0 +1,50 @@
+{
+  "date_local": "2026-11-07",
+  "python": "3.13.9 | packaged by conda-forge | (main, Oct 22 2025, 23:38:18) [Clang 19.1.7 ]",
+  "executable": "/tmp/proquest-research-20261023-venv/bin/python",
+  "tests": [
+    {
+      "command": "python tests/test_offline.py",
+      "exit_code": 0,
+      "passed": 97
+    },
+    {
+      "command": "python tests/test_scoring.py",
+      "exit_code": 0,
+      "passed": 33
+    },
+    {
+      "command": "python tests/test_forecasts.py",
+      "exit_code": 0,
+      "passed": 33
+    },
+    {
+      "command": "python tests/test_proquest_poster_extensions.py",
+      "exit_code": 0,
+      "passed": 9
+    }
+  ],
+  "integration_rebuild": {
+    "exit_code": 0,
+    "artifact_comparisons": {
+      "disagreement_examples.csv": true,
+      "disagreement_summary.csv": true,
+      "disagreement_cells.csv.gz": true,
+      "signal_composition.csv": true,
+      "signal_contrasts.csv": true,
+      "recall_groups.csv": true,
+      "candidate_cases.csv": true,
+      "recall_contrasts.csv": true,
+      "disagreement_correlations.csv": true,
+      "recall_cases.csv": true,
+      "state_groups.csv": true,
+      "state_contrasts.csv": true,
+      "selection_and_state.png": true
+    },
+    "gzip_compared_after_decompression": true
+  },
+  "source_inputs_unchanged": 171,
+  "source_input_checks_all_passed": true,
+  "manuscript_unchanged": true,
+  "notes": "The independent rebuild used the same saved specification, inputs and code; all twelve data tables and the figure reproduced exactly. Tests recorded from completed commands, not inferred from old logs."
+}

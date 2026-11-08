@@ -1,0 +1,32 @@
+{
+  "inference_scope": "Illustrative AI demonstrations only; no human reliability or accuracy inference",
+  "human_records": 0,
+  "total_cases": 133,
+  "same_decision": 117,
+  "different_decision": 16,
+  "by_task": [
+    {
+      "task": "modern",
+      "cases": 100,
+      "same_decision": 92,
+      "different_decision": 8,
+      "any_field_difference": 45
+    },
+    {
+      "task": "adjudication",
+      "cases": 25,
+      "same_decision": 19,
+      "different_decision": 6,
+      "any_field_difference": 6
+    },
+    {
+      "task": "exclusion",
+      "cases": 8,
+      "same_decision": 6,
+      "different_decision": 2,
+      "any_field_difference": 2
+    }
+  ],
+  "raw_frozen_votes_compared": true,
+  "a_erratum_applied": false
+}

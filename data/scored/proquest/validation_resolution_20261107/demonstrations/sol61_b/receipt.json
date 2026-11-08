@@ -1,0 +1,23 @@
+{
+  "model": "gpt-6.1-sol",
+  "reviewer": "sol61_demo_b",
+  "annotator_type": "assistant",
+  "remote_export": "/home/ec2-user/SageMaker/election_arm/validation_demonstrations_20261107/sol61_b/sol61_demo_b_categorical.json",
+  "remote_export_sha256": "4233b05a9ea34c103d7b52e6baca81d97d0dd1d193553cdead8b1400794190e4",
+  "records": 133,
+  "modern": 100,
+  "adjudication": 25,
+  "exclusion": 8,
+  "assistant_records": 133,
+  "new_human_records": 0,
+  "source_prose_included": false,
+  "remote_export_matches_entered_answers": true,
+  "local_artifact": "categorical_transcription.json",
+  "local_provenance": "Transcription of exact category tuples entered in TDM; not byte-identical remote export",
+  "download": "Jupyter file browser right-click export -> Download; remote Windows Chrome download bubble displayed sol61_demo_b_categorical.json, 96.9 KB, Done. Destination path not displayed.",
+  "handoff": "Terminal visible screen and scrollback cleared with ESC[3J and ESC[2J/H; Python exited to clean shell. UI released.",
+  "local_canonical_stripped_sha256": "bec2409f7d49a67b6d58613dd5d311d25e77fe398e0f3308fa646a5d35887079",
+  "remote_canonical_comparison": "Root visually observed matching canonical stripped events SHA in TDM after completed recall export; original local transcription retained with explicit correction receipt.",
+  "corrected_candidate": "categorical_transcription_corrected_candidate.json",
+  "matched_remote_canonical_category_sha256": "44fa6d7db5cd4ae7782065948a29ec241e1b28c1fff19a4a6fcbd1b5cad6dd2e"
+}

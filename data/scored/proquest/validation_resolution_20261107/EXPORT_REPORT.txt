@@ -1,0 +1,53 @@
+ProQuest validation follow-up — export, November 7, 2026
+
+This export contains completed assistant source checks, two GPT-6.1 Sol demonstrations, prior analytical follow-ups, review tools, and provenance receipts. These results have not been incorporated into the paper by this follow-up. No new human reviews or human consensus judgments were entered.
+
+COMPLETED SOURCE WORK
+
+1. All 25 inclusion disagreements were read against TDM sources. Root recommendations: 3 include, 20 exclude, 2 unclear. These are recommendations for the authors' adjudication, not a human consensus reference.
+
+2. Both GPT-6.1 Sol demonstrations completed the same fixed 100 modern cases, 25 disagreements, and 8 missing-reason cases (133 records each). Each began in a fresh context and was not given the other pass's labels. This does not establish statistical independence or human review. Record coverage/type/consistency audits pass. Decision differences: 8/100 modern, 6/25 disagreements, 2/8 reason cases. These comparisons are illustrative only; no new human agreement, kappa, DSL, or accuracy estimate is inferred from them.
+
+Use demonstrations/sol61_a/categorical_transcription.json and demonstrations/sol61_b/categorical_transcription_corrected_candidate.json for the audited categories. Both canonical category hashes were checked against TDM. B's two local transcription mistakes were corrected explicitly; its originals and audit are retained. A's price-direction erratum for verified:2024:530 is preserved separately and was not applied silently to the original votes or comparison.
+
+3. The full semantic comparison of the 543 and 463 historical recall inventories is completed and saved in TDM. All 463 second-inventory entries have a relation assessment and separate raw/verified pipeline assessments: 1,389 categorical events. The review covered all 108 articles with second-inventory entries. The 215 source snapshots and 1,045 original pipeline record instances were hash/identity checked.
+
+Certain one-to-one overlap: 307. Possible additional overlap respecting one-to-one constraints: 33. Thus annotation overlap is 56.5–62.6% relative to 543, or 66.3–73.4% relative to 463. There are 55 uncertain/split-or-merge entries and 101 distinct entries. These are identification bounds, not confidence intervals or an absolute human recall ceiling.
+
+Against all 463 archived reviewer-2 entries, raw frozen output has 267 certain matches (57.7%), with up to 25 additional uncertain matches (upper bound 63.1%). Verified output has 207 certain matches (44.7%), with up to 18 additional uncertain matches (upper bound 48.6%). No stage records were missing for these 463 entries. All archived entries were retained without new eligibility cleaning. This measures capture of assertions in frozen output; correctness of interpretation fields was not graded in this matching task.
+
+The complete event JSON remains in TDM. This local export includes its visually verified summary and checksum, not the full event JSON. Do not describe the full log as locally downloaded.
+
+4. All 8 missing-reason cases were source checked. Root assessments: 3 include, 4 exclude, 1 unclear. These are new assistant assessments, not recovered original reviewer-1 exclusion reasons. The original eight historical reason codes remain unrecovered.
+
+5. The earlier 30 'prices down' spot checks and category table are included. Only 3 were clear included national aggregate price-decline forecasts. This is a small assistant diagnostic, not a revised corpus-wide deflation estimate.
+
+6. Source-only human controls for the 100 modern cases and 25 disagreements were installed and hash verified in TDM. The notebook opened and a Python kernel was selected. Full widget rendering was not verified when computer input failed. No actual human identifier, exposure affirmation or decision was entered. Each author must record their own decisions and actual prior exposure to these example labels.
+
+PROVENANCE AND SCOPE
+
+The author identifies reviewer 2 as Diego Mardian, confirms independent annotation of the same 215 articles, and describes informal training through historical newspaper trends and difficult OCR. The additional reviewer-1 batch had machine labels hidden. The author's correction that the 463-forecast archive contains human extraction is preserved alongside the conflicting original technical metadata; original metadata was not erased.
+
+Historical annual ProQuest (1900–2010) and modern ProQuest (2011–2026) denominators remain separate. No LOC results or old crisis-window samples were pooled. Source exports were not altered. Source prose was read inside TDM; this export contains category records, hashes, code, and analytical tables.
+
+HOW TO READ THE FILES
+
+- data/scored/proquest/validation_resolution_20261107/: current source checks, recall summary, demonstrations, corrections, complete 133-case audit, current status, human controls and semantic-review tools.
+- data/scored/proquest/validation_followup_20261107/: earlier analytical results and original workpack. Its pending queues and status files are historical snapshots; the current WORKING_STATE.json and this report supersede their task status.
+- src/ and tests/: follow-up tools and focused checks.
+- MANIFEST.json: SHA-256 and size of every packaged file.
+
+TDM FILES STILL TO RETRIEVE
+
+/home/ec2-user/SageMaker/election_arm/recall_resolution_20261107/recall_categorical_results_20261107.json
+SHA-256: 0a67f3e0a44e410eccc7e00c5822e6d2e881a650b9d8f0381b87c33c91bad6ed
+
+Categorical-only ZIP, also copied to AppStream Temporary Files:
+completed_categorical_results_20261107.zip
+Size: 81,667 bytes
+SHA-256: 714a5016bb5911413d00a9d3ded02cccf5f9dbdbfe0b75ffa9fb12fde1b3d76
+Contains full recall event JSON and original B categorical export. Its transfer to the local Mac was not completed.
+
+VALIDATION
+
+36 focused checks passed. Required main scripts passed: 97 offline, 33 scoring, 33 forecasts (163 total). These verify software behavior and record structure, not that assistant judgments are correct or human.

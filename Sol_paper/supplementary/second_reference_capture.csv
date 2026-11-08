@@ -1,0 +1,3 @@
+frame,reference,stage,denominator,certain_matches,possible_additional_matches,lower,upper,source_articles_verified,interpretation
+historical_1900_2010,reviewer2,raw,463,267,25,0.5766738660907127,0.6306695464362851,215,"Author-approved semantic capture; identification bounds, not confidence intervals; interpretation fields not graded"
+historical_1900_2010,reviewer2,verified,463,207,18,0.4470842332613391,0.48596112311015116,215,"Author-approved semantic capture; identification bounds, not confidence intervals; interpretation fields not graded"

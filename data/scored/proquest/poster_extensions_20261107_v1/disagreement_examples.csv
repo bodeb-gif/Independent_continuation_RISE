@@ -1,0 +1,5 @@
+example,positive_share,flat_share,negative_share,poster_disagreement,three_category_gini,opposing_direction_balance
+all improve,1.0,0.0,0.0,0.0,0.0,0.0
+all flat,0.0,1.0,0.0,1.0,0.0,
+"half improve, half worsen",0.5,0.0,0.5,1.0,0.75,1.0
+equal three directions,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0,0.9999999999999998,1.0

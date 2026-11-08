@@ -1,0 +1,2364 @@
+{
+  "model": "gpt-6.1-sol",
+  "reviewer": "sol61_demo_a",
+  "annotator_type": "assistant",
+  "source_prose_included": false,
+  "provenance": "Transcription of exact category tuples entered in TDM; not byte-identical remote export",
+  "events": [
+    {
+      "task": "modern",
+      "audit_id": "verified:2011:23009",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "no_change",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2011:23189",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "unadopted_policy_counterfactual",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2011:23569",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "employment",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 6,
+        "confidence": "hedged",
+        "voice": "layperson",
+        "scope": "unclear",
+        "is_quoted_forecaster": true,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2011:23604",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "official",
+        "scope": "foreign",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2011:25629",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "journalist",
+        "scope": "foreign",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2011:28356",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2011:29320",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2012:1432",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "prices",
+        "direction": "improve",
+        "price_direction": "down",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2012:3129",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "uncommitted_or_unresolved_hypothetical",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2012:5725",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2012:5871",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "journalist",
+        "scope": "foreign",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2012:7871",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "uncommitted_or_unresolved_hypothetical",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2012:8038",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2013:1293",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2013:1872",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2013:4429",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "unclear",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "official",
+        "scope": "unclear",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2013:5643",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "other",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 6,
+        "confidence": "hedged",
+        "voice": "journalist",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2013:5759",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "employment",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "down",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "journalist",
+        "scope": "regional",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2013:5842",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 6,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2014:1138",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "other",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2014:1728",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "completed_period_or_retrospective_forecast",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2014:1847",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "uncommitted_or_unresolved_hypothetical",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2014:1993",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2014:4576",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "journalist",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2014:4833",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "markets",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "journalist",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2015:1639",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": false,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2015:2131",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "official",
+        "scope": "unclear",
+        "is_quoted_forecaster": false,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2015:2144",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "markets",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2015:2387",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "other",
+        "direction": "unclear",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "official",
+        "scope": "foreign",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2015:2582",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2015:3764",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "no_change",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "na"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2016:1091",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "employment",
+        "direction": "no_change",
+        "price_direction": "na",
+        "unemployment_direction": "stable",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "journalist",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2016:1999",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2016:2150",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "uncommitted_or_unresolved_hypothetical",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2016:4394",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2016:4676",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "policy_action_advocacy_or_pledge",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2016:931",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2017:1042",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "markets",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2017:1605",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "prices",
+        "direction": "improve",
+        "price_direction": null,
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2017:1847",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2017:1964",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "prices",
+        "direction": "worsen",
+        "price_direction": "up",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "na"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2017:2072",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "unadopted_policy_counterfactual",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2017:2901",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "markets",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "journalist",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2018:1239",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2018:1928",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 6,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2018:2018",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "prices",
+        "direction": "worsen",
+        "price_direction": "up",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2018:2551",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "advertisement_or_fiction",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2018:2891",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2018:3557",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2019:1369",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2019:2118",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2019:2134",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2019:3594",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2019:3603",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "other",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2019:6067",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "completed_period_or_retrospective_forecast",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2020:11995",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "journalist",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2020:1267",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2020:3405",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "unclear",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2020:4520",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2020:4650",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "foreign",
+        "is_quoted_forecaster": true,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2020:6038",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "employment",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "journalist",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2020:8616",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "official",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2021:1756",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "prices",
+        "direction": "unclear",
+        "price_direction": "up",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2021:2574",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2021:4812",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "policy_action_advocacy_or_pledge",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2021:5006",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "markets",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2021:5658",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "prices",
+        "direction": "improve",
+        "price_direction": null,
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "unclear",
+        "scope": "unclear",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2021:6067",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "markets",
+        "direction": "no_change",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2022:11767",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "other",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "official",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2022:1886",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "prices",
+        "direction": "worsen",
+        "price_direction": "up",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2022:3436",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2022:5913",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "employment",
+        "direction": "worsen",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": true,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2022:6148",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "uncommitted_or_unresolved_hypothetical",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2022:838",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2022:849",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "markets",
+        "direction": "unclear",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "na"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2023:1726",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "employment",
+        "direction": "unclear",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2023:2337",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2023:4410",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "unclear",
+        "reason_category": "unclear",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2023:5229",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "policy_action_advocacy_or_pledge",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2023:7120",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "no_change",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2023:763",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2023:7893",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "policy_action_advocacy_or_pledge",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2024:1341",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2024:1606",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2024:1769",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "employment",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 6,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": false,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2024:3432",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "no_change",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "assertive",
+        "voice": "official",
+        "scope": "foreign",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2024:530",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "worsen",
+        "price_direction": "down",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": false,
+        "current_state": "mixed"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2024:703",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "good"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2025:1478",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "markets",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": "vague",
+        "confidence": "hedged",
+        "voice": "expert",
+        "scope": "national",
+        "is_quoted_forecaster": true,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2025:2067",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "topic": "general_business",
+        "direction": "improve",
+        "price_direction": "na",
+        "unemployment_direction": "na",
+        "horizon_months": 12,
+        "confidence": "assertive",
+        "voice": "expert",
+        "scope": "industry",
+        "is_quoted_forecaster": false,
+        "current_state": "bad"
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2025:2150",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2025:2270",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2025:658",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2025:930",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2026:285",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2026:379",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2026:408",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2026:430",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2026:844",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2026:959",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "uncommitted_or_unresolved_hypothetical",
+        "topic": null,
+        "direction": null,
+        "price_direction": null,
+        "unemployment_direction": null,
+        "horizon_months": null,
+        "confidence": null,
+        "voice": null,
+        "scope": null,
+        "is_quoted_forecaster": null,
+        "current_state": null
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1930:1949",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "uncommitted_or_unresolved_hypothetical",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1947:1428",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1982:5367",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1983:5198",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1991:3806",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1996:4019",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1999:3774",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2009:7211",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1980:4432",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "generic_or_nonfalsifiable",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2001:11436",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1982:8870",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1983:6152",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1989:2543",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1990:5304",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:1992:11287",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2008:5461",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "unclear",
+        "reason_category": "unclear",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2009:11258",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "other",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2011:29356",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "completed_period_or_retrospective_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2014:1779",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2015:2809",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "unclear",
+        "reason_category": "unclear",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2020:8899",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2021:2605",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "policy_action_advocacy_or_pledge",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2022:7735",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2025:2890",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "adjudication",
+      "audit_id": "verified:2026:581",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis",
+        "process": "assistant_source_check"
+      }
+    },
+    {
+      "task": "exclusion",
+      "audit_id": "verified:1983:5198",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast"
+      }
+    },
+    {
+      "task": "exclusion",
+      "audit_id": "verified:1991:3806",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "include",
+        "reason_category": "genuine_forecast"
+      }
+    },
+    {
+      "task": "exclusion",
+      "audit_id": "verified:1982:8870",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis"
+      }
+    },
+    {
+      "task": "exclusion",
+      "audit_id": "verified:1990:5304",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "single_company_or_investment_analysis"
+      }
+    },
+    {
+      "task": "exclusion",
+      "audit_id": "verified:2009:11258",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "other"
+      }
+    },
+    {
+      "task": "exclusion",
+      "audit_id": "verified:2011:29356",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "completed_period_or_retrospective_forecast"
+      }
+    },
+    {
+      "task": "exclusion",
+      "audit_id": "verified:2015:2809",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "unclear",
+        "reason_category": "unclear"
+      }
+    },
+    {
+      "task": "exclusion",
+      "audit_id": "verified:2025:2890",
+      "reviewer": "sol61_demo_a",
+      "annotator_type": "assistant",
+      "answers": {
+        "decision": "exclude",
+        "reason_category": "current_or_past_conditions"
+      }
+    }
+  ]
+}

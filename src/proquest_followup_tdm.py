@@ -32,7 +32,8 @@ CHOICES={
  'voice':{'journalist','expert','official','layperson','unclear'},
  'is_quoted_forecaster':{True,False},
  'current_state':{'good','bad','mixed','na'},
- 'process':{'both_humans_agree','third_human_adjudication','assistant_source_check'},
+ 'process':{'both_humans_agree','third_human_adjudication',
+    'original_reviewer_adjudication','assistant_source_check'},
  'grade':{'correct','incorrect','unclear','not_assessable'},
  'relation':{'same_assertion','distinct_assertion','unclear'},
 }
@@ -52,6 +53,11 @@ def validate_response(task,answers):
     fields=TASK_FIELDS[task]
     if set(answers)!=set(fields):raise ValueError('Use exactly these fields: '+','.join(fields))
     for field in fields:
+        # A source review can leave an interpretation unresolved. In particular,
+        # excluded candidates must not acquire invented confidence/voice labels
+        # merely to satisfy a form. The decision and reason remain mandatory.
+        if task=='modern' and field not in {'decision','reason_category'} and answers[field] is None:
+            continue
         # Type-sensitive enums prevent e.g. 1 replacing a boolean.
         if not any(type(answers[field]) is type(v) and answers[field]==v for v in CHOICES[field]):
             raise ValueError('Invalid category for '+field)
@@ -131,6 +137,8 @@ class Workspace:
         answers=validate_response(task,answers)
         if annotator_type=='assistant' and task=='adjudication' and answers['process']!='assistant_source_check':
             raise ValueError('Assistant source checks are not human consensus')
+        if annotator_type=='human' and task=='adjudication' and answers['process']=='assistant_source_check':
+            raise ValueError('Declare the actual human adjudication process')
         source=self._recover_claim(audit_id)
         path=self.events/f'{task}_{reviewer}_{audit_id.replace(":","_")}.json'
         event=dict(task=task,audit_id=audit_id,reviewer=reviewer,annotator_type=annotator_type,

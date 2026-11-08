@@ -189,7 +189,7 @@ def assemble():
         dict(reviewer="human_2", reviewer_type="human", articles_completed=215,
              extraction_status="complete", definite_forecasts=463, uncertain_candidates=135,
              source_support_unresolved_candidates="not separately classified", zero_definite_forecast_articles="107",
-             quantitative_comparison="Completed separate inventory; no second reviewer-specific percentage inferred"),
+             quantitative_comparison="Completed separate inventory; second-reference capture bounds reported separately"),
     ]
     save_csv(OUT / "human_recall_completion.csv", completion)
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10.5,
@@ -427,5 +427,9 @@ if __name__ == "__main__":
     assemble_modern()
     from revision_evidence import assemble_revision
     assemble_revision()
+    from selection_evidence import assemble_selection
+    assemble_selection()
+    from validation_evidence import assemble_validation
+    assemble_validation()
     compile_paper()
     package()

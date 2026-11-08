@@ -1,0 +1,3 @@
+source_set,cohort,topic,variant,comparator,n_claims,block_years,n_blocks,hit_rate,fixed_baseline,gap_vs_fixed,low,high,valid_draws
+verified,machine_stated_non_NBER,employment,frozen_sign,always_improve,9260,5,14,0.5763915740935707,0.46835722899638216,0.10803434509718851,-0.0703560324883872,0.2645419038154911,5000
+verified,machine_stated_non_NBER,employment,alternative_sign,always_improve,9260,5,14,0.5514418219831592,0.6329782482469071,-0.08153642626374791,-0.3317254939958178,0.1899207148278539,5000

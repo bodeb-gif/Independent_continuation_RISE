@@ -1,0 +1,33 @@
+{
+  "date_local": "2026-11-07",
+  "status": "analysis_and_review_complete",
+  "analysis_manifest_unchanged": true,
+  "source_inputs_unchanged": 171,
+  "files_sha256": {
+    "assessment.md": "6c5d4c9dd51dec31bcdf1120249cef8465796de9e6a6777b297ee515334f226e",
+    "candidate_cases.csv": "9852a4aa0b4e04ed9d2cf95b041f12e4c8f474d1b6a49676d9d986295d106466",
+    "disagreement_cells.csv.gz": "c011bb319c867cc802f5dd4a00edb8252fa303846a3d8dbab3db786377a2cfc1",
+    "disagreement_correlations.csv": "209fadba819a0e9bb633967bb9de067d96b2ab5b4132e3c8dac803c48e7b31f1",
+    "disagreement_examples.csv": "cb9c79298419ccbb9b3fbf9135dc0bbdcfeab5ab9ec90bd18b299f0f8c806ca2",
+    "disagreement_summary.csv": "280ad121b5f51c761f111f48fb96bce165ae01adac8fe99176419d5437651407",
+    "manifest.json": "ba5ebcb18f08a991c2b755ccb33618de7ec2b6a5c408f5506ae7e78db104b764",
+    "quality_checks.json": "1e004aa28307fe06e7cf640638b5993e24d8376d1623c4f235b7d64eb39b00ac",
+    "recall_cases.csv": "f836788b0fefd6f542b5c3309cbe1db26a9fc39a465206e40f4b6e27c313d149",
+    "recall_contrasts.csv": "e3e6799621dc16598e6e41db56f359f10f20518cfc4d9cd17705dfa0493e7f6b",
+    "recall_groups.csv": "bc59761f2539deea03cd402072d70fd48b6e464624b862059ff714513380e92e",
+    "report.html": "665808916c50b96df804dce905571694f9aed0e7b645c2e00a67f2187d638ced",
+    "report.md": "c986f407c08f7296a1cdadda198ee664d88edafbc56d576cafe46c92b096044c",
+    "selection_and_state.png": "af6af5a18f9113eaa149e3dd6ee21555f9b27c138a1a924e953a27bb513461c7",
+    "signal_composition.csv": "5abf5c4a78972cf9a7f5456a223a565185fcee0eb1eeaec4b24804ac31513e0b",
+    "signal_contrasts.csv": "e1ad0e3e1f547a199912c0c855127f89b0cd398e1e3808c5eab6dee71aad037c",
+    "specification.json": "8944673f15c749e4c495434f3b830984b137c298cedc32536641e3cacf5b8466",
+    "state_contrasts.csv": "642db434c3910012e8729de6d1ce12346b57a9ea9da6ae5abab51b4a7784a5bf",
+    "state_groups.csv": "71abd9e19766d31e657e84158cd1c3d44d832d336d83b9cace966ce6d8693212",
+    "verification_receipt.json": "912a4184e6f4b2e4c30954fb9822b57040af811b9913dbfd024505b4c89d9c9e"
+  },
+  "code_sha256": {
+    "src/proquest_poster_extensions.py": "edc3c6a22c50913af6ca5dbf9ced6ccc9dd6bc180ad0ee60d7ef1c73234d16eb",
+    "tests/test_proquest_poster_extensions.py": "de01f2e357aa711bc91da76d8319ef410e3a24c426eaf5cd44fe8bbc55dc6649"
+  },
+  "note": "assessment.md is the numerical interpretation added after inspecting results; specification.json and the original analysis artifacts are unchanged."
+}

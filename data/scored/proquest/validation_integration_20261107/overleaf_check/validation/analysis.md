@@ -1,0 +1,48 @@
+# November 7 validation integration
+
+Bode Bosell and Diego Mardian performed the validation and adjudication by
+reviewing and approving the exported decisions, as explicitly confirmed by the
+author on November 7, 2026. Original assistant-generated records and status
+snapshots are preserved; this confirmation supersedes their pending-approval
+status. It does not convert assistant passes into independent human labels.
+
+All 131 manifest entries and their original ZIP content were hash verified.
+The source exports were not modified. The incoming Overleaf archive matches
+the repository's editable sources; the previous manuscript and archive are saved
+in `received/` and `before/`.
+
+The 25 differing original inclusion decisions now have author-approved source
+adjudications: 3 include, 20 exclude and 2 unclear. The original two-reviewer
+agreement figures remain pre-adjudication measures. `adjudicated_inclusion.csv`
+reports each period before and after the additional verifier separately, with
+unclear-case bounds and no invented confidence intervals.
+
+For the second historical recall inventory, raw frozen output captures 267/463
+certain matches, with 25 possible additional matches (57.7–63.1%). Retained
+output captures 207/463 with 18 possible additional matches (44.7–48.6%).
+One-to-one inventory overlap is 307 certain plus at most 33 possible pairs:
+56.5–62.6% relative to 543, or 66.3–73.4% relative to 463. These are
+identification bounds, not confidence intervals or an absolute recall ceiling.
+All 463 archived entries were retained without new eligibility cleaning.
+Interpretation-field correctness was not graded in this matching exercise.
+The full 1,389-event recall JSON remains remote; the local evidence is the
+verified summary transcription and recorded hash, not the full event log.
+
+The additional 100 modern candidates are separate from the original 50. Both
+exported assistant passes have author review and approval. Their inclusion
+decisions coincide for 92/100 and differ for eight; approval alone does not
+supply a single consensus decision for those eight. Consequently no new human
+kappa, 150-case consensus precision, or economic accuracy estimate is inferred.
+The saved price-direction erratum and B transcription correction remain
+explicit in the original export. Original missing exclusion reasons are not
+recovered by the later source assessments. The 30 price-direction checks remain
+a selected diagnostic rather than a corpus-wide deflation estimate.
+
+Reviewer-specific deterministic human rescoring is included separately. On the
+historical frame of 175,843 claims, reviewer 2 leaves 111/250 (44.4%) eligible;
+its corrected baseline gap is +1.8 points [-12.8, 16.3], compared with reviewer
+1's -1.8 [-16.6, 12.9]. Both intervals span zero. The modern rescore frame is
+91,118 retained candidates, distinct from 91,099 dated primary inputs and
+56,886 mature economic outcomes. Its unstable ratio corrections are not
+promoted as substantive accuracy estimates. No new forecasting models were
+fit; no LOC or crisis-window results enter this analysis.

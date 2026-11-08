@@ -1,0 +1,66 @@
+{
+  "schema": "proquest-recall-summary-visual-transcription-v1",
+  "annotator_type": "assistant",
+  "source_prose_included": false,
+  "full_review_complete": true,
+  "first_inventory_size": 543,
+  "second_inventory_size": 463,
+  "relation_records": 463,
+  "pipeline_records": 926,
+  "total_events": 1389,
+  "source_articles_verified": 215,
+  "pipeline_source_record_instances_verified": 1045,
+  "certain_one_to_one_overlap": 307,
+  "possible_additional_one_to_one_overlap": 33,
+  "unresolved_or_split_merge": 55,
+  "distinct_assertion": 101,
+  "annotation_overlap_bounds": {
+    "relative_to_first": [
+      0.565377532228361,
+      0.6261510128913443
+    ],
+    "relative_to_second": [
+      0.6630669546436285,
+      0.734341252699784
+    ]
+  },
+  "human_recall_ceiling": null,
+  "stages": {
+    "raw": {
+      "records": 463,
+      "certain_matches": 267,
+      "no_match_in_observed_output": 157,
+      "unclear": 39,
+      "not_observed": 0,
+      "possible_additional_observed_matches": 25,
+      "capture_identification_bounds": [
+        0.5766738660907127,
+        0.6306695464362851
+      ],
+      "interpretation_recovery_assessed": false
+    },
+    "verified": {
+      "records": 463,
+      "certain_matches": 207,
+      "no_match_in_observed_output": 226,
+      "unclear": 30,
+      "not_observed": 0,
+      "possible_additional_observed_matches": 18,
+      "capture_identification_bounds": [
+        0.4470842332613391,
+        0.48596112311015116
+      ],
+      "interpretation_recovery_assessed": false
+    }
+  },
+  "remote_export": "/home/ec2-user/SageMaker/election_arm/recall_resolution_20261107/recall_categorical_results_20261107.json",
+  "remote_export_sha256_visually_observed": "0a67f3e0a44e410eccc7e00c5822e6d2e881a650b9d8f0381b87c33c91bad6ed",
+  "local_provenance": "Counts and checksum transcribed from completed TDM export screen; full event file remains in TDM pending transfer",
+  "limitations": [
+    "Assistant semantic assessments, not new human reviews.",
+    "All 463 archived reviewer-2 entries retained; no new eligibility cleaning.",
+    "Annotation overlap cannot establish forecasts missed by both inventories or an absolute human recall ceiling.",
+    "Bounds concern one-to-one annotation alignment and explicitly uncertain/split cases, not sampling confidence intervals.",
+    "Frozen-output capture does not evaluate correctness of interpretation fields."
+  ]
+}

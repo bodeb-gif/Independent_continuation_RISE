@@ -1,0 +1,28 @@
+{
+  "date_local": "2026-11-07",
+  "source_method": "Authorized TDM terminal source display; original article context expanded for borderline cases; verified ordered-export prefix hashes",
+  "remote_export": "/home/ec2-user/SageMaker/election_arm/validation_followup_20261107/adjudication_exclusion_assistant_export.json",
+  "remote_export_sha256_visually_verified": "1c4a82b4cb08f7317ddcbac10b8adca8f21f0b4116787af9d58c28d8fc7af4ed",
+  "remote_export_total_events": 63,
+  "remote_export_event_counts": {
+    "prices": 30,
+    "adjudication": 25,
+    "exclusion": 8
+  },
+  "new_assistant_records": 33,
+  "new_human_records": 0,
+  "human_consensus_adjudications": 0,
+  "disagreement_recommendations": {
+    "exclude": 20,
+    "include": 3,
+    "unclear": 2
+  },
+  "missing_reason_case_assessments": {
+    "include": 3,
+    "exclude": 4,
+    "unclear": 1
+  },
+  "original_reviewer1_reason_codes_recovered": 0,
+  "local_record_method": "Transcribed the exact category tuples entered in TDM; original remote events contain source/quote hashes and timestamps. Local tables are not byte-identical copies of that export.",
+  "source_prose_exported": false
+}

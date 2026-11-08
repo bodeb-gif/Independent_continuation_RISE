@@ -6,7 +6,7 @@ import sys
 import tempfile
 import unittest
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from proquest_followup_tdm import Workspace,validate_response
+from proquest_followup_tdm import Workspace,validate_response,MODERN_FIELDS
 
 
 def digest(b):return hashlib.sha256(b).hexdigest()
@@ -41,6 +41,25 @@ class TDMFollowupTests(unittest.TestCase):
     def test_type_sensitive_categories(self):
         answer=dict(decision='include',reason_category='genuine_forecast',topic='prices',direction='improve',price_direction='up',unemployment_direction='na',horizon_months=6,confidence='hedged',voice='expert',scope='national',is_quoted_forecaster=1,current_state='na')
         with self.assertRaises(ValueError):validate_response('modern',answer)
+
+    def test_unresolved_interpretation_does_not_require_fabricated_labels(self):
+        answer={k:None for k in MODERN_FIELDS}
+        answer.update(decision='exclude',reason_category='current_or_past_conditions')
+        self.assertEqual(validate_response('modern',answer),answer)
+        answer['decision']=None
+        with self.assertRaises(ValueError):validate_response('modern',answer)
+
+    def test_original_reviewer_adjudication_is_distinct_from_consensus(self):
+        answer=dict(decision='include',reason_category='genuine_forecast',
+                    process='original_reviewer_adjudication')
+        self.assertEqual(validate_response('adjudication',answer)['process'],
+                         'original_reviewer_adjudication')
+        with tempfile.TemporaryDirectory() as d:
+            w=self.workspace(Path(d))
+            w.tasks['adjudication']=[{'audit_id':'verified:2000:1'}]
+            with self.assertRaises(ValueError):
+                w.save('adjudication','verified:2000:1','test_assistant',answer,
+                       annotator_type='assistant')
 
     def test_lineage_recovery_and_export_never_include_fixture_prose(self):
         with tempfile.TemporaryDirectory() as d:

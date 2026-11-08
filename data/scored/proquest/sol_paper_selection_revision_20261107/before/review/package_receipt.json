@@ -1,0 +1,15 @@
+{
+  "zip_integrity": "passed",
+  "private_files_excluded": true,
+  "standalone_latex_compile": "passed",
+  "pdf_text_matches": true,
+  "standalone_reproduction": "passed",
+  "pages": 17,
+  "manuscript_words": 5460,
+  "members": 24,
+  "historical_validation_candidates": 250,
+  "modern_validation_candidates": 50,
+  "human_reviewers": 2,
+  "modern_economic_claims": 56886,
+  "human_recall_articles_each": 215
+}

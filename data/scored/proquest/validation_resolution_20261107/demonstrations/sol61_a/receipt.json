@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6.1-sol",
+  "reviewer": "sol61_demo_a",
+  "annotator_type": "assistant",
+  "records": 133,
+  "task_counts": {
+    "modern": 100,
+    "adjudication": 25,
+    "exclusion": 8
+  },
+  "human_records": 0,
+  "source_prose_included": false,
+  "remote_export_path": "/home/ec2-user/SageMaker/election_arm/validation_demonstrations_20261107/sol61_a/sol61_demo_a_categorical.json",
+  "remote_export_sha256": "f1e12333ac9e25d1c530184a07ddfbb92ef36ff31beaf40a0b2fb6586426495b",
+  "local_transcription_path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_a/categorical_transcription.json",
+  "local_transcription_sha256": "c39ffcc62b7740663607ee6970a1447c278ce999bedbba83098ed6b82c89afce",
+  "matched_canonical_category_sha256": "eed5a48689f04223cee2819fcfee1ad086071b6d719fb3dca707c8cefbb4d7b5",
+  "remote_export_downloaded": false,
+  "transcription_provenance": "Exact own categorical tuple transcription; checksum matched remote events stripped to task,audit_id,reviewer,annotator_type,answers sorted by task,audit_id, JSON sorted keys and compact separators.",
+  "erratum_path": "own_erratum.json",
+  "terminal_cleared_and_python_exited": true
+}

@@ -1,0 +1,21 @@
+{
+  "date_local": "2026-11-07",
+  "timezone": "America/Chicago",
+  "reviewers": [
+    "Bode Bosell",
+    "Diego Mardian"
+  ],
+  "reviewer_mapping": {
+    "reviewer1": "Bode Bosell",
+    "reviewer2": "Diego Mardian"
+  },
+  "author_statement": "This validation and adjudication was done by Bode and Diego. If it doesn't say that, update it.",
+  "clarification": "We reviewed and approved the exported decisions",
+  "process": "Bode Bosell and Diego Mardian reviewed and approved the exported validation and adjudication decisions; assistant-assisted original generation is preserved.",
+  "independent_new_human_labels_inferred": false,
+  "new_human_kappa_inferred": false,
+  "new_claim_level_overrides_supplied": false,
+  "original_exports_modified": false,
+  "full_recall_event_log_locally_available": false,
+  "scope": "November 7 validation export; original independent human reviews remain separate from later joint approval of assistant-assisted records."
+}

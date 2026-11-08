@@ -1,0 +1,41 @@
+{
+  "demonstrations": [
+    {
+      "model": "gpt-6.1-sol",
+      "reviewer": "sol61_demo_a",
+      "records": 133,
+      "task_counts": {
+        "modern": 100,
+        "adjudication": 25,
+        "exclusion": 8
+      },
+      "human_records": 0,
+      "categorical_coverage_complete": true,
+      "source_judgment_quality_certified_by_audit": false,
+      "inference_scope": "AI demonstration only; excluded from human-validation estimates"
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "reviewer": "sol61_demo_b",
+      "records": 133,
+      "task_counts": {
+        "modern": 100,
+        "adjudication": 25,
+        "exclusion": 8
+      },
+      "human_records": 0,
+      "categorical_coverage_complete": true,
+      "source_judgment_quality_certified_by_audit": false,
+      "inference_scope": "AI demonstration only; excluded from human-validation estimates"
+    }
+  ],
+  "human_reviews_added": 0,
+  "used_in_human_validation": false,
+  "source_prose_included": false,
+  "b_canonical_category_sha256": "44fa6d7db5cd4ae7782065948a29ec241e1b28c1fff19a4a6fcbd1b5cad6dd2e",
+  "b_remote_checksum_verification": "Parent reported exact visual match to stripped remote TDM events",
+  "b_original_provenance": "Corrected transcription candidate based on executed TDM save commands and frozen-pack ID audit; originals preserved; not byte-identical remote export",
+  "audit_metadata_adapter": "B provenance replaced in memory only with module-required literal; all original event data and files preserved",
+  "a_erratum_applied": false,
+  "exposure_note": "Viewing these same-case AI labels before human review creates AI-label exposure."
+}

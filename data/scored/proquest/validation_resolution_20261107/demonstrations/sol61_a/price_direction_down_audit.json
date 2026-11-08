@@ -1,0 +1,35 @@
+{
+  "reviewer": "sol61_demo_a",
+  "annotator_type": "assistant",
+  "source_prose_included": false,
+  "review_basis": "own_prior_source_observations_only",
+  "original_events_preserved": true,
+  "ui_accessed": false,
+  "source_files_accessed": false,
+  "records": [
+    {
+      "task": "modern",
+      "audit_id": "verified:2012:1432",
+      "field": "price_direction",
+      "entered_value": "down",
+      "audit_status": "retained",
+      "target_category": "commodity_or_sector_price",
+      "reason_code": "price_level_decrease_supported",
+      "source_recheck_required": false
+    },
+    {
+      "task": "modern",
+      "audit_id": "verified:2024:530",
+      "field": "price_direction",
+      "entered_value": "down",
+      "recommended_value": null,
+      "audit_status": "existing_erratum_retained",
+      "target_category": "inflation_rate",
+      "reason_code": "inflation_rate_not_price_level",
+      "source_recheck_required": false
+    }
+  ],
+  "additional_errata_count": 0,
+  "existing_errata_count": 1,
+  "source_recheck_required_count": 0
+}

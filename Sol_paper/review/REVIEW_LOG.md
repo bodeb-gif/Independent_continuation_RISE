@@ -116,3 +116,44 @@ remaining provenance gaps. The prior “no further substantive correction”
 assessment describes the earlier checked scope and should not be read as a
 current judgment. Revised manuscript: 7,208 words, 21 pages, seven tables,
 one figure and thirty references; all 163 main-suite checks passed.
+
+## November 7, 2026 - exploratory direction-specific recovery addition
+
+At the author's request, Section 5 now reports the saved direction-specific
+selection diagnostic: retained detection is 123/230 (53.5%) for improvement,
+133/252 (52.8%) for deterioration and 14/42 (33.3%) for no change. The
+reference-exposed supported subset preserves this ordering. The paragraph
+labels the comparison exploratory, retains the original reference rather than
+inventing repaired labels or an independent reviewer, and notes that target,
+horizon, scope and source interpretation can differ between groups. Aggregate
+national-business signal shifts remain inconclusive.
+
+The new one-page Supplementary Table S1 includes every original direction
+category and totals, raw/retained counts, retained-among-raw fractions, and
+separate supported-reference sensitivity. Source-free aggregate CSVs and
+the paired signal check accompany it. `selection_evidence.py` verifies the
+frozen extension's input hashes and independently reconstructs the table
+from saved source-matched cases. It is invoked by the normal manuscript build;
+it makes no model calls or new statistical tests.
+
+The original 67/340 statement is corrected to a net reduction in detections:
+271 reference forecasts have certain matches at both stages, 69 raw only and
+two retained only. The saved matches do not establish 67 individually deleted
+forecasts. No matching or source label was changed. The earlier November 5
+critique response records the wording at that time; this entry supersedes
+that particular loss interpretation.
+
+The main manuscript is now 7,371 words and 22 pages, with the same seven main
+tables, one figure and thirty cited references. The revised main PDF and
+Supplementary Table S1 compile without LaTeX warnings. All 22 main pages
+were reviewed in rendered contact sheets, and the changed page and one-page
+supplement were inspected at full size. The required offline/scoring/forecast
+suites pass 97/33/33, and three new selection-table checks pass. The pre-edit
+sources, PDF and ZIP are preserved under
+`data/scored/proquest/sol_paper_selection_revision_20261107/before/`.
+
+## November 7: author-approved exported validation
+
+Bode Bosell confirmed that Bode and Diego Mardian reviewed and approved the exported validation and adjudication decisions. All 131 manifest entries were hash checked. The incoming validation and Overleaf archives and prior edited paper are preserved under `data/scored/proquest/validation_integration_20261107/`. The paper now reports approved inclusion adjudications, second-reference assertion-capture bounds, the separate additional 100 modern candidates and both original reviewers' rescore sensitivities. Old pending-status files remain frozen historical snapshots. Assistant-assisted generation remains explicit, with no invented independent human labels or resolution of the two modern passes' eight differences. The local recall evidence is an aggregate transcription, not the remote full event log.
+
+Validation: all 163 required checks and sixteen focused integration/follow-up/selection checks passed. The 23-page manuscript compiled without LaTeX warnings, all pages were rendered for visual inspection, and the extracted delivery ZIP independently compiled three times with identical PDF text. Standalone figure reproduction and ZIP integrity passed. The named delivery ZIP is in Downloads; its SHA-256 and member checksums are saved in the integration delivery receipt.

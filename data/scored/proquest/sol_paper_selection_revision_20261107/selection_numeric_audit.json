@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "recall_cases.csv": "f836788b0fefd6f542b5c3309cbe1db26a9fc39a465206e40f4b6e27c313d149",
+    "recall_groups.csv": "bc59761f2539deea03cd402072d70fd48b6e464624b862059ff714513380e92e",
+    "signal_contrasts.csv": "e1ad0e3e1f547a199912c0c855127f89b0cd398e1e3808c5eab6dee71aad037c",
+    "specification.json": "8944673f15c749e4c495434f3b830984b137c298cedc32536641e3cacf5b8466",
+    "quality_checks.json": "1e004aa28307fe06e7cf640638b5993e24d8376d1623c4f235b7d64eb39b00ac"
+  },
+  "source_input_hashes_verified": 171,
+  "original_reference_forecasts": 532,
+  "supported_subset_forecasts": 319,
+  "original_counts_reproduced": true,
+  "source_matches_unchanged": true,
+  "model_calls": 0,
+  "fitted_models": 0,
+  "new_statistical_tests": 0,
+  "supplementary_latex_warnings": [],
+  "code_sha256": "09ccd0645820621476481c62420fd13f23cfa02c598fc1615fabdf45e1eefec5"
+}

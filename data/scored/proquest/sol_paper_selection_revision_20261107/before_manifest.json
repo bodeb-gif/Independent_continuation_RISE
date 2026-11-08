@@ -1,0 +1,13 @@
+{
+  "main.tex": "a42ee8ecc3388e23ed678df42a94661aad7b58ab4414d258212e4bdb6a4dffb9",
+  "manuscript.pdf": "62d99776515b119d05980aad118ed8eb272cb72153b7c6480f51e9d691854f74",
+  "anonymous_submission.zip": "7611362cd0d34d1fed9e5d657dea5bb2284ac3b908d02130bf3a3272a6e28119",
+  "build.py": "43a839b02fd30a8bec32e732a6e41829e908ea1d2ccd910acd29a92f4ef6a90f",
+  "README.md": "d38240624749ed31b74d46bdcf8f742b26fe782de7b4387c859ef6ad2fb9bb51",
+  "supplementary/README.md": "7bf45e9d7adaa2549b5a48418f0feee9e0605704728938f3a008d279505f0723",
+  "supplementary/reproduce_figures.py": "fb4c3999a897bb4bb7c9100c503aefd86efaa8e47712cbfccf2d2f624c4cbace",
+  "supplementary/evidence_map.csv": "f2502ae6f12126b647f88abb6154729a59ade9185028012a49d959d4e94dc7b0",
+  "review/final_manifest.json": "673673ce8bffb1d2bf4b9e3b89fa5cde3a17533d22a015a2ae812a5c1cf6332d",
+  "review/REVIEW_LOG.md": "b0f5be69bfc4cc3905dab9acea73b8063d59fb2de1596393a51664e558546b90",
+  "review/package_receipt.json": "7e6816d40b7488c186a9e8872ccc9f5d844199060a011674f2ed13bca844cb26"
+}

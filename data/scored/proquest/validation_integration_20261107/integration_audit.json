@@ -1,0 +1,20 @@
+{
+  "manifest_entries_verified": 131,
+  "original_exports_modified": false,
+  "author_approval_confirmed": true,
+  "original_generation_preserved": true,
+  "full_recall_event_log_local": false,
+  "new_human_independent_agreement_estimated": false,
+  "adjudications": 25,
+  "additional_modern_candidates": 100,
+  "original_modern_candidates": 50,
+  "additional_modern_pass_decision_matches": 92,
+  "input_sha256": {
+    "data/scored/proquest/validation_resolution_20261107/recall_summary_transcribed.json": "c3e82b32e368d02ae64c40b94fad025530d464040b2fcc62c46069d59f64835e",
+    "data/scored/proquest/validation_resolution_20261107/disagreements25_assistant_recommendations_transcribed.csv": "76590872ba3cbf7eb142c730982fd5b0256d55c8379061abc6fc2fed7e6a893f",
+    "data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_a/categorical_transcription.json": "c39ffcc62b7740663607ee6970a1447c278ce999bedbba83098ed6b82c89afce",
+    "data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_b/categorical_transcription_corrected_candidate.json": "ea08ca225137821cf1325bcd9ce4febd8d8f44c50d1c8d7f4ce397f8a4567472",
+    "data/scored/proquest/validation_followup_20261107/rescore_both_reviewers_estimates.csv": "97dafbee85550662aa42016d659ab0ce7146d4e0f58123458eaa81a04c3c1794",
+    "data/scored/proquest/validation_integration_20261107/author_confirmation.json": "eeccb33bfe154b67337079f2d08032b6b4c6dd444970c95e7624e0543d79907f"
+  }
+}

@@ -1,0 +1,13 @@
+population,direction,reference_forecasts,reference_articles,raw_detected,raw_detection_rate,retained_detected,retained_detection_rate,raw_and_retained_detected,retention_among_raw_detected
+original_reference,improve,230,98,149,0.6478260869565218,123,0.5347826086956522,122,0.8187919463087249
+original_reference,worsen,252,109,160,0.6349206349206349,133,0.5277777777777778,132,0.825
+original_reference,no_change,42,30,26,0.6190476190476191,14,0.3333333333333333,14,0.5384615384615384
+original_reference,mixed,3,2,3,1.0,3,1.0,3,1.0
+original_reference,unclear,5,5,2,0.4,0,0.0,0,0.0
+original_reference,all,532,148,340,0.6390977443609023,273,0.5131578947368421,271,0.7970588235294118
+supported_subset_sensitivity,improve,153,71,109,0.7124183006535948,95,0.6209150326797386,95,0.8715596330275229
+supported_subset_sensitivity,worsen,136,74,90,0.6617647058823529,78,0.5735294117647058,78,0.8666666666666667
+supported_subset_sensitivity,no_change,24,18,15,0.625,9,0.375,9,0.6
+supported_subset_sensitivity,mixed,3,2,3,1.0,3,1.0,3,1.0
+supported_subset_sensitivity,unclear,3,3,1,0.3333333333333333,0,0.0,0,0.0
+supported_subset_sensitivity,all,319,111,218,0.6833855799373041,185,0.5799373040752351,185,0.8486238532110092

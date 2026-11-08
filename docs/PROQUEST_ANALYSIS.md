@@ -676,3 +676,61 @@ overall in this experiment. Separate payroll and GDP outcome sensitivities
 show that employment's apparent advantage depends on which labor-market
 quantity is scored. Every arm and benchmark is retained, without promotion.
 See the deep dive for matched populations, timing, uncertainty and commands.
+
+## Poster-motivated selection, state and disagreement audit
+
+The author's November 7, 2026 request produced an offline exploratory extension
+in `data/scored/proquest/poster_extensions_20261107_v1/`. Read its
+[numerical assessment](../data/scored/proquest/poster_extensions_20261107_v1/assessment.md)
+or [report](../data/scored/proquest/poster_extensions_20261107_v1/report.html).
+The saved specification preceded the new subgroup estimates, but this is not
+a new holdout or a preregistration of the previously explored project.
+
+The original categorical recall inventory is linked to the saved source-based
+matches through their documented common enumeration, article hashes and
+candidate quote hashes. All 543 reference identities and 300 candidate-review
+source addresses are checked; the paired 203-article, 532-forecast support and
+original aggregate recall counts reproduce exactly. No stripped-label
+deduplication, source reassignment, new human review or model fitting occurs.
+
+Retained detection is 123/230 (53.5%) for improvement forecasts, 133/252
+(52.8%) for deterioration and 14/42 (33.3%) for no change. The supported-reference
+sensitivity retains that ordering, but is reference-exposed and does not
+repair the original categorical labels. The aggregate national-business
+direction shifts have intervals spanning zero. Historical candidate inclusion
+shows no clear recession/expansion difference against either human reference.
+The modern candidate audit contains no recorded recession-month observations;
+two dates beyond frozen chronology coverage remain unknown. Frames and
+reviewers are kept separate, with recorded modern sampling weights.
+
+The disagreement exercise documents the earlier poster formula's conflation
+of unanimous flat forecasts with balanced opposing directions. The existing
+ProQuest panel's three-category Gini measure reproduces unchanged. This is a
+construct diagnostic, not evidence of contradictory source assertions or
+new forecasting skill.
+
+An important matching qualification is retained explicitly: 271 reference
+forecasts have certain matches at both stages, 69 have raw-only certain matches
+and two have retained-only certain matches. The difference of 67 is therefore
+a net detection reduction, not an established count of individually deleted
+forecasts. No source reconciliation is invented. The manuscript and submission
+package were not modified by this extension.
+
+All intervals are pointwise exploratory article-cluster intervals with
+five-year-block sensitivities, conditional on the saved references and matches.
+All twelve tables and the figure reproduced in a separate run; all 171 input
+hashes remained unchanged. The nine new checks and required offline/scoring/
+forecast suites passed 9/97/33/33. Rebuild into a **new** output directory:
+
+```bash
+python src/proquest_poster_extensions.py --out data/scored/proquest/poster_extensions_new
+python tests/test_proquest_poster_extensions.py
+```
+
+## November 7 author-approved validation integration
+
+Bode Bosell and Diego Mardian reviewed and approved the decisions in the November 7 validation export. Their explicit confirmation is saved in `data/scored/proquest/validation_integration_20261107/author_confirmation.json`; the original received ZIP and manifest are preserved under `received/`. All 131 manifest entries were verified against the archive and current matching repository files. Original assistant provenance remains preserved alongside the later author approval.
+
+Run `python Sol_paper/validation_evidence.py` for the [integration analysis](../data/scored/proquest/validation_integration_20261107/analysis.md). The resulting adjudicated historical precision is 169/250 before and 162/214 after the extra verifier. Second-reference assertion capture is 267/463 certain raw matches (57.7–63.1% with possible matches) and 207/463 retained (44.7–48.6%). These identification bounds are separate from the first-reference paired 203-article estimates and do not grade interpretation fields. The full 1,389-event recall log remains remote. Reviewer 2's corrected historical accuracy gap is +1.8 points [-12.8, 16.3], and both original reviewers' corrected gap intervals span zero.
+
+The additional 100 modern cases retain two author-approved assistant passes, with eight differing inclusion decisions; no independent human agreement or 150-case consensus precision is inferred. Historical and modern frames, original validation, joint adjudication, assertion capture, and deterministic economic scoring have separate denominators. No source exports, LOC records, or crisis-window samples were modified or pooled. The paper build includes these results.
