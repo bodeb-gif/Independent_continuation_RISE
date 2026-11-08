@@ -7,5 +7,6 @@
   "standalone_three_pass_compile": true,
   "latex_warnings": [],
   "original_full_recall_log_hash_verified": true,
-  "prior_identified_archive_preserved": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/submission_revision_20261107/before/identified_validation_delivery.zip"
+  "prior_identified_archive_preserved": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/submission_revision_20261107/before/identified_validation_delivery.zip",
+  "private_submission_details_sha256": "086aa1fbd6f55cb251fae9cff416fee302f2e675491cfe3017dead12fe4b1e95"
 }

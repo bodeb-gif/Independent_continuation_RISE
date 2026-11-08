@@ -9,5 +9,22 @@
   "competing_interests": "none",
   "ethics_review": "no review was sought",
   "source": "Explicit author answers in this conversation",
-  "approval_or_exemption_claimed": false
+  "approval_or_exemption_claimed": false,
+  "acknowledged_contributors": [
+    {
+      "name": "Diego Mardian",
+      "affiliation": "Arizona State University",
+      "email": "diegomardian10@gmail.com"
+    },
+    {
+      "name": "Vincent Wang",
+      "affiliation": "Boston University",
+      "email": "vzwang33@gmail.com"
+    },
+    {
+      "name": "Jeremy Liu",
+      "affiliation": "Boston University",
+      "email": "jeremy26@bu.edu"
+    }
+  ]
 }

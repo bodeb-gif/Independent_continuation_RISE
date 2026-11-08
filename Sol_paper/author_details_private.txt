@@ -26,10 +26,16 @@ draft, and review and editing. Computational assistance is disclosed separately.
 ACKNOWLEDGMENTS
 The author thanks Diego Mardian (Arizona State University) for human annotation
 and validation of newspaper forecasts and for comments on the manuscript.
+The author also thanks Vincent Wang and Jeremy Liu (both Boston University)
+for their contributions to the project.
 Diego is acknowledged as a contributor rather than listed as a coauthor, as
 Bode instructed. Both reviewers' scientific roles remain documented in Methods.
-Private contact supplied for Diego: diegomardian10@gmail.com. Omit this email
-from the acknowledgment text.
+
+PRIVATE CONTRIBUTOR CONTACTS
+Diego Mardian - Arizona State University - diegomardian10@gmail.com
+Vincent Wang - Boston University - vzwang33@gmail.com
+Jeremy Liu - Boston University - jeremy26@bu.edu
+Omit these email addresses from the acknowledgment text.
 
 ETHICS AND CONSENT
 The study analyzes previously published newspaper material. Human annotation
