@@ -1,0 +1,64 @@
+file,purpose
+OnlineResource1.tex,Source-free OnlineResource1; retain its explicit frame and uncertainty fields
+README.md,Detailed guide to original supporting data; numbered index is authoritative
+README.txt,Source-free README; retain its explicit frame and uncertainty fields
+additional_modern_approved_passes_anonymous.csv,Source-free additional modern approved passes anonymous; retain its explicit frame and uncertainty fields
+additional_modern_fresh_human_inclusion.csv,Source-free additional modern fresh human inclusion; retain its explicit frame and uncertainty fields
+additional_modern_fresh_human_rescore.csv,"All four scoring variants, both estimators and human response sets"
+additional_modern_pass_counts.csv,Source-free additional modern pass counts; retain its explicit frame and uncertainty fields
+adjudicated_inclusion.csv,Source-free adjudicated inclusion; retain its explicit frame and uncertainty fields
+approved_adjudications_anonymous.csv,Source-free approved adjudications anonymous; retain its explicit frame and uncertainty fields
+archived_reference_recall.csv,Source-free archived reference recall; retain its explicit frame and uncertainty fields
+directional_association.csv,Source-free directional association; retain its explicit frame and uncertainty fields
+directional_blocks.csv,Source-free directional blocks; retain its explicit frame and uncertainty fields
+employment_bands.csv,Source-free employment bands; retain its explicit frame and uncertainty fields
+evidence_map.csv,Source-free evidence map; retain its explicit frame and uncertainty fields
+field_agreement.csv,Source-free field agreement; retain its explicit frame and uncertainty fields
+historical_review_numeric.csv,Anonymous numerical input to all historical review estimators
+historical_scoring_composition.csv,Source-free historical scoring composition; retain its explicit frame and uncertainty fields
+human_agreement.csv,Source-free human agreement; retain its explicit frame and uncertainty fields
+human_recall_completion.csv,Source-free human recall completion; retain its explicit frame and uncertainty fields
+human_rescore_estimates.csv,Source-free human rescore estimates; retain its explicit frame and uncertainty fields
+human_rescore_methods.json,Source-free human rescore methods; retain its explicit frame and uncertainty fields
+labor_targets.csv,Source-free labor targets; retain its explicit frame and uncertainty fields
+modern_economic_comparisons.csv,Source-free modern economic comparisons; retain its explicit frame and uncertainty fields
+modern_field_agreement.csv,Source-free modern field agreement; retain its explicit frame and uncertainty fields
+modern_outcome_distribution.csv,Source-free modern outcome distribution; retain its explicit frame and uncertainty fields
+modern_verification_effects.csv,Source-free modern verification effects; retain its explicit frame and uncertainty fields
+pipeline_documentation.md,"Model versions, retrieval query, archived prompts and deployment limitations"
+provenance_note.pdf,Source-free provenance note; retain its explicit frame and uncertainty fields
+provenance_note.tex,Source-free provenance note; retain its explicit frame and uncertainty fields
+recall_direction_selection.csv,Source-free recall direction selection; retain its explicit frame and uncertainty fields
+recall_direction_selection.pdf,Source-free recall direction selection; retain its explicit frame and uncertainty fields
+recall_direction_selection.tex,Source-free recall direction selection; retain its explicit frame and uncertainty fields
+recall_selection_signal_check.csv,Source-free recall selection signal check; retain its explicit frame and uncertainty fields
+recall_stage_overlap.csv,Source-free recall stage overlap; retain its explicit frame and uncertainty fields
+reproduce_estimators.py,Source-free reproduce estimators; retain its explicit frame and uncertainty fields
+reproduce_figures.py,Source-free reproduce figures; retain its explicit frame and uncertainty fields
+reproduce_review_checks.py,Source-free reproduce review checks; retain its explicit frame and uncertainty fields
+requirements.txt,Source-free requirements; retain its explicit frame and uncertainty fields
+retrieval_processing_note.tex,Source-free retrieval processing note; retain its explicit frame and uncertainty fields
+review_block_t_sensitivity.csv,Main uncertainty sensitivity; all 15 block-t intervals
+review_economic_block_totals.csv,Sufficient block totals to reproduce 15 block-t intervals
+review_era_fisher.csv,Source-free review era fisher; retain its explicit frame and uncertainty fields
+review_era_precision.csv,Main selection era split and supplementary era table
+review_field_agreement.csv,Main meaning section; common support and label exposure for all fields
+review_historical_coverage.csv,Main historical decade coverage figure
+review_historical_estimators.csv,Main human-rescore table; 18 estimator rows
+review_historical_frame_cells.csv,Four known machine-frame cells for portable ratio reproduction
+review_historical_frame_moments.csv,Source-free review historical frame moments; retain its explicit frame and uncertainty fields
+review_interpretation_failures.csv,Main meaning section and Online Resource 1 Table S3
+review_interpretation_waterfall.csv,Ordered decomposition of original-reference supported interpretation
+review_modern_interval_diagnostics.json,Paired sparse-support checks for original and additional modern review
+review_precision_planning.csv,"Illustrative labels needed for five-point half-width, conditional assumptions"
+review_three_category_skill.json,Original-band three-category Peirce scores and exact weighted cells
+reviewer_specific_rescore_primary.csv,Both original reviewers and modern/historical primary estimators
+stated_horizon_topics.csv,Source-free stated horizon topics; retain its explicit frame and uncertainty fields
+supplementary/provenance_note.pdf,Source-free supplementary/provenance note; retain its explicit frame and uncertainty fields
+supplementary/recall_direction_selection.pdf,Source-free supplementary/recall direction selection; retain its explicit frame and uncertainty fields
+topic_adjusted_intervals.csv,Source-free topic adjusted intervals; retain its explicit frame and uncertainty fields
+topic_estimates.csv,Source-free topic estimates; retain its explicit frame and uncertainty fields
+verification_cases_anonymous.csv,Source-free verification cases anonymous; retain its explicit frame and uncertainty fields
+verification_cases_modern_anonymous.csv,Source-free verification cases modern anonymous; retain its explicit frame and uncertainty fields
+verification_effects.csv,Source-free verification effects; retain its explicit frame and uncertainty fields
+verification_tests.csv,Source-free verification tests; retain its explicit frame and uncertainty fields

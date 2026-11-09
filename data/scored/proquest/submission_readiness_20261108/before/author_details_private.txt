@@ -1,0 +1,79 @@
+PRIVATE SUBMISSION DETAILS - QUALITY & QUANTITY
+Keep outside the anonymous manuscript and reviewer-facing ZIP.
+
+ARTICLE TITLE
+Validating newspaper forecasts extracted by a large language model: Selection,
+completeness, meaning, and economic evaluation
+
+AUTHOR AND CORRESPONDING AUTHOR
+Bode Bosell
+Boston University, Boston, Massachusetts, USA
+Email: bodeb@bu.edu
+Sole author; author list and corresponding-author status confirmed by Bode.
+ORCID: not supplied (optional).
+
+FUNDING
+This research received no funding.
+
+COMPETING INTERESTS
+The author declares no financial or non-financial competing interests.
+
+AUTHOR CONTRIBUTIONS
+Bode Bosell: conceptualization, methodology, software, formal analysis,
+investigation, validation, data curation, visualization, writing of the original
+draft, and review and editing. Computational assistance is disclosed separately.
+
+ACKNOWLEDGMENTS
+The author thanks Diego Mardian (Arizona State University) for human annotation
+and validation of newspaper forecasts and for comments on the manuscript.
+The author also thanks Vincent Wang and Jeremy Liu (both Boston University)
+for their contributions to the project.
+Diego is acknowledged as a contributor rather than listed as a coauthor, as
+Bode instructed. Both reviewers' scientific roles remain documented in Methods.
+
+PRIVATE CONTRIBUTOR CONTACTS
+Diego Mardian - Arizona State University - diegomardian10@gmail.com
+Vincent Wang - Boston University - vzwang33@gmail.com
+Jeremy Liu - Boston University - jeremy26@bu.edu
+Omit these email addresses from the acknowledgment text.
+
+ETHICS AND CONSENT
+The study analyzes previously published newspaper material. Human annotation
+was conducted by the author and a collaborator. No institutional ethics review
+was sought. No ethics approval or exemption is claimed.
+
+DATA AND CODE ACCESS
+The submission includes source-free comparison tables, a categorical recall
+decision log, analysis code references, and reproducible figure materials.
+Licensed newspaper text and quotations remain in ProQuest TDM Studio and require
+authorized access. The research repository and archived source hashes preserve
+lineage; no unrestricted public access to licensed article text is offered.
+A permanent public deposition identifier and anonymous repository URL have not
+been supplied. Online Resources 1-3 provide the reviewer-facing materials.
+
+REVIEWER PROTOCOL
+Reviewer 1: Bode Bosell. Machine labels were exposed for the first 100 historical
+candidate comparisons; later historical and modern batches concealed them.
+Reviewer 2: Diego Mardian. His protocol excludes claim-level machine labels,
+reviewer 1's labels and realized outcomes, with prior exposure to aggregate
+summaries. Both independently annotated the same 215 whole articles. Both
+practiced interpreting historical newspaper language and difficult OCR.
+The follow-up response sets are completed human responses. The original archive
+metadata and separate attribution records are retained; the reviewer-facing
+supplement contains the short provenance note.
+
+COMPUTATIONAL ASSISTANCE
+Language models support extraction, verification, and source matching. The
+archived implementation uses GPT-4o mini; the separately logged additional
+verifier uses GPT-4o-mini-2024-07-18. GPT-4o-2024-08-06 performed first-reference matching and field grading.
+OpenAI Codex performed second-reference matching, source reassessment, and
+coding/writing assistance; its matching runtime model snapshot is unrecorded.
+An AI coding and writing assistant supported
+analysis implementation, figure generation, drafting, and editorial checks.
+The author is responsible for source interpretation and the final manuscript.
+
+SUBMISSION HANDOFF
+Enter the sole author's identity, funding, interests, contributions,
+acknowledgments, and ethics information in the submission portal's designated
+private fields. Keep this worksheet separate from the anonymous review package.
+The author must approve the revised manuscript before actual submission.

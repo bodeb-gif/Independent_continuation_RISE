@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\caption{Exploratory historical directional association under machine interpretations}\label{tab:directional}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Measure & Markets & Prices\\\midrule
+Directional claims & 24,466 & 20,670\\
+Forecasts predicting a rise & 49.6\% & 59.8\%\\
+Outcomes that rise & 70.0\% & 91.3\%\\
+Rise after an up forecast & 69.7\% & 92.7\%\\
+Rise after a down forecast & 70.3\% & 89.3\%\\
+True-skill statistic & $-0.007$ & 0.103\\
+Pointwise 95\% interval & [$-0.065$, 0.019] & [0.038, 0.189]\\\bottomrule
+\end{tabularx}
+\solnote{Claim weights, sign-only outcomes, flat forecasts and exactly flat outcomes excluded. Original eligible price and market supports include inferred/default horizons. The statistic is $P(\widehat y=\mathrm{up}\mid y=\mathrm{up})+P(\widehat y=\mathrm{down}\mid y=\mathrm{down})-1$. Intervals use 23 market and 21 price five-year blocks with 20,000 draws; exploratory, pointwise, conditional on machine interpretations. No independent-claim Pesaran--Timmermann significance test is asserted.}
+\end{table}

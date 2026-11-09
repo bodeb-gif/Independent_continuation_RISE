@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\caption{Human-reference precision and the tradeoff from additional verification}\label{tab:precision}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+& \multicolumn{2}{c}{Historical} & \multicolumn{2}{c}{Modern}\\
+Measure & Reviewer 1 & Reviewer 2 & Reviewer 1 & Reviewer 2\\\midrule
+Accepted before & 177/250 & 171/250 & 35/50 & 33/50\\
+Accepted after & 166/214 & 164/214 & 32/43 & 31/43\\
+Precision before & 70.8\% & 68.4\% & 70.0\% & 66.0\%\\
+Precision after & 77.6\% & 76.6\% & 74.4\% & 72.1\%\\
+Gain, percentage points & 6.8 & 8.2 & 4.4 & 6.1\\
+95\% interval for gain & $[3.8,\,10.0]$ & $[5.2,\,11.6]$ & --- & ---\\
+Invalid removed & 25 & 29 & 4 & 5\\
+Accepted lost & 11 & 7 & 3 & 2\\
+Accepted retention & 93.8\% & 95.9\% & 91.4\% & 93.9\%\\\bottomrule
+\end{tabularx}
+\solnote{Historical: 250 sampled, 214 retained; modern: fifty sampled, 43 retained. Estimates are frame-specific. Reviewer 1's historical unclear decision counts as invalid; counting it as valid gives 71.2\% before, 78.0\% after, and a gain of 6.8 points [3.9, 10.1]. Historical intervals use paired article-cluster resampling within review batches. Modern gains are descriptive, without a significance claim. Retention conditions on accepted sampled candidates.}
+\end{table}

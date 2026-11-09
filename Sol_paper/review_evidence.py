@@ -39,6 +39,7 @@ def assemble_review():
     axes[0].set(xticks=x,xticklabels=labels,ylabel='Candidates (thousands)',xlabel='Decade start');axes[0].legend(frameon=False,fontsize=8)
     axes[1].bar(x,c.reviewed_candidates,color='#163d50');axes[1].set(xticks=x,xticklabels=labels,ylabel='Reviewed candidates',xlabel='Decade start')
     fig.savefig(HERE/'figures/historical_coverage.pdf');plt.close(fig)
+    shutil.copyfile(HERE/'figures/historical_coverage.pdf',SUPP/'historical_coverage.pdf')
     # Portable, anonymized numerical inputs. No article prose, IDs, or personal metadata.
     scores=pd.read_csv(DATA/'historical_review_scores.csv')[['reviewer','stratum','a','G','Y','B','mG','mY','mB']]
     scores.to_csv(SUPP/'historical_review_numeric.csv',index=False)
@@ -71,7 +72,7 @@ print('Reproduced all 18 historical estimator rows and intervals.')
 '''
     (SUPP/'reproduce_estimators.py').write_text(portable)
     # One editable supplement, S1 and S2 are incorporated as complete existing exhibits.
-    doc=[r'\documentclass[10pt]{article}',r'\usepackage[T1]{fontenc}',r'\usepackage[margin=.8in]{geometry}',r'\usepackage{booktabs,tabularx,amsmath,microtype,pdfpages}',r'\usepackage[pdfauthor={},pdftitle={Online Resource 1: Supplementary results and methods}]{hyperref}',r'\setlength{\emergencystretch}{2em}',r'\newcommand{\solnote}[1]{\par\smallskip{\footnotesize\textit{Notes:} #1\par}}',r'\begin{document}',r'\renewcommand{\thetable}{S\arabic{table}}\setcounter{table}{2}',r'\includepdf[pages=-]{supplementary/recall_direction_selection.pdf}',r'\includepdf[pages=-]{supplementary/provenance_note.pdf}',r'\section*{S3. Interpretation failures and human benchmarks}']
+    doc=[r'\documentclass[10pt]{article}',r'\usepackage[T1]{fontenc}',r'\usepackage[margin=.8in]{geometry}',r'\usepackage{booktabs,tabularx,amsmath,microtype,pdfpages}',r'\usepackage[pdfauthor={},pdftitle={Online Resource 1: Supplementary results and methods}]{hyperref}',r'\setlength{\emergencystretch}{2em}',r'\newcommand{\solnote}[1]{\par\smallskip{\footnotesize\textit{Notes:} #1\par}}',r'\begin{document}',r'\renewcommand{\thetable}{S\arabic{table}}\setcounter{table}{2}\renewcommand{\thefigure}{S\arabic{figure}}',r'\includepdf[pages=-,pagecommand={\thispagestyle{plain}}]{supplementary/recall_direction_selection.pdf}',r'\includepdf[pages=-,pagecommand={\thispagestyle{plain}}]{supplementary/provenance_note.pdf}',r'\section*{S3. Interpretation failures and human benchmarks}']
     failures=pd.read_csv(DATA/'interpretation_failures.csv').query("stage=='verified'")
     rows=[[r.field,int(r.applicable_n),int(r.incorrect),int(r.unclear),int(r.not_assessable),int(r.correct)] for r in failures.itertuples()]
     doc.append(table('Applicable interpretation fields among 273 retained matches','tab:s3',['Field','Applicable','Incorrect','Unclear','Unassessable','Correct'],rows,'Failures overlap. All 532 reference forecasts form the supported-interpretation denominator. In a fixed target, direction, scope, horizon, condition ordering: 259 undetected; 9, 20, 52, 112 and 0 first failures; 80 fully supported. These field grades use GPT-4o-2024-08-06 matching, distinct from candidate-level human agreement.'))
@@ -82,7 +83,7 @@ print('Reproduced all 18 historical estimator rows and intervals.')
             a=era[(era.era==era_key)&(era.reviewer==reviewer)].set_index('stage')
             rows.append([era_key.replace('_','--'),reviewer[-1],f'{int(a.loc["before","include"])}/{int(a.loc["before","n"])}',f'{int(a.loc["after","include"])}/{int(a.loc["after","n"])}',f'{100*a.loc["before","drop_rate"]:.1f}\\%'])
     doc.append(table('Era-specific historical candidate precision','tab:era',['Era','Reviewer','Before','After','Dropped'],rows,'Unclear counts as invalid. Pre-1970 includes 45 cases, later years 205. Exploratory pre-filter Fisher p=0.0064 and 0.0078; post-filter p=0.1766 and 0.1887. No adjustment across the wider analysis or causal era claim.'))
-    doc.extend([r'\clearpage\section*{S4. Ratio correction, tuning and sparse paired support}',r'''Let $h_G=aG$, $h_X=aX$ be human eligibility and numerator scores, and $m_G,m_X$ the machine equivalents. Write $H=T_H(h_G)$, $K=T_H(h_X)$, $\delta_G=T_F(m_G)-T_M(m_G)$ and $\delta_X=T_F(m_X)-T_M(m_X)$. The corrected ratio is $\theta_\lambda=(K+\lambda\delta_X)/(H+\lambda\delta_G)$. Human-only and full DSL set $\lambda=0,1$.
+    doc.extend([r'\clearpage\section*{S4. Ratio correction, tuning and sparse paired support}',r'''Let $h_G=aG$, $h_X=aX$ be human eligibility and numerator scores, and $m_G,m_X$ the machine equivalents. Write $H=T_H(h_G)$, $K=T_H(h_X)$, $\delta_G=T_F(m_G)-T_M(m_G)$ and $\delta_X=T_F(m_X)-T_M(m_X)$. The corrected ratio is $\theta_\lambda=(K+\lambda\delta_X)/(H+\lambda\delta_G)$. Human-only and full DSL set $\lambda=0,1$. Correctness numerators are zero outside eligibility; for the paired gap, $X=Y-B$ with both $Y$ and $B$ already incorporating eligibility.
 
 For stratum $s$, population size $N_s$, reviewed sample $n_s$ and sampling fraction $f_s=n_s/N_s$, define the design covariance functional
 \[
@@ -107,6 +108,9 @@ This is a design-aware estimating-equation sensitivity inspired by PPI++, not th
     doc.append(r'''For planning only, scaling the present historical standard errors as $n^{-1/2}$ gives approximately 706--708 reviewed labels for a five-point 95\% half-width using the tuned estimator, 977--983 human-only and 2,114--2,166 full DSL. These are labels drawn from the retained scoring frame, including ineligible candidates. They assume unchanged composition, eligibility and surrogate quality, no reviewer error and the same sampling design. They are neither a power calculation nor a guarantee of era/topic precision. Stratification or targeted early-era recruitment requires a new probability design and weights.
 
 For the three-category diagnostic, joint weighted frequencies have forecast rows and outcome columns ordered economic improvement (including falling unemployment), flat, economic deterioration (including rising unemployment). The score is $(\mathrm{trace}(P)-f^\top o)/(1-o^\top o)$. It retains all original categories and outcomes, including the early business proxy. The score is undefined for a degenerate observed distribution. Source-free cells in Online Resource 2 reproduce each value; no uncertainty or significance claim is attached.''')
+    doc.append((HERE/'supplementary/retrieval_processing_note.tex').read_text())
+    doc.append(r'\graphicspath{{figures/}{supplementary/}}')
+    doc.append((HERE/'supplementary/additional_comparisons.tex').read_text())
     doc.append(r'\end{document}')
     (HERE/'OnlineResource1.tex').write_text('\n\n'.join(doc)+'\n')
     return dict(historical_estimators=18,common_human_candidates=166,source_exports_modified=False)

@@ -1,0 +1,57 @@
+{
+  "observed_date": "2026-11-08",
+  "dataset": "allnews",
+  "citation_archive": "/Users/bodebosell/Downloads/citation.csv.zip",
+  "citation_sha256": "85c549b1b2970f6a88a975b810b23ed2c56ee96037e9261ec7e3ac4f42cf29dc",
+  "metadata_rows": 156436,
+  "metadata_unique_ids": 156436,
+  "raw_unique_ids": 156435,
+  "intersection": 156435,
+  "metadata_ids_absent_from_raw": [
+    "398428741"
+  ],
+  "raw_ids_absent_from_metadata": [],
+  "verified_ids_absent_from_metadata": [],
+  "missing_article_metadata": [
+    {
+      "GOID": "398428741",
+      "Date": "1995-01-03",
+      "Source Type": "Newspapers",
+      "Publication ID": "10482",
+      "Publication Title": "Wall Street Journal"
+    }
+  ],
+  "metadata_publication_titles": {
+    "Chicago Tribune (1963-1996)": 10507,
+    "The Washington Post  (1974-)": 11821,
+    "Los Angeles Times (1886-1922)": 653,
+    "Los Angeles Times (1923-1995)": 25058,
+    "New York Times  (1923-)": 31080,
+    "The Washington Post  (1923-1954)": 3799,
+    "The Washington Post  (1877-1922)": 1313,
+    "Boston Globe (1960-)": 5905,
+    "The Christian Science Monitor": 1754,
+    "New York Times  (1857-1922)": 2318,
+    "Wall Street Journal": 27358,
+    "Intellect": 1,
+    "Los Angeles Times (1996-)": 7367,
+    "Chicago Daily Tribune (1923-1963)": 3768,
+    "Barron's": 1783,
+    "Boston Globe (2008-)": 1370,
+    "Chicago Daily Tribune (1872-1922)": 1016,
+    "The Christian Science Monitor (pre-1997 Fulltext)": 501,
+    "Daily Boston Globe (1928-1960)": 3740,
+    "Boston Daily Globe (1923-1927)": 405,
+    "Chicago Tribune (1997-)": 3243,
+    "The Washington Post (2008-)": 1797,
+    "New York Times (2008-)": 1960,
+    "Barron's  (1921-1942)": 1297,
+    "The Los Angeles Times (2008-)": 2891,
+    "Barron's National Business and Financial Weekly  (1942-1987)": 2626,
+    "USA Today": 89,
+    "Barron's National Business and Financial Weekly": 166,
+    "Boston Daily Globe (1872-1922)": 850
+  },
+  "claim_article_date_mismatches": 0,
+  "limitations": "Current dashboard citation metadata independently joins to all historical raw IDs; it is not an immutable production-run log."
+}

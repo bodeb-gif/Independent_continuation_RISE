@@ -1,0 +1,25 @@
+{
+  "main": {
+    "runs": 3,
+    "pdf_text_matches": true,
+    "warnings": []
+  },
+  "OnlineResource1": {
+    "runs": 2,
+    "pdf_text_matches": true,
+    "warnings": []
+  },
+  "reproduce_estimators.py": {
+    "returncode": 0,
+    "output": "Reproduced all 18 historical estimator rows and intervals."
+  },
+  "reproduce_review_checks.py": {
+    "returncode": 0,
+    "output": "Verified all 15 block-t intervals, three-category scores, field tables, interpretation decomposition, era counts and planning arithmetic; reproduced coverage figure."
+  },
+  "reproduce_figures.py": {
+    "returncode": 0,
+    "output": "Precision counts, selection table and directional block intervals verified; both figures reproduced."
+  },
+  "zip_sha256": "5ab601c26b3ab24543049faae9fba9dced21822f928a39a045780c6a4dc610e2"
+}

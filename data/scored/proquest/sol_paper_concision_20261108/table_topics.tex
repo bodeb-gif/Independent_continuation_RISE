@@ -1,0 +1,13 @@
+\begin{table}[htbp]
+\caption{Historical accuracy under machine interpretations, with locally adjusted intervals}\label{tab:topics}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Population & Accuracy & Baseline & Gap, pp & Adjusted interval, pp\\\midrule
+Business & 41.3\% & 53.7\% & $-12.4$ & [$-27.7$, 3.8]\\
+Markets & 38.7\% & 58.3\% & $-19.6$ & [$-34.7$, $-0.4$]\\
+Prices & 46.0\% & 74.5\% & $-28.6$ & [$-36.5$, $-14.1$]\\
+Employment & 36.7\% & 23.0\% & 13.7 & [$-5.1$, 32.5]\\
+All topics & 40.9\% & 53.6\% & $-12.7$ & [$-26.0$, 1.4]\\\bottomrule
+\end{tabularx}
+\solnote{Five-year paired calendar-block intervals after local adjustment for five populations and three block lengths. Includes inferred/default horizons and the early business recession proxy, unlike the narrower matched exercises. One-million-draw refinement. Topic weights and the all-topic population are defined separately. Interval coverage is approximate and conditional on the labels, scoring rules, and block assumptions. The adjustment covers the stated local family.}
+\end{table}

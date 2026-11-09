@@ -1,0 +1,44 @@
+{
+  "author": "Bode Bosell",
+  "acknowledged_contributors": [
+    "Diego Mardian",
+    "Vincent Wang",
+    "Jeremy Liu"
+  ],
+  "all_names_on_first_page": true,
+  "words_including_references": 7149,
+  "pages": 20,
+  "scientific_body_unchanged_except_named_reviewers": true,
+  "journal_source_hashes_unchanged": true,
+  "private_contributor_emails_excluded": true,
+  "source_hashes": {
+    "main.tex": "4469b45211c7785a850d7cc5f735097c9da6dccbd0d266ab4676a9f1b907d448",
+    "references.tex": "b10647ddf7b70cab1172e37ff1dba7f8219eaf07bd10c223790c9a6b06f8eea8",
+    "evaluation_framework.tex": "9939da4e64bfe7a1a4f65e10b4cdb67bd85cf8b96561336e93a232b743070c1b",
+    "review_agreement_tables.tex": "48f6038da33ed38de60fa4e8de2145b60496d41ea1ad7177efa114efba847d8c",
+    "review_estimator_table.tex": "2cece72de67dff00344c8fb403ab4615c48b7c2b2181eec7ef2c5aa79251feb7",
+    "sn-jnl.cls": "36d0c3273a59d48dc6a9c7b080dfa1ec50dc10229d8751568d1f2e490ffa5ecc",
+    "manuscript.pdf": "6776e5da49788bbf7f92911170a781500f0e7d807f34fb2078142feef61d6deb",
+    "OnlineResource1.tex": "14ecec306e9fa83a0a9cbb7829ed24c0aa8f298d113f7828ff8264a312e539b9",
+    "OnlineResource1.pdf": "4fb783becf67e8e898e5d00b1371a2631b4d29f3f11092e86f003bc8b4041ea7",
+    "OnlineResource2.zip": "7a21290fa1e2272825e1bace39e72aba40d94ace519185e9c80271dce620b205",
+    "OnlineResource3.zip": "f5cd1427f2a95a14197aad3aeb9bb0eff5a7d29b819280d0ed9f4cbc08d167f7",
+    "anonymous_submission.zip": "efebe4d8b2682c2b2ec7c1f14fa6a259166ceccc164d1dbdfc8dcb51cce03573",
+    "author_details_private.txt": "578e45e0d0de839f4e6f1c4076942b7a00734191d9d9d98f17171a7d72e443c8"
+  },
+  "pdf_sha256": "010b2b8efad7002891bf93930899552fbc71ec23ed4bb65a5feae4dd449199df",
+  "zip_sha256": "c03a5f0c3512881d6bcd0a5cdde58de8c074b47352a307b73212cddc31694b00",
+  "project_directory": "/Users/bodebosell/Documents/GitHub/Bode_Econ/Sol_paper/yale_stem",
+  "independent_main_compile_matches": true,
+  "independent_supplement_compile_matches": true,
+  "independent_replication_supplement_compile_matches": true,
+  "numerical_and_code_files_unchanged": 52,
+  "original_data_and_evidence_files_unchanged": 290,
+  "recursively_checked_archive_entries": 91,
+  "original_downloads_unchanged": true,
+  "outputs": {
+    "/Users/bodebosell/Downloads/Bode_Bosell_Yale_STEM_Overleaf_2026-11-08.zip": "c03a5f0c3512881d6bcd0a5cdde58de8c074b47352a307b73212cddc31694b00",
+    "/Users/bodebosell/Downloads/Bode_Bosell_Yale_STEM_Research_Paper_2026-11-08.pdf": "010b2b8efad7002891bf93930899552fbc71ec23ed4bb65a5feae4dd449199df",
+    "/Users/bodebosell/Downloads/Bode_Bosell_Yale_STEM_Supplement_2026-11-08.pdf": "a6b5378791c20fa2b2588e07bc527dd199dc685d04d04a3d8cde492daa7365f8"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "observed_date": "2026-11-08",
+  "method": "Authenticated TDM Studio dashboard and Jupyter terminal, operated through native Chrome UI. Local record of values read from the remote audit output; this is not a downloaded copy of the complete original logs.",
+  "remote_audit_path": "/home/ec2-user/SageMaker/election_arm/provenance_audit_20261108.json",
+  "source_files_unchanged": true,
+  "model_calls": 0,
+  "datasets": {
+    "historical": {
+      "name": "allnews",
+      "start": "1900-01-01",
+      "end": "2010-12-31",
+      "created": "2026-07-29",
+      "retrieved_ids": 156436
+    },
+    "modern": {
+      "name": "moderndayreal",
+      "start": "2011-01-01",
+      "end": "2026-09-01",
+      "created": "2026-09-16",
+      "retrieved_ids": 46248
+    }
+  },
+  "query": "(recession OR downturn OR depression OR recovery OR slump) NEAR/10 (predict* OR expect* OR forecast* OR outlook OR likely OR coming OR ahead OR fear*)",
+  "logs_found": [
+    "run.log",
+    "batch.log",
+    "verify.log",
+    "moderndayreal.log",
+    "modern_autorun.log",
+    "corpus.log",
+    "forever.log",
+    "parse.log"
+  ],
+  "log_directory": "/home/ec2-user/SageMaker/election_arm/",
+  "historical_parser": {
+    "source_xmls": 156436,
+    "written_records": 156436,
+    "skipped_unparseable_or_empty": 0,
+    "annual_shards": 111
+  },
+  "current_vm_historical": {
+    "source_ids": 156436,
+    "prediction_ids": 156436,
+    "prediction_rows": 529818,
+    "candidate_claims": 488702,
+    "retained_rows": 315203,
+    "retained_claims": 274087,
+    "rejected_claims": 214615,
+    "retained_ids": 146721,
+    "rejected_only_articles": 9715,
+    "unassigned_candidate_records": 0,
+    "extra_final_candidate_records": 0
+  },
+  "historical_frozen_reconciliation": {
+    "missing_article_id": "398428741",
+    "article_date": "1995-01-03",
+    "publication": "Wall Street Journal",
+    "recorded_failure": "giving up on 398428741 after retries (left unmarked; will retry next run)",
+    "failure_present_in_logs": [
+      "batch.log",
+      "modern_autorun.log",
+      "forever.log"
+    ],
+    "later_candidate_claims": 42,
+    "later_retained_claims": 17,
+    "later_rejected_claims": 25,
+    "later_article_included_in_paper": false,
+    "all_222_frozen_exports_reproduced_after_filtering_article": true,
+    "filtered_raw_inventory_sha256": "8ec5d222620511e431034efee894b8e3f4a50f547a9d74a538eeb96e953e71bf",
+    "filtered_retained_inventory_sha256": "e71cc182b7d4da1582fdc7074a523312defdcb81e99eef5cb60bd0c748d7185e",
+    "frozen_raw_articles": 156435,
+    "frozen_candidate_claims": 488660,
+    "frozen_retained_claims": 274070,
+    "reconstructed_rejected_claims": 214590,
+    "rejected_only_articles": 9715
+  },
+  "modern_reconciliation": {
+    "source_ids": 46248,
+    "prediction_ids": 46248,
+    "prediction_rows": 187240,
+    "candidate_claims": 174684,
+    "retained_rows": 124189,
+    "retained_claims": 91118,
+    "rejected_claims": 83566,
+    "retained_ids": 44120,
+    "rejected_only_articles": 2063,
+    "unpropagated_empty_records": 65,
+    "unpropagated_empty_article_ids": 65,
+    "unpropagated_empty_year": 2011,
+    "unpropagated_records_all_no_predictions": true,
+    "unassigned_candidate_records": 0,
+    "extra_final_candidate_records": 0,
+    "retained_export_inventory_sha256": "d875618b67204486bc2e79729302fd17be3a1f7039fd79b3d785bbc0fa391ca8",
+    "all_16_retained_exports_match_local": true
+  },
+  "modern_manifest_checks": {
+    "remote_manifest_path": "modern_export_2011_2026_20261020/manifest.json",
+    "source_files_checked": 64,
+    "source_mismatches": [],
+    "code_files_checked": 5,
+    "code_mismatches": [],
+    "source_hash_dictionary_sha256": "c1ec24f4ce65c38b76b25cad7ff34632ba8715e48716773d7af252015002db58",
+    "code_hash_dictionary_sha256": "72525340720e637f77abde66eca8f1d28563e294bb1af0a0d240bea206172f4d",
+    "hash_dictionaries_match_local_manifest": true,
+    "note": "The full local manifest has added metadata and a different file hash; its source/code dictionaries match the remote original."
+  },
+  "model_alias_observed": "gpt_4o_mini",
+  "remaining_limits": [
+    "Exact backend model snapshots are not fixed by a proxy alias.",
+    "Complete historical prompt/deployment and per-request histories are not recovered.",
+    "Current saved-dataset metadata is not an immutable original search receipt.",
+    "Record reconciliation does not measure query recall, archive coverage or semantic correctness of no-prediction markers."
+  ],
+  "comparison_algorithm": "Within each annual shard, compare Counters of SHA-256 hashes of complete candidate JSON serialized with sorted keys and compact separators, omitting only verify_reason. Exclude no_predictions records from candidate comparison. Export inventory digest uses sorted filename + space + file SHA-256 lines joined by LF, without a trailing LF."
+}

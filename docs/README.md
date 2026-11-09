@@ -1,6 +1,8 @@
 # Research documentation index
 
-The active analysis uses annual ProQuest economy claims, 1900–2010. Start with
+The economics paper uses annual ProQuest economy claims for 1900–2010 and the
+authorized, validated 2011–2026 extension, reported separately. Start with the
+[economics submission plan](publication/ECONOMICS_SUBMISSION_20261108.md) and
 [PROQUEST_ANALYSIS.md](PROQUEST_ANALYSIS.md). The [paper workspace](../paper/README.md)
 holds the existing manuscript, concept and literature files.
 

@@ -1,0 +1,46 @@
+{
+  "selection": "Purposive, task-relevant published articles; not systematic or representative",
+  "consulted": "Publisher HTML: abstract and relevant methods, validation/results, discussion, bibliographic metadata",
+  "articles": [
+    {
+      "citation_key": "haselmayer2017",
+      "doi": "10.1007/s11135-016-0412-4",
+      "url": "https://link.springer.com/article/10.1007/s11135-016-0412-4",
+      "accepted": null,
+      "first_published": "2016-09-21",
+      "issue_year": 2017
+    },
+    {
+      "citation_key": "sebok2022",
+      "doi": "10.1007/s11135-021-01287-4",
+      "url": "https://link.springer.com/article/10.1007/s11135-021-01287-4",
+      "accepted": "2021-11-30",
+      "first_published": "2021-12-17",
+      "issue_year": 2022
+    },
+    {
+      "citation_key": "goyanes2025",
+      "doi": "10.1007/s11135-025-02199-3",
+      "url": "https://link.springer.com/article/10.1007/s11135-025-02199-3",
+      "accepted": "2025-05-08",
+      "first_published": "2025-06-20",
+      "issue_year": 2025
+    },
+    {
+      "citation_key": "guenduez2026",
+      "doi": "10.1007/s11135-025-02357-7",
+      "url": "https://link.springer.com/article/10.1007/s11135-025-02357-7",
+      "accepted": "2025-08-17",
+      "first_published": "2025-09-15",
+      "issue_year": 2026
+    },
+    {
+      "citation_key": "boi2026",
+      "doi": "10.1007/s11135-026-02894-9",
+      "url": "https://link.springer.com/article/10.1007/s11135-026-02894-9",
+      "accepted": "2026-05-28",
+      "first_published": "2026-06-10",
+      "issue_year": 2026
+    }
+  ]
+}

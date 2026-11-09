@@ -295,6 +295,9 @@ def compile_paper():
     counted = subprocess.run([counter, "-merge", "-sum=1,1,1,0,0,0,0", "-brief", "main.tex"],
                              cwd=HERE, capture_output=True, text=True, check=True)
     words = int(re.search(r"^(\d+): File:", counted.stdout, re.M).group(1))
+    counted_total = subprocess.run([counter, "-merge", "-incbib", "-sum=1,1,1,0,0,0,0", "-brief", "main.tex"],
+                                   cwd=HERE, capture_output=True, text=True, check=True)
+    total_words = int(re.search(r"^(\d+): File:", counted_total.stdout, re.M).group(1))
     source = (HERE / "main.tex").read_text()
     abstract = re.search(r"\\abstract\{(.*?)\}\s*\\keywords", source, re.S).group(1)
     abstract = re.sub(r"\\[A-Za-z]+", "", abstract)
@@ -309,7 +312,9 @@ def compile_paper():
     receipt = dict(pages=len(document), citation_keys=len(keys), all_references_cited=True,
                    abstract_words=abstract_words, keyword_count=len(keywords), abstract_minus_fonts=minus_fonts,
                    manuscript_words=words,
-                   word_count_convention="Abstract, prose, headings, captions, table text and notes; references and symbolic mathematics excluded",
+                   manuscript_words_including_references=total_words,
+                   reference_words=total_words-words,
+                   word_count_convention="Both counts include abstract, prose, headings, captions, table text and notes; the total additionally includes references. Symbolic mathematics and separate online resources are excluded. These are editorial counts, not a claimed journal counting rule.",
                    author_metadata_empty=True, drafting_prompts_absent=True, warnings=warnings,
                    pdf_sha256=sha(HERE / "manuscript.pdf"))
     (OUT / "build_receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")

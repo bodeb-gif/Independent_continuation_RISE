@@ -1,0 +1,3 @@
+population,weighting,metric,contrast,estimate,article_low,article_high,article_valid_draws,block_low,block_high,block_valid_draws,n_common,n_detected,unreadable_machine_directions
+national_business,claim,net_direction,verified_detected_minus_reference,-0.07329545454545454,-0.20104554454438633,0.05214566566915552,5000,-0.17836108853853572,0.0790696176747825,5000,,,
+national_business,fixed_reference_article,net_direction,verified_detected_minus_reference,-0.14311213143506515,-0.30155530736895003,0.011005467329286483,5000,-0.26805647723451026,0.03891070009993367,5000,,,

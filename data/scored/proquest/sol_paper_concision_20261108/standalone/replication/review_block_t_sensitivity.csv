@@ -1,0 +1,16 @@
+topic,block_years,n_claims,n_articles,n_blocks,estimate,se,low,high,method
+all_topics,2,175855,76851,56,-0.12698143328718986,0.04335475257649532,-0.2600295221318647,0.006066655557485007,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+all_topics,5,175855,76851,23,-0.12698143328718986,0.0484723819639516,-0.28649859010075684,0.032535723526377125,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+all_topics,10,175855,76851,12,-0.12698143328718986,0.06432853601823806,-0.36681715817944055,0.11285429160506083,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+employment,2,18196,13453,32,0.13727329281387857,0.0829403818806263,-0.12647862295603596,0.4010252085837931,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+employment,5,18196,13453,14,0.13727329281387857,0.064770888174151,-0.09485516771012248,0.3694017533378796,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+employment,10,18196,13453,8,0.13727329281387857,0.0776772179695578,-0.20103235403968006,0.4755789396674372,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+general_business,2,109582,58115,56,-0.12365018885553722,0.04955312334786745,-0.27571998434302325,0.028419606631948785,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+general_business,5,109582,58115,23,-0.12365018885553722,0.05489738626772545,-0.3043113121408807,0.05701093442980626,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+general_business,10,109582,58115,12,-0.12365018885553722,0.06870278294502086,-0.37979439436120055,0.13249401665012614,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+markets,2,25546,16159,56,-0.1958753122822908,0.05097105915076856,-0.35229650265659046,-0.039454121907991135,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+markets,5,25546,16159,23,-0.1958753122822908,0.06158456426858306,-0.3985431861869116,0.006792561622329996,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+markets,10,25546,16159,12,-0.1958753122822908,0.08199858194295531,-0.5015901716232474,0.1098395470586658,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+prices,2,22531,16098,50,-0.2857424656623315,0.029485333946962514,-0.3767325863162149,-0.19475234500844812,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+prices,5,22531,16098,21,-0.2857424656623315,0.03607411677913033,-0.40589241335789517,-0.16559251796676788,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory
+prices,10,22531,16098,11,-0.2857424656623315,0.04692927422142495,-0.46535663555193474,-0.10612829577272834,CR1 nonoverlapping calendar-block score variance; t_(blocks-1); Bonferroni family=15; exploratory

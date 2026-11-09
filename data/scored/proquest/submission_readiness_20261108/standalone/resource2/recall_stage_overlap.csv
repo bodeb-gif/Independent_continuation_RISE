@@ -1,0 +1,3 @@
+population,reference_forecasts,reference_articles,both,raw_only,retained_only,neither,net_detection_reduction
+original_reference,532,148,271,69,2,190,67
+supported_subset_sensitivity,319,111,185,33,0,101,33

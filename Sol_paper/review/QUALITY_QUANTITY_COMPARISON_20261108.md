@@ -1,0 +1,62 @@
+# Comparison with published Quality & Quantity papers
+
+Reviewed November 7–8, 2026. Manuscript: `Sol_paper/main.tex`, including its current human-validation and modern-period results. The original manuscript, PDF, and submission ZIP are preserved in `data/scored/proquest/quality_quantity_benchmark_20261107/before/`.
+
+**Assessment: 7.0/10 before revision; 7.5/10 after revision for submission readiness.** The paper is a plausible methodological contribution to this journal. Its empirical audit is substantial, but the general contribution needed a clearer question and a more usable explanation of what each validation result permits. The revision improves those aspects. It does not repair the remaining limits of the research design or establish acceptance odds.
+
+## What was compared
+
+This is a purposive comparison with five published articles closely related to human validation, automated text analysis, and reusable research workflows. I examined their publisher-hosted abstracts and relevant methods, validation/results, and discussion sections. It is not a systematic review or a representative sample of everything the journal accepts. Published articles establish that these kinds of contributions have appeared in the journal; their features do not reveal why editors accepted them. No private referee reports or rejected manuscripts were available.
+
+| Published comparator | Publication/acceptance evidence | Methodological lesson and comparison with your paper |
+|---|---|---|
+| Haselmayer & Jenny, **“Sentiment analysis of political communication: combining a dictionary approach with crowdcoding”** (2017), 51:2623–2646. [Publisher article](https://link.springer.com/article/10.1007/s11135-016-0412-4) | Published online September 21, 2016; November 2017 issue. The inspected article page does not report an acceptance date. | Develops a domain-specific dictionary, validates against expert coding on 200 sentences, and compares alternative dictionaries. It makes the construct-to-measure link concrete. Your paper has a valuable counterpart in its target/horizon checks, but the transferable lesson should be as easy to identify. Its sentence-level validation percentages are not directly comparable to your source-assertion recovery rates. |
+| Sebők, Kacsuk & Máté, **“The (real) need for a human touch: testing a human–machine hybrid topic classification workflow on a New York Times corpus”** (2022), 56:3621–3643. [Publisher article](https://link.springer.com/article/10.1007/s11135-021-01287-4) | Accepted November 30, 2021; published December 17, 2021. | Compares classification workflows on 28,548 newspaper documents and separates precision, recall, and validation effort. Its practical decision is clear: how to allocate human work. Your audit also identifies where human attention matters, particularly scope and horizon, but does not compare alternative extraction systems or establish an optimal review budget. Frame it as a diagnostic method. |
+| Goyanes, Lopezosa & Jordá, **“Thematic analysis of interview data with ChatGPT: designing and testing a reliable research protocol for qualitative research”** (2025), 59:5491–5510. [Publisher article](https://link.springer.com/article/10.1007/s11135-025-02199-3) | Accepted May 8, 2025; published June 20, 2025. | Demonstrates a six-phase protocol with 30 interviews and an explicit review/validation phase. Readers can see the steps to repeat. Your paper has more extensive numerical uncertainty analysis, but originally left more work to readers to translate findings into their own procedure. The added application subsection addresses that gap without claiming a validated universal protocol. |
+| Guenduez et al., **“From patterns to meaning: a mixed-methods framework that integrates computational and qualitative text analysis”** (2026), 60:2713–2738. [Publisher article](https://link.springer.com/article/10.1007/s11135-025-02357-7) | Accepted August 17, 2025; published September 15, 2025; February 2026 issue. | Links a staged computational/qualitative workflow to explicit criteria of research rigor and illustrates implications throughout the application. Your stage framework fits this conversation. Its distinctive addition is connecting source assertions to subsequent economic outcomes. Explain that extension directly instead of presenting the four stages as a wholly new theory of measurement error. |
+| Boi, Tedesco & Salaris, **“Natural language processing for data analysis: an application on the well-being”** (2026), 60:18253–18287. [Publisher article](https://link.springer.com/article/10.1007/s11135-026-02894-9) | Accepted May 28, 2026; published June 10, 2026. | Compares question-oriented extraction with LDA and BERTopic, emphasizing that suitable methods depend on the information sought. It also discusses possible evaluation inflation from similar sentences and training construction. Your source-alignment problem is analogous at the level of research purpose. Preserve your chronological evaluation rules; that article's classification splits would not justify random splitting of economic forecast observations. |
+
+The journal's [aims and scope](https://link.springer.com/journal/11135/aims-and-scope) emphasize social-science methodology, validity, and connections between qualitative and quantitative work. This favors a paper organized around measurement and inference. Its [author guidance](https://link.springer.com/journal/11135/submission-guidelines) specifies a 5,000–10,000-word range, with approximately 7,500 words typical, and an abstract of 150–250 words. The rebuilt manuscript is 9,607 words under the repository's convention, excluding references and symbolic mathematics, with a 204-word abstract. It remains near the upper end; the stated count convention should accompany any submission word count.
+
+## Rating and reasoning
+
+The scores below are editorial judgments, not measured journal acceptance criteria. The weighting is explicit to avoid disguising a subjective assessment as an objective ranking. On this scale, 5 indicates substantial redesign, 7 a viable paper needing significant refinement, 8 a coherent submission with bounded limitations, and 9 an unusually compelling submission.
+
+| Dimension | Weight | Before | Revised | Reason |
+|---|---:|---:|---:|---|
+| Journal fit | 10% | 8.5 | 8.5 | Human interpretation, measurement validity, and computational methods fit the journal well. |
+| Contribution and positioning | 20% | 6.5 | 7.0 | The revision identifies the outcome-alignment extension and distinguishes a diagnostic framework from a new estimator or model benchmark. |
+| Validation design and evidence | 25% | 7.0 | 7.0 | Two human references, whole-article inventories, and distinct modern samples are strengths. Retrieval gaps, reviewer exposure, sparse support, and AI-assisted matching remain. |
+| Inference and restraint | 20% | 7.5 | 7.5 | Separate estimands, common-support comparisons, estimator sensitivity, and temporal dependence are addressed. Broad economic conclusions remain weakly identified. |
+| Clarity and organization | 15% | 6.0 | 8.0 | A direct research question, three contributions, clearer denominators, and a shorter synthesis give the results a more visible purpose. The paper is still dense. |
+| Reuse and reproducibility | 10% | 7.0 | 8.0 | The application guidance and inference-boundary table make the workflow easier to adapt. Restricted source text and incomplete production history remain limits. |
+| **Weighted total** | **100%** | **7.0** | **7.5** | Improvement comes from presentation and operational clarity; empirical evidence is unchanged. |
+
+The most persuasive existing result is the gap between recognizing a forecast and preserving a proposition that can be evaluated. Retained output detects 273 of 532 source forecasts, while 80 preserve all required interpretation fields. The 15.0% rate describes joint recovery; 29.3% of detected assertions pass those interpretation checks. These counts come from the first human reference and AI-assisted matching/field grading. They are not a fully independent human estimate of every pipeline error.
+
+The extensive corpus is useful for demonstrating consequences, but hundreds of thousands of machine labels do not substitute for a large independent validation sample. Your strongest comparative asset is the connection between source measurement and downstream economic evaluation, especially the same-observation employment comparison. The most vulnerable broad claim would be that newspapers generally forecast poorly: retrieval selection, unsupported meanings, estimator sensitivity, and unobserved forecasts prevent that conclusion.
+
+## Changes made
+
+1. Shortened the title to **“Validating LLM-extracted newspaper forecasts: From source coverage to economic evaluation.”**
+2. Rewrote the abstract around the problem, design, principal evidence, and practical implication. It now explicitly identifies AI-assisted matching and the 203-article support of the 532-forecast denominator.
+3. Added a direct research question and three bounded contributions to the introduction. The paper's purpose is to connect validation evidence to permissible economic inference.
+4. Added a focused methodological discussion of all five comparators, with verified bibliographic details. Removed the peripheral survey-comparison paragraph and its four unused references; five relevant journal references replace that detour.
+5. Reworked Table 1 to connect the reference population, required comparison, and inferential boundary at each stage. This makes the framework actionable without adding another crowded table.
+6. Distinguished joint recovery (80/532) from interpretation support among detections (80/273). No empirical observations, labels, scoring rules, or fitted results changed.
+7. Condensed repeated explanations of uncertainty, matching, and sample composition while retaining the qualifications that affect interpretation.
+8. Added guidance for applying the framework to examples, prevalence, and economic performance. It states what must be sampled, what provenance to preserve, and when to narrow the estimand.
+9. Rewrote the discussion and conclusion around what the audit establishes. The general contribution is the validation design; error rates remain specific to this pipeline.
+
+## Limits that editing cannot fix
+
+- **Retrieval and deployment provenance.** The historical search query and complete searched/processed-article denominators remain unresolved, as do parts of the production deployment history. Recovering them would improve reproducibility and clarify the population represented.
+- **Independence of meaning validation.** One original reviewer is the author; label exposure differs across batches; the later modern response sets have unrecorded set-to-person mapping and independence. Assertion matching and some field grading use AI assistance. A separately blinded human audit of matching and supported-meaning decisions would strengthen the central result. It would supplement the completed human work, not recast it as unfinished.
+- **Coverage of validation.** Early decades have limited candidate support, modern whole-article recall is unavailable, and modern eligible scoring samples are small. More targeted review would improve those claims, provided new sampling probabilities are recorded.
+- **Transfer and improvement claims.** This audit does not show that a different model, prompt, or attribute-repair procedure solves the observed errors. A prospective comparison would be needed for such a claim.
+
+These are reasons for retaining a bounded methodological claim, not reasons to invent additional analyses or postpone all writing. The revised paper is stronger as an empirical audit with reusable validation logic. Further gains in scientific strength require evidence rather than additional prose.
+
+## Rebuild and evidence record
+
+The revised LaTeX, PDF, and anonymous submission package are in `Sol_paper/`; the reading copy is `output/pdf/Sol_paper.pdf`. The build has 30 pages, 56 cited references, six keywords, and no LaTeX warnings. Source and supplementary CSV/JSON hashes are checked against the preserved baseline. Task-specific build logs, arithmetic checks, evidence integrity, package verification, and visual-review records are in `data/scored/proquest/quality_quantity_benchmark_20261107/`. Nothing has been submitted to the journal.

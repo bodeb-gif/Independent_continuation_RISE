@@ -1,5 +1,14 @@
 # Research plan: historical economic forecasts in the newspaper record
 
+**Current direction, November 8, 2026:** use the
+[economics submission plan](publication/ECONOMICS_SUBMISSION_20261108.md).
+ProQuest historical and validated modern evidence belong to this economics
+paper on the `Bode_Econ` branch; LOC validation/methods development belongs to
+the `LOC_validation` branch of this same project (November 9 clarification).
+The September work program below is a historical record. Its description of
+modern data and human validation as pending is superseded by completed work
+and the [November 2 inclusion decision](publication/MODERN_PAPER_INCLUSION_20261102.md).
+
 Prepared September 18, 2026. This is a proposed work program, not a record of completed experiments or a preregistration of results already inspected.
 
 **Objective:** produce a defensible paper on the accuracy and informational value of economic forecasts reported in a selected newspaper corpus, supported by human validation, credible economic scoring, and reproducible evaluation. Aim for a complete, mentor-reviewed manuscript this semester; continue journal revisions afterward if necessary.

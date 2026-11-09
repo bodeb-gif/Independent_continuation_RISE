@@ -1,0 +1,780 @@
+{
+  "checks": [
+    {
+      "check": "Accepted before",
+      "displayed": [
+        177.0,
+        250.0,
+        171.0,
+        250.0,
+        35.0,
+        50.0,
+        33.0,
+        50.0
+      ],
+      "expected": [
+        177.0,
+        250.0,
+        171.0,
+        250.0,
+        35.0,
+        50.0,
+        33.0,
+        50.0
+      ]
+    },
+    {
+      "check": "Accepted after",
+      "displayed": [
+        166.0,
+        214.0,
+        164.0,
+        214.0,
+        32.0,
+        43.0,
+        31.0,
+        43.0
+      ],
+      "expected": [
+        166.0,
+        214.0,
+        164.0,
+        214.0,
+        32.0,
+        43.0,
+        31.0,
+        43.0
+      ]
+    },
+    {
+      "check": "Precision before",
+      "displayed": [
+        70.8,
+        68.4,
+        70.0,
+        66.0
+      ],
+      "expected": [
+        70.8,
+        68.4,
+        70.0,
+        66.0
+      ]
+    },
+    {
+      "check": "Precision after",
+      "displayed": [
+        77.6,
+        76.6,
+        74.4,
+        72.1
+      ],
+      "expected": [
+        77.6,
+        76.6,
+        74.4,
+        72.1
+      ]
+    },
+    {
+      "check": "Gain, percentage points",
+      "displayed": [
+        6.8,
+        8.2,
+        4.4,
+        6.1
+      ],
+      "expected": [
+        6.8,
+        8.2,
+        4.4,
+        6.1
+      ]
+    },
+    {
+      "check": "Accepted retention",
+      "displayed": [
+        93.8,
+        95.9,
+        91.4,
+        93.9
+      ],
+      "expected": [
+        93.8,
+        95.9,
+        91.4,
+        93.9
+      ]
+    },
+    {
+      "check": "Invalid removed",
+      "displayed": [
+        25.0,
+        29.0,
+        4.0,
+        5.0
+      ],
+      "expected": [
+        25.0,
+        29.0,
+        4.0,
+        5.0
+      ]
+    },
+    {
+      "check": "Accepted lost",
+      "displayed": [
+        11.0,
+        7.0,
+        3.0,
+        2.0
+      ],
+      "expected": [
+        11.0,
+        7.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "check": "Precision gain intervals",
+      "displayed": [
+        3.8,
+        10.0,
+        5.2,
+        11.6
+      ],
+      "expected": [
+        3.8,
+        10.0,
+        5.2,
+        11.6
+      ]
+    },
+    {
+      "check": "Original unemployment band",
+      "displayed": [
+        34.2,
+        20.1,
+        14.2,
+        3.5,
+        25.9
+      ],
+      "expected": [
+        34.2,
+        20.1,
+        14.2,
+        3.5,
+        25.9
+      ]
+    },
+    {
+      "check": "Duration-scaled band",
+      "displayed": [
+        43.2,
+        27.2,
+        16.0,
+        2.3,
+        30.0
+      ],
+      "expected": [
+        43.2,
+        27.2,
+        16.0,
+        2.3,
+        30.0
+      ]
+    },
+    {
+      "check": "Unemployment sign only",
+      "displayed": [
+        57.6,
+        46.8,
+        10.8,
+        -7.0,
+        26.5
+      ],
+      "expected": [
+        57.6,
+        46.8,
+        10.8,
+        -7.0,
+        26.5
+      ]
+    },
+    {
+      "check": "Payroll employment sign only",
+      "displayed": [
+        55.1,
+        63.3,
+        -8.2,
+        -33.2,
+        19.0
+      ],
+      "expected": [
+        55.1,
+        63.3,
+        -8.2,
+        -33.2,
+        19.0
+      ]
+    },
+    {
+      "check": "Historical Business",
+      "displayed": [
+        41.3,
+        53.7,
+        -12.4,
+        -27.7,
+        3.8
+      ],
+      "expected": [
+        41.3,
+        53.7,
+        -12.4,
+        -27.7,
+        3.8
+      ]
+    },
+    {
+      "check": "Historical Markets",
+      "displayed": [
+        38.7,
+        58.3,
+        -19.6,
+        -34.7,
+        -0.4
+      ],
+      "expected": [
+        38.7,
+        58.3,
+        -19.6,
+        -34.7,
+        -0.4
+      ]
+    },
+    {
+      "check": "Historical Prices",
+      "displayed": [
+        46.0,
+        74.5,
+        -28.6,
+        -36.5,
+        -14.1
+      ],
+      "expected": [
+        46.0,
+        74.5,
+        -28.6,
+        -36.5,
+        -14.1
+      ]
+    },
+    {
+      "check": "Historical Employment",
+      "displayed": [
+        36.7,
+        23.0,
+        13.7,
+        -5.1,
+        32.5
+      ],
+      "expected": [
+        36.7,
+        23.0,
+        13.7,
+        -5.1,
+        32.5
+      ]
+    },
+    {
+      "check": "Historical All topics",
+      "displayed": [
+        40.9,
+        53.6,
+        -12.7,
+        -26.0,
+        1.4
+      ],
+      "expected": [
+        40.9,
+        53.6,
+        -12.7,
+        -26.0,
+        1.4
+      ]
+    },
+    {
+      "check": "Human field Topic",
+      "displayed": [
+        147.0,
+        166.0,
+        147.0,
+        166.0,
+        159.0,
+        166.0
+      ],
+      "expected": [
+        147.0,
+        166.0,
+        147.0,
+        166.0,
+        159.0,
+        166.0
+      ]
+    },
+    {
+      "check": "Human field Direction",
+      "displayed": [
+        145.0,
+        166.0,
+        143.0,
+        166.0,
+        150.0,
+        166.0
+      ],
+      "expected": [
+        145.0,
+        166.0,
+        143.0,
+        166.0,
+        150.0,
+        166.0
+      ]
+    },
+    {
+      "check": "Human field Horizon",
+      "displayed": [
+        107.0,
+        166.0,
+        115.0,
+        166.0,
+        147.0,
+        166.0
+      ],
+      "expected": [
+        107.0,
+        166.0,
+        115.0,
+        166.0,
+        147.0,
+        166.0
+      ]
+    },
+    {
+      "check": "Human field Scope",
+      "displayed": [
+        109.0,
+        166.0,
+        111.0,
+        166.0,
+        157.0,
+        166.0
+      ],
+      "expected": [
+        109.0,
+        166.0,
+        111.0,
+        166.0,
+        157.0,
+        166.0
+      ]
+    },
+    {
+      "check": "reviewer1 human_sample_only",
+      "displayed": [
+        0.0,
+        -10.9,
+        -20.8,
+        -1.0
+      ],
+      "expected": [
+        0.0,
+        -10.9,
+        -20.8,
+        -1.0
+      ]
+    },
+    {
+      "check": "reviewer1 dsl",
+      "displayed": [
+        1.0,
+        -1.8,
+        -16.6,
+        12.9
+      ],
+      "expected": [
+        1.0,
+        -1.8,
+        -16.6,
+        12.9
+      ]
+    },
+    {
+      "check": "reviewer1 power_tuned",
+      "displayed": [
+        0.319,
+        -8.0,
+        -16.4,
+        0.4
+      ],
+      "expected": [
+        0.319,
+        -8.0,
+        -16.4,
+        0.4
+      ]
+    },
+    {
+      "check": "reviewer2 human_sample_only",
+      "displayed": [
+        0.0,
+        -7.2,
+        -17.1,
+        2.7
+      ],
+      "expected": [
+        0.0,
+        -7.2,
+        -17.1,
+        2.7
+      ]
+    },
+    {
+      "check": "reviewer2 dsl",
+      "displayed": [
+        1.0,
+        1.8,
+        -12.8,
+        16.3
+      ],
+      "expected": [
+        1.0,
+        1.8,
+        -12.8,
+        16.3
+      ]
+    },
+    {
+      "check": "reviewer2 power_tuned",
+      "displayed": [
+        0.324,
+        -4.3,
+        -12.7,
+        4.1
+      ],
+      "expected": [
+        0.324,
+        -4.3,
+        -12.7,
+        4.1
+      ]
+    },
+    {
+      "check": "Modern Business",
+      "displayed": [
+        33509.0,
+        23.5,
+        31.7,
+        -8.2
+      ],
+      "expected": [
+        33509.0,
+        23.5,
+        31.7,
+        -8.2
+      ]
+    },
+    {
+      "check": "Modern Markets",
+      "displayed": [
+        9234.0,
+        36.2,
+        75.3,
+        -39.1
+      ],
+      "expected": [
+        9234.0,
+        36.2,
+        75.3,
+        -39.1
+      ]
+    },
+    {
+      "check": "Modern Prices",
+      "displayed": [
+        6750.0,
+        44.2,
+        73.7,
+        -29.5
+      ],
+      "expected": [
+        6750.0,
+        44.2,
+        73.7,
+        -29.5
+      ]
+    },
+    {
+      "check": "Modern Employment",
+      "displayed": [
+        7393.0,
+        29.0,
+        55.6,
+        -26.7
+      ],
+      "expected": [
+        7393.0,
+        29.0,
+        55.6,
+        -26.7
+      ]
+    },
+    {
+      "check": "Modern All topics",
+      "displayed": [
+        56886.0,
+        28.7,
+        46.4,
+        -17.7
+      ],
+      "expected": [
+        56886.0,
+        28.7,
+        46.4,
+        -17.7
+      ]
+    },
+    {
+      "check": "Directional claims",
+      "displayed": [
+        24466.0,
+        20670.0
+      ],
+      "expected": [
+        24466.0,
+        20670.0
+      ]
+    },
+    {
+      "check": "Forecasts predicting a rise",
+      "displayed": [
+        49.6,
+        59.8
+      ],
+      "expected": [
+        49.6,
+        59.8
+      ]
+    },
+    {
+      "check": "Outcomes that rise",
+      "displayed": [
+        70.0,
+        91.3
+      ],
+      "expected": [
+        70.0,
+        91.3
+      ]
+    },
+    {
+      "check": "Rise after an up forecast",
+      "displayed": [
+        69.7,
+        92.7
+      ],
+      "expected": [
+        69.7,
+        92.7
+      ]
+    },
+    {
+      "check": "Rise after a down forecast",
+      "displayed": [
+        70.3,
+        89.3
+      ],
+      "expected": [
+        70.3,
+        89.3
+      ]
+    },
+    {
+      "check": "True-skill statistic",
+      "displayed": [
+        -0.007,
+        0.103
+      ],
+      "expected": [
+        -0.007,
+        0.103
+      ]
+    },
+    {
+      "check": "Directional intervals",
+      "displayed": [
+        -0.065,
+        0.019,
+        0.038,
+        0.189
+      ],
+      "expected": [
+        -0.065,
+        0.019,
+        0.038,
+        0.189
+      ]
+    },
+    {
+      "check": "Before/after Topic",
+      "displayed": [
+        156.0,
+        177.0,
+        148.0,
+        166.0,
+        152.0,
+        171.0,
+        146.0,
+        164.0
+      ],
+      "expected": [
+        156.0,
+        177.0,
+        148.0,
+        166.0,
+        152.0,
+        171.0,
+        146.0,
+        164.0
+      ]
+    },
+    {
+      "check": "Before/after Direction",
+      "displayed": [
+        154.0,
+        177.0,
+        145.0,
+        166.0,
+        148.0,
+        171.0,
+        143.0,
+        164.0
+      ],
+      "expected": [
+        154.0,
+        177.0,
+        145.0,
+        166.0,
+        148.0,
+        171.0,
+        143.0,
+        164.0
+      ]
+    },
+    {
+      "check": "Before/after Horizon",
+      "displayed": [
+        115.0,
+        177.0,
+        106.0,
+        166.0,
+        118.0,
+        171.0,
+        112.0,
+        164.0
+      ],
+      "expected": [
+        115.0,
+        177.0,
+        106.0,
+        166.0,
+        118.0,
+        171.0,
+        112.0,
+        164.0
+      ]
+    },
+    {
+      "check": "Before/after Scope",
+      "displayed": [
+        114.0,
+        177.0,
+        108.0,
+        166.0,
+        113.0,
+        171.0,
+        108.0,
+        164.0
+      ],
+      "expected": [
+        114.0,
+        177.0,
+        108.0,
+        166.0,
+        113.0,
+        171.0,
+        108.0,
+        164.0
+      ]
+    },
+    {
+      "check": "Holm McNemar p values",
+      "displayed": [
+        0.0576,
+        0.00094
+      ],
+      "expected": [
+        0.0576,
+        0.00094
+      ]
+    },
+    {
+      "check": "Strict horizon retained count and share",
+      "displayed": [
+        48,
+        19.2
+      ],
+      "expected": [
+        48.0,
+        19.2
+      ]
+    },
+    {
+      "check": "Additional modern a",
+      "displayed": [
+        25,
+        26.4,
+        2.4,
+        -24.8,
+        29.6
+      ],
+      "expected": [
+        25.0,
+        26.4,
+        2.4,
+        -24.8,
+        29.6
+      ]
+    },
+    {
+      "check": "Additional modern b",
+      "displayed": [
+        27,
+        28.2,
+        -6.3,
+        -29.2,
+        16.6
+      ],
+      "expected": [
+        27.0,
+        28.2,
+        -6.3,
+        -29.2,
+        16.6
+      ]
+    }
+  ],
+  "count": 48,
+  "passed": true
+}

@@ -1,0 +1,3 @@
+reviewer,n,kept,valid_before,valid_after,invalid_removed,valid_lost,precision_before,precision_after,precision_gain,valid_retention,inference
+reviewer1,50,43,35,32,4,3,0.7,0.7441860465116279,0.04418604651162794,0.9142857142857143,Descriptive year-stratified sample; no significance claim
+reviewer2,50,43,33,31,5,2,0.66,0.7209302325581395,0.06093023255813945,0.9393939393939394,Descriptive year-stratified sample; no significance claim

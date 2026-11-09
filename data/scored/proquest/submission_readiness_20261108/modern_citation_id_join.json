@@ -1,0 +1,27 @@
+{
+  "observed_date": "2026-11-08",
+  "dataset": "moderndayreal",
+  "citation_archive": "/Users/bodebosell/Downloads/citation.csv (1).zip",
+  "citation_sha256": "e73b589e04efb8828cca458cd5ba2a3981739cfe02e5158d028c5ba620239c35",
+  "metadata_rows": 46248,
+  "metadata_unique_ids": 46248,
+  "verified_unique_ids": 44120,
+  "intersection": 44120,
+  "metadata_ids_absent_from_verified": 2128,
+  "verified_ids_absent_from_metadata": 0,
+  "claim_article_date_mismatches": 0,
+  "metadata_publication_titles": {
+    "Wall Street Journal": 9169,
+    "Barron's": 2006,
+    "The Christian Science Monitor": 439,
+    "USA Today": 76,
+    "The Washington Post (2008-)": 4440,
+    "New York Times (2008-)": 4540,
+    "The Los Angeles Times (2008-)": 4737,
+    "Wall Street Journal (2008-)": 6546,
+    "Barron's (Online)": 5172,
+    "Boston Globe (2008-)": 2891,
+    "Chicago Tribune (2008-)": 3123,
+    "New York Times  (1923-)": 3109
+  }
+}

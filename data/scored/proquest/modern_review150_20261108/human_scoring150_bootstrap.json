@@ -1,0 +1,36 @@
+[
+  {
+    "reviewer": "reviewer1",
+    "sample": "pooled150",
+    "estimate": 0.003304915601673791,
+    "bootstrap_low": -0.17005580524419386,
+    "bootstrap_high": 0.1654872055618966,
+    "replicates": 50000,
+    "nonpositive_denominator_draws": 0,
+    "n_eligible": 41,
+    "effective_eligible_n": 32.45801460374863,
+    "paired_discordance_counts": {
+      "-1": 6,
+      "0": 29,
+      "1": 6
+    },
+    "note": "Exploratory within-year paired percentile bootstrap; tiny strata and unobserved discordance patterns limit coverage; finite-population correction omitted."
+  },
+  {
+    "reviewer": "reviewer2",
+    "sample": "pooled150",
+    "estimate": -0.05333486698851821,
+    "bootstrap_low": -0.20202503050964796,
+    "bootstrap_high": 0.08649009957461082,
+    "replicates": 50000,
+    "nonpositive_denominator_draws": 0,
+    "n_eligible": 43,
+    "effective_eligible_n": 34.096351221204195,
+    "paired_discordance_counts": {
+      "-1": 6,
+      "0": 33,
+      "1": 4
+    },
+    "note": "Exploratory within-year paired percentile bootstrap; tiny strata and unobserved discordance patterns limit coverage; finite-population correction omitted."
+  }
+]

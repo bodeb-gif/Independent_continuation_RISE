@@ -1,0 +1,24 @@
+Concision revision - 8 November 2026
+
+Final word count: 7,063 INCLUDING references; 5,778 excluding references.
+Previous comparable count: 11,276 including references; 9,688 excluding references.
+Removed: 4,213 words (37.4%).
+Main manuscript: 19 pages, 178-word abstract, 6 keywords, 5 tables, 2 figures, 45 references.
+Online Resource 1: 8 pages, including new Sect. S7.
+
+Count: TeXcount with merged inputs, abstract, prose, headings, captions, table text and notes. Inclusive count adds bibliography text. Symbolic mathematics and separate online resources are excluded. This convention implements the editorial target and is not an assertion about the journal's reference-counting policy.
+
+Editorial changes
+
+- Reorganized the main paper around a single argument connecting selection, completeness, meaning and economic evaluation.
+- Removed repeated definitions, denominator explanations and result recaps; condensed literature, methods, discussion and conclusion.
+- Retained five main tables and two figures. Moved coverage, before/after fields, directional association and full modern topic comparisons to Supplement S7. Removed the redundant framework checklist table.
+- Preserved both human references, separate modern frames, AI-matching disclosures, sparse-sample and uncertainty qualifications, and all numerical findings in the manuscript or supporting resources.
+- Corrected the outdated retrieval sentence in the framework figure using the previously recovered query/count evidence.
+- Retained the pre-edit paper and package in before/ for comparison.
+
+Verification
+
+All 290 frozen source and numerical evidence files remain byte-identical. Main and supplementary PDFs compile independently from the ZIP, with matching extracted text and no LaTeX warnings. All pages were reviewed visually, with full-size checks of the main framework, result tables and measurement figure. All 18 estimator rows, 15 block-t intervals, field/era tables, interpretation arithmetic, precision counts, directional intervals and figures reproduce from the portable archive. All 97 offline, 33 scoring and 33 forecast checks pass.
+
+The Overleaf ZIP and revised manuscript PDF have been copied to Downloads. The updated submission-readiness report records the current counts. No submission has been made.

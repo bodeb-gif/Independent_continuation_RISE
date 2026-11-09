@@ -1,0 +1,29 @@
+\clearpage\section*{S6. Retrieval and processing reconciliation}
+
+A November 8, 2026 audit joined citation metadata from the saved TDM datasets to the frozen exports and read the original article, candidate, retained and rejected JSONL files in TDM Studio. Historical metadata contains 156,436 unique identifiers; every one of the 156,435 frozen raw-export identifiers matches. Modern metadata contains 46,248 identifiers; all 44,120 retained-export identifiers match. Neither join has a claim-article date mismatch. These are observations of saved datasets, rather than contemporaneous immutable search receipts.
+
+Both datasets show the query \texttt{(recession OR downturn OR depression OR recovery OR slump) NEAR/10 (predict* OR expect* OR forecast* OR outlook OR likely OR coming OR ahead OR fear*)}. The historical dataset covers January 1, 1900--December 31, 2010 and was created July 29, 2026. The modern dataset covers January 1, 2011--September 1, 2026 and was created September 16, 2026. Retrieval counts do not measure all searchable newspaper articles or forecasts missed by the query.
+
+\begin{table}[htbp]
+\caption{Reconciled processing stages for the frozen analysis populations}\label{tab:processingflow}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Stage or disposition & Historical & Modern\\\midrule
+Retrieved article identifiers & 156,436 & 46,248\\
+Article identifiers represented in raw extraction & 156,435 & 46,248\\
+Candidate claims & 488,660 & 174,684\\
+Retained candidate claims & 274,070 & 91,118\\
+Rejected candidate claims & 214,590 & 83,566\\
+Article identifiers represented in retained exports & 146,720 & 44,120\\
+Articles with only rejected candidates & 9,715 & 2,063\\
+Raw no-prediction articles absent from final files & 0 & 65\\
+Retrieved articles absent from frozen raw extraction & 1 & 0\\
+\bottomrule\end{tabularx}
+\solnote{Historical: 1900--2010; modern: 2011--2026. Retained exports include no-prediction rows. Modern retained counts precede removal of 19 default-kept exceptions. The 65 omitted empty records all belong to 2011. The 20,580 repeated modern empty rows are separate from these omissions. A no-prediction marker records a pipeline output, not independent evidence that an article contains no forecasts.}
+\end{table}
+
+The historical parser log records 156,436 source records across 111 annual shards and zero unparseable/empty skips. The one article absent from the frozen extraction has a recorded failure after retries. Current TDM files subsequently contain 42 candidates for that article, with 17 retained and 25 rejected. Filtering that identifier from current raw and retained exports reproduces all 222 frozen export files byte-for-byte, using filename-plus-SHA-256 inventories. The later records are excluded from the paper's results. Original downloaded annual archives and recorded Git import hashes independently match the same 222 files.
+
+Within each year, candidate-record multisets reconcile exactly to retained plus rejected records, with the added historical article excluded. Comparison uses complete candidate JSON, including source quotations, removing only the added verification reason. This checks multiplicities rather than deduplicating equal labels; no candidates remain unassigned. Modern source, prediction, retained and rejection files match all 64 source hashes in the saved modern manifest, and all five recorded code hashes match. The sixteen modern retained-export hashes match the frozen local files.
+
+Recovered parser, batch, verifier and modern run logs record the proxy alias \texttt{gpt\_4o\_mini}. The audit resolves the article-count gaps and links current source records to frozen exports. Exact backend snapshots, complete historical prompt/deployment histories, semantic correctness of empty outputs, archive-wide retrieval recall and within-article extraction recall remain separate questions. Licensed text and full original records remain in TDM Studio; this note reports only aggregate processing evidence.

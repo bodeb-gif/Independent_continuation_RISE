@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\caption{Historical paired gap across human references and estimators}\label{tab:humanrescore}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}lXrrr@{}}\toprule
+Reviewer & Estimator & $\lambda$ & Gap, pp & 95\% interval, pp\\\midrule
+1 & Human only & 0.000 & $-10.9$ & $[-20.8,\,-1.0]$\\
+1 & Full DSL & 1.000 & $-1.8$ & $[-16.6,\,12.9]$\\
+1 & Power tuned & 0.319 & $-8.0$ & $[-16.4,\,0.4]$\\
+2 & Human only & 0.000 & $-7.2$ & $[-17.1,\,2.7]$\\
+2 & Full DSL & 1.000 & $+1.8$ & $[-12.8,\,16.3]$\\
+2 & Power tuned & 0.324 & $-4.3$ & $[-12.7,\,4.1]$\\
+\bottomrule\end{tabularx}
+\solnote{Historical frame 175,843 retained scored candidates; 250 reviewed. Eligibility is 110 for reviewer 1 and 111 for reviewer 2. Claim weights, review-design linearized normal intervals, finite-population correction. Human labels are treated as truth; intervals omit reviewer error and generalization across business cycles. Tuning uses the paired gap directly, so its estimate need not equal separately tuned accuracy minus separately tuned baseline.}
+\end{table}

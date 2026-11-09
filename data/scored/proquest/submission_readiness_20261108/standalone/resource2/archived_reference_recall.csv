@@ -1,0 +1,5 @@
+reference_set,cohort,stage,measure,article_records,denominator,numerator,recall,ci95_low,ci95_high,missing_stage_articles,reference_forecasts_in_missing_articles
+original_reference,paired,raw,detection,203,532,340,0.6390977443609023,0.5916824196597353,0.6855983772819473,0,0
+original_reference,paired,raw,interpretation,203,532,91,0.17105263157894737,0.13060428849902533,0.2114695340501792,0,0
+original_reference,paired,verified,detection,203,532,273,0.5131578947368421,0.46863468634686345,0.5572519083969466,0,0
+original_reference,paired,verified,interpretation,203,532,80,0.15037593984962405,0.11238095238095239,0.1900990099009901,0,0

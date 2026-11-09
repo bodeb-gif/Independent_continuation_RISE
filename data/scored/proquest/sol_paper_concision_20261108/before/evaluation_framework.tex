@@ -1,0 +1,29 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+box/.style={draw=black!55,rounded corners=2pt,fill=black!3,
+inner sep=6pt,text width=.91\linewidth,align=left,font=\footnotesize},
+link/.style={-{Latex[length=2mm]},thick,black!65},node distance=4mm]
+\node[box] (retrieval) {\textbf{0. Retrieval: which articles can enter?}\\
+Historical query and searched-article denominator unrecorded.\\
+Modern business-cycle query: 46,248 stage articles; archive coverage unmeasured.};
+\node[box,below=of retrieval] (selection) {\textbf{1. Selection: which candidates survive?}\\
+Historical: 488,660 raw $\rightarrow$ 274,070 retained candidates.\\
+Modern: 91,118 retained candidates.};
+\node[box,below=of selection] (complete) {\textbf{2. Completeness: which source assertions are recovered?}\\
+215 reviewed historical articles; 203 have both stage records.\\
+First reference on those 203 articles: 532 assertions; 340 raw and 273 retained detections.};
+\node[box,below=of complete] (meaning) {\textbf{3. Meaning: which detections preserve interpretation?}\\
+Supported interpretation: 91/532 raw and 80/532 retained assertions.\\
+Candidate review: 250 historical and $50+100$ disjoint modern cases.};
+\node[box,below=of meaning] (evaluation) {\textbf{4. Target and comparator: what does correctness measure?}\\
+Machine scoring populations: 175,855 historical and 56,886 mature modern claims.\\
+Human correction: 250 reviewed from 175,843 historical candidates;\\
+50 from 91,118 modern candidates, and 100 from the remaining 91,068.};
+\draw[link] (retrieval) -- (selection);
+\draw[link] (selection) -- (complete);
+\draw[link] (complete) -- (meaning);
+\draw[link] (meaning) -- (evaluation);
+\end{tikzpicture}
+\caption{Four-stage evaluation framework conditional on retrieval (stage 0). The boxes describe separate populations, not one attrition cohort. Historical scoring further restricts 274,070 retained candidates to 193,887 national claims and then 175,855 scored claims. The historical human-correction frame excludes 12 pilots. Arrows indicate the order of checks; completeness is not propagated into economic correction.}\label{fig:framework}
+\end{figure}

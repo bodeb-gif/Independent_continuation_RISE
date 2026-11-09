@@ -1,0 +1,114 @@
+{
+  "reviewers": {
+    "reviewer1": {
+      "n_reviewed": 150,
+      "n_eligible": 41,
+      "weighted_eligibility": 0.28178696466630787,
+      "discordant_cases": 12,
+      "forecast_only_correct": 6,
+      "comparator_only_correct": 6,
+      "gap_estimates": [
+        {
+          "estimator": "human_sample_only",
+          "estimate": 0.003304915601673786,
+          "se": 0.08919442919517,
+          "low": -0.17151616562085942,
+          "high": 0.178125996824207
+        },
+        {
+          "estimator": "dsl",
+          "estimate": -0.17399142334493783,
+          "se": 0.13339579553023626,
+          "low": -0.4354471825842009,
+          "high": 0.08746433589432523
+        }
+      ]
+    },
+    "reviewer2": {
+      "n_reviewed": 150,
+      "n_eligible": 43,
+      "weighted_eligibility": 0.2907682257283872,
+      "discordant_cases": 10,
+      "forecast_only_correct": 4,
+      "comparator_only_correct": 6,
+      "gap_estimates": [
+        {
+          "estimator": "human_sample_only",
+          "estimate": -0.05333486698851821,
+          "se": 0.07679564445100587,
+          "low": -0.2038543301124897,
+          "high": 0.09718459613545327
+        },
+        {
+          "estimator": "dsl",
+          "estimate": -0.22694207673317893,
+          "se": 0.12220120926978252,
+          "low": -0.46645644690195265,
+          "high": 0.012572293435594822
+        }
+      ]
+    }
+  },
+  "frame_checks": {
+    "frame_n": 91118,
+    "machine_scored": 56886,
+    "reproduction_mismatches": 0,
+    "strata_match_sampling_manifest": true
+  },
+  "as_of": "2026-10-20",
+  "weighting": "Each reviewed case has inverse combined inclusion weight N_y/n_y; n_y is original plus additional sample size.",
+  "precision_method": "Human-only and full DSL ratios, primary claim weighting; unchanged deterministic eligibility/outcomes.",
+  "interval_method": "Stratified ratio linearization; finite-population correction; estimate +/- 1.96 standard errors.",
+  "full_dsl": "Machine full-frame total plus weighted human-minus-machine residual total, then divide corrected difference by corrected eligibility.",
+  "bootstrap_method": "50,000 whole-row paired resamples within publication year; human-only percentile intervals; no finite-population correction.",
+  "source_exports_unchanged": true,
+  "frozen_scores_reproduced": true,
+  "historical_modern_pooled": false,
+  "response_mapping": "A paired with original reviewer 1 and B with original reviewer 2, matching supplied 87/90 inclusion and 41/43 eligible totals.",
+  "input_sha256": {
+    "data/scored/proquest/source_review_150_v1/human_comparison_reconciled.json": "b94f72040353bc1b4915847969e7f1095a05fadedf1dbfdb0dbb4c157e015aea",
+    "data/scored/proquest/source_review_additional150_v1/pack.json": "3cda37bdc41da3c95e304b82669eb47d52ffb98f8c6e7546216ae26f6c8b9e73",
+    "data/scored/proquest/source_review_additional150_v1/comparison.json": "70209d940a2ff345b6bd54e65e539f417af19ee599952ef3f82ed1bd09b0f917",
+    "data/scored/proquest/source_review_additional150_v1/manifest.json": "da8789bfc1e47b711b564004496090cd7c6d768a43bc27b2ae84371afcdf786a",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/reverify300_20261022/paired_comparison.json": "ca5fe8e60f7abda44c30c4dbd1bd047343f2e00e5e70bd8c22d9386ffb86b2a6",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/reviewer2_300_v1/reviewer2_labels_frozen.json": "1093bc1de43601d1873f97a9fa9c1df247a76648f3e387809e5abff881f538e1",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_followup_20261107/tdm_workpack/workpack.json": "4e4871eb20369d63f26d7d5267c36a1b9e672c52acf5d23895ae18a85a7caeeb",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_followup_20261107/rescore_both_reviewers_claims.csv": "0e0cfd79da6aed532eb6971f1fcd92c202e7dd3e7afa9d1719a1bb72bea3eeac",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_completion_20261107/fresh_human_analysis/reviewed_rescored.csv": "8684200416a9bbcf4e2a5817d2ed87a8389bff133bd4a2c54a7f0ac674946e82",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_completion_20261107/fresh_human_response_confirmation.json": "13b2e047ef262e6201c1089688876665645f047e553e5e3e3c6ed0f87cb4b29b",
+    "data/scored/proquest/modern_analysis_v1/claim_outcomes.csv.gz": "6e97b9e4ab0c73564c85f33e124bfcc26d65639c73d105b7a670848b49208981",
+    "data/proquest/modern/20261020/manifest.json": "a9e07c29113c13c677b42d8b28f12877e5a1745d72b56a5be78979fa5a49ac11",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/modern_review150_20261108/paired_labels_with_weights.csv": "b8a2ae3d6d78ee6774148b5d8d7e34fcc1f68d0367877f6fa622ce1275dcad26",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_a/categorical_transcription.json": "c39ffcc62b7740663607ee6970a1447c278ce999bedbba83098ed6b82c89afce",
+    "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_b/categorical_transcription_corrected_candidate.json": "ea08ca225137821cf1325bcd9ce4febd8d8f44c50d1c8d7f4ce397f8a4567472",
+    "data/scored/proquest/modern_analysis_v1/reference/fred_INDPRO.csv": "a31dbb5933696e55a60e2dc44536ddde300a024e6c40022eabde1d2a0fd0e8f5",
+    "data/scored/proquest/modern_analysis_v1/reference/fred_CPIAUCNS.csv": "3d61f656df56ff3b738a066ce87fb086945bd7d19f6fedd2c0d16e352273440d",
+    "data/scored/proquest/modern_analysis_v1/reference/fred_UNRATE.csv": "0c99be07bd92f467672c4f0c5fd160b24fbb0b587ca1612867468a07f28a555f",
+    "data/scored/proquest/modern_analysis_v1/reference/fred_USREC.csv": "50a6d6f351c2a190f0ddc926956afbba791ee69b86c70bda4fdcbbe28bf16feb",
+    "data/scored/proquest/modern_analysis_v1/reference/shiller_ie_data.xls": "044196dafe44c3030b2facbdea023975b3f6aa68b4e52f8f9bafc403e19589c1",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2011.export.jsonl": "c70022e489052a5488e353cc40ea269c095cdb2a1870e7dbfda8fc667aa3a7da",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2012.export.jsonl": "01cacdd7162ed860c3f705205d8c28d3c8ba7bf18d6bb2c9c649b1c34b0e4669",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2013.export.jsonl": "5f18be017c4bb4d5d427b4d7e18fa60dbd86dc7677576bb438a9946f46e9f641",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2014.export.jsonl": "844958f36106fd5ed448f62176b13913cc4ca3bf60e32e7eede679caf08baac6",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2015.export.jsonl": "a805b2ff719d4e8056f38914ab09621292f460a74fbf5366827c34405d40e595",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2016.export.jsonl": "462d1286291cca19efa83e12f1214e362cca249174f58689059c7bf83921c89d",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2017.export.jsonl": "b18817ec88cb7d1cc5b7f00bbc742dc41a7c5698fbaafc4851b8722f691444f5",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2018.export.jsonl": "d102e1caf3feb7385e073c68a4f5855eb3e87e3bd7aa40e248ff931b85772d0e",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2019.export.jsonl": "fbf05080ce94c4bd4f26b0b2856f7d72c345539a9c0d45fa1863fc6b5c9ca685",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2020.export.jsonl": "cd5c3f4709cd8125b3690deabbf64921ebc753fd36386aa755e4001e05e3f0c8",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2021.export.jsonl": "bd2a40504056c426441ba036303ccefe6e13ab8ae17dbe04a881e83d522b9624",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2022.export.jsonl": "fb92c7a46fec66196d5524ba74f89e831d12e78bf91b8bd4b386f668ee0ff592",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2023.export.jsonl": "e5a06d9c2be79ee9574b3ea2100c9a238d5043aad199e040b1d10d62f6fd2ea9",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2024.export.jsonl": "15cd4a36d9aeefd3dd747039a4984d35a02ef4734055e270abec2b397810c646",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2025.export.jsonl": "d5bb7bbf8f86a275b0ce79096a75bc439e601a761fe357ad529d935f52a41e03",
+    "data/proquest/modern/20261020/verified/pred_proquest_economy_2026.export.jsonl": "61d65c58ee8f3274589721c1b5df34519714178dc8d1ab17f292e31233b0cdb5"
+  },
+  "code_sha256": "a5cec9a73907b797581f9f685c0dcdedb98ce31510939bed64f7a50da3c4535e",
+  "method_code_sha256": {
+    "src/proquest_human_rescore.py": "09c1277f1556bac80ab2560553dec1965c4b3250dbdeff02efbfc61eca26e1e4",
+    "src/proquest_fresh_human_responses.py": "9e368bc43cca8e3e4464c66b8148a0614c260aec110dc96e78e2d3cc582b20db",
+    "src/proquest_review_revision.py": "422f7bfac7e87a03756fd579eb4042e3c81aef9c092ccbe910290c9601e44990",
+    "src/proquest_validation_followup.py": "eff2abdb957d3188b2357d1e8f3b614fe8a7f7d4a815e91ef5c9cfe1f8dec676"
+  },
+  "limits": "Intervals condition on this fixed frame and treat human labels as truth. They omit reviewer error; sparse discordances and unavailable bootstrap patterns limit inference."
+}

@@ -1,0 +1,7 @@
+reviewer,estimator,current_n,current_se,target_halfwidth_pp,illustrative_n,assumptions
+reviewer1,human_sample_only,250,0.05042821307309164,5.0,977,"Current composition, eligibility and surrogate quality fixed; approximate n^-1/2 scaling; excludes reviewer error and historical generalization"
+reviewer1,dsl,250,0.07508747214855535,5.0,2166,"Current composition, eligibility and surrogate quality fixed; approximate n^-1/2 scaling; excludes reviewer error and historical generalization"
+reviewer1,power_tuned,250,0.04285910520193186,5.0,706,"Current composition, eligibility and surrogate quality fixed; approximate n^-1/2 scaling; excludes reviewer error and historical generalization"
+reviewer2,human_sample_only,250,0.05056676351930463,5.0,983,"Current composition, eligibility and surrogate quality fixed; approximate n^-1/2 scaling; excludes reviewer error and historical generalization"
+reviewer2,dsl,250,0.07417396597631445,5.0,2114,"Current composition, eligibility and surrogate quality fixed; approximate n^-1/2 scaling; excludes reviewer error and historical generalization"
+reviewer2,power_tuned,250,0.04290157959899642,5.0,708,"Current composition, eligibility and surrogate quality fixed; approximate n^-1/2 scaling; excludes reviewer error and historical generalization"

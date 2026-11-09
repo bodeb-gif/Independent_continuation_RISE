@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-08",
+  "zip_destination": "/Users/bodebosell/Downloads/Bode_Econ_Overleaf_2026-11-08.zip",
+  "zip_bytes": 1556729,
+  "zip_sha256": "bd0c7643106e68488b9dfcf2fd8612b4b78a94c2e5e6402262f26741426d375c",
+  "build": {
+    "pages": 30,
+    "citation_keys": 56,
+    "all_references_cited": true,
+    "abstract_words": 204,
+    "keyword_count": 6,
+    "abstract_minus_fonts": [
+      "CMSY9"
+    ],
+    "manuscript_words": 9688,
+    "word_count_convention": "Abstract, prose, headings, captions, table text and notes; references and symbolic mathematics excluded",
+    "author_metadata_empty": true,
+    "drafting_prompts_absent": true,
+    "warnings": [],
+    "pdf_sha256": "6c0c7b8132b62d22aae755ad862c80da5e4626beaf0ac155bf711a933d6b2a69"
+  },
+  "standalone_manuscript_text_matches": true,
+  "standalone_supplement_text_matches": true,
+  "supplement_pages": 6,
+  "visual_review": [
+    "all_main_pages_contact_sheet",
+    "main_pages_5_6",
+    "supplement_page_6"
+  ],
+  "tests": {
+    "offline": 97,
+    "scoring": 33,
+    "forecasts": 33
+  },
+  "test_runner_note": "These are standalone scripts. An initial pytest invocation exited during module import; each suite was then run directly and passed.",
+  "submitted": false,
+  "unchanged_source_exports": 238,
+  "source_hash_mismatches": []
+}

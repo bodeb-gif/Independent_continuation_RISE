@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\caption{Employment scoring on 9,260 identical claims}\label{tab:employment}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Specification & Accuracy & Baseline & Gap, pp & 95\% interval, pp\\\midrule
+Original unemployment band & 34.2\% & 20.1\% & +14.2 & [3.5, 25.9]\\
+Duration-scaled band & 43.2\% & 27.2\% & +16.0 & [2.3, 30.0]\\
+Unemployment sign only & 57.6\% & 46.8\% & +10.8 & [$-7.0$, 26.5]\\
+Payroll employment sign only & 55.1\% & 63.3\% & $-8.2$ & [$-33.2$, 19.0]\\\bottomrule
+\end{tabularx}
+\solnote{Equal article weights on common support. Baselines always predict improving labor-market conditions, mapped to the relevant series. Gap intervals are the pointwise five-year block bootstrap intervals, fourteen observed blocks and 5,000 draws. Table~\ref{tab:topics} instead reports simultaneous intervals. Rounded rates and gaps are calculated from unrounded values.}
+\end{table}

@@ -1,0 +1,34 @@
+{
+  "before_words_including_references": 11276,
+  "after_words_including_references": 7063,
+  "after_words_excluding_references": 5778,
+  "removed_words": 4213,
+  "reduction_percent": 37.36253990776871,
+  "main_tables": 5,
+  "main_figures": 2,
+  "source_evidence_files_unchanged": 290,
+  "all_pages_visually_reviewed": true,
+  "repository_checks_passed": 163,
+  "standalone_compilation_verified": true,
+  "delivered_zip": "/Users/bodebosell/Downloads/Bode_Econ_Overleaf_2026-11-08.zip",
+  "delivered_pdf": "/Users/bodebosell/Downloads/Bode_Econ_Manuscript_2026-11-08.pdf",
+  "build": {
+    "pages": 19,
+    "citation_keys": 45,
+    "all_references_cited": true,
+    "abstract_words": 178,
+    "keyword_count": 6,
+    "abstract_minus_fonts": [
+      "CMSY9"
+    ],
+    "manuscript_words": 5778,
+    "manuscript_words_including_references": 7063,
+    "reference_words": 1285,
+    "word_count_convention": "Both counts include abstract, prose, headings, captions, table text and notes; the total additionally includes references. Symbolic mathematics and separate online resources are excluded. These are editorial counts, not a claimed journal counting rule.",
+    "author_metadata_empty": true,
+    "drafting_prompts_absent": true,
+    "warnings": [],
+    "pdf_sha256": "c1928e5a81479611c06bb51463014c054982a82b62d42d3eb1c01ff0886bd20a"
+  },
+  "zip_sha256": "5ab601c26b3ab24543049faae9fba9dced21822f928a39a045780c6a4dc610e2"
+}

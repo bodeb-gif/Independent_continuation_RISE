@@ -1,0 +1,68 @@
+\clearpage\section*{S7. Additional comparisons}
+
+These exhibits retain detailed comparisons moved from the main manuscript during shortening. Their populations and uncertainty definitions are unchanged.
+
+\subsection*{Historical coverage}
+\begin{figure}[htbp]
+\centering\includegraphics[width=.9\linewidth]{historical_coverage.pdf}
+\caption{Historical retained, scored, and reviewed candidates by decade. Review is concentrated in recent decades: 205 of 250 candidates date from 1970 onward; only three date from 1900--1929. Counts describe the query-selected corpus and candidate sample, not general newspaper coverage.}
+\end{figure}
+
+\subsection*{Field agreement before and after filtering}
+
+\begin{table}[htbp]
+\caption{Historical field agreement conditional on each reviewer's inclusion}\label{tab:fields}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+& \multicolumn{2}{c}{Reviewer 1} & \multicolumn{2}{c}{Reviewer 2}\\
+Field & Before & After & Before & After\\\midrule
+Topic & 156/177 & 148/166 & 152/171 & 146/164\\
+Direction & 154/177 & 145/166 & 148/171 & 143/164\\
+Horizon & 115/177 & 106/166 & 118/171 & 112/164\\
+Scope & 114/177 & 108/166 & 113/171 & 108/164\\\bottomrule
+\end{tabularx}
+\solnote{Unresolved and missing fields receive zero match credit. Counts condition on inclusion by the named reviewer. Before/after supports differ. On the identical retained claims, attributes and field agreement are unchanged by construction. These measures describe annotation agreement; economic correctness is evaluated separately.}
+\end{table}
+
+
+Modern horizon agreement is 26/35 and 27/33 before filtering, and 24/32 and 25/31 afterward, against reviewers 1 and 2. Scope agreement is 24/35 and 23/33 before, and 22/32 and 22/31 afterward. Filtering changes the accepted support without editing attributes.
+
+Reviewer 1's historical direction agreement is 65/71 (91.5\%) with machine labels visible and 89/106 (84.0\%) with labels concealed; horizon agreement is 51/71 (71.8\%) and 64/106 (60.4\%). Batches differ in both exposure and composition, preventing a causal blinding interpretation. Price and unemployment fields contain not-applicable matches, so overall field match rates do not measure accuracy among substantive price or employment forecasts. Reviewer 1's current-state convention is incompatible in the first batch and is omitted from comparable field summaries.
+
+\clearpage\subsection*{Directional association and horizon sensitivity}
+
+\begin{table}[htbp]
+\caption{Exploratory historical directional association under machine interpretations}\label{tab:directional}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Measure & Markets & Prices\\\midrule
+Directional claims & 24,466 & 20,670\\
+Forecasts predicting a rise & 49.6\% & 59.8\%\\
+Outcomes that rise & 70.0\% & 91.3\%\\
+Rise after an up forecast & 69.7\% & 92.7\%\\
+Rise after a down forecast & 70.3\% & 89.3\%\\
+True-skill statistic & $-0.007$ & 0.103\\
+Pointwise 95\% interval & [$-0.065$, 0.019] & [0.038, 0.189]\\\bottomrule
+\end{tabularx}
+\solnote{Claim weights, sign-only outcomes, flat forecasts and exactly flat outcomes excluded. Original eligible price and market supports include inferred/default horizons. The statistic is $P(\widehat y=\mathrm{up}\mid y=\mathrm{up})+P(\widehat y=\mathrm{down}\mid y=\mathrm{down})-1$. Intervals use 23 market and 21 price five-year blocks with 20,000 draws; exploratory, pointwise, conditional on machine interpretations. No independent-claim Pesaran--Timmermann significance test is asserted.}
+\end{table}
+
+
+Equal-article directional scores are similar: markets $-0.008$ [$-0.064$, 0.021] and prices 0.100 [0.030, 0.186], using pointwise five-year intervals. On numeric-horizon common support, 11,805 market claims yield comparator gaps of $-14.1$, $-17.0$ and $-18.5$ points under original-band, horizon-scaled-band and sign-only specifications; 10,828 price claims yield $-28.0$, $-33.4$ and $-36.9$. All six pointwise five-year intervals exclude zero. These comparisons do not correct the machine interpretations or establish incremental skill conditional on print-date information.
+
+\subsection*{Modern machine-scored topic comparisons}
+
+\begin{table}[htbp]
+\caption{Modern descriptive accuracy under the unchanged scoring rules}\label{tab:modern}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Population & Claims & Accuracy & Baseline & Gap, pp\\\midrule
+Business & 33,509 & 23.5\% & 31.7\% & $-8.2$\\
+Markets & 9,234 & 36.2\% & 75.3\% & $-39.1$\\
+Prices & 6,750 & 44.2\% & 73.7\% & $-29.5$\\
+Employment & 7,393 & 29.0\% & 55.6\% & $-26.7$\\
+All topics & 56,886 & 28.7\% & 46.4\% & $-17.7$\\\bottomrule
+\end{tabularx}
+\solnote{2011--2026 exports; mature outcomes under the October 20, 2026 snapshots. Equal article weights within each population; 23,775 articles overall. Baselines predict rising production, stock prices and price levels, and falling unemployment. Modern contrasts are descriptive and do not inherit the historical adjusted intervals.}
+\end{table}
+

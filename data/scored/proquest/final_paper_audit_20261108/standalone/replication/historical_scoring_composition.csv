@@ -1,0 +1,6 @@
+topic,n_claims,numeric_machine_horizon,inferred_or_default_horizon,recession_proxy
+all_topics,175855,85693,90162,1047
+employment,18196,9260,8936,0
+general_business,109582,53800,55782,1047
+markets,25546,11805,13741,0
+prices,22531,10828,11703,0

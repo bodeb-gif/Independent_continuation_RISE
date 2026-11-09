@@ -1,10 +1,10 @@
 # Sol paper: Quality & Quantity
 
-**Validating newspaper forecasts extracted by a large language model: Selection, recovered meaning, and economic evaluation**
+**Validating LLM-extracted newspaper forecasts: From source coverage to economic evaluation**
 
-Read [the manuscript](manuscript.pdf). The revised anonymous manuscript is **7,774 words**, 24 pages including references, with seven main tables, two main figures, forty-one references, and separate one-page supplements S1 and S2. The four-stage evaluation framework leads the paper; its editable diagram groups the study populations and denominators. Methods states the annotation protocol directly, while Supplementary Note S2 contains the short metadata-provenance record. The count includes the abstract, prose, headings, captions, table text, and notes in the main manuscript; it excludes references, symbolic mathematics and the separate supplement. The analysis covers annual ProQuest exports for **1900–2026**, including the author's completed modern validation under the same method.
+Read [the manuscript](manuscript.pdf). The current anonymous manuscript is **7,085 words including references** (5,798 excluding references), 19 pages, with five main tables, two main figures, 45 cited references, a 171-word abstract, and separate numbered online resources. The November 8 concision revision reduces the previous 11,276-word inclusive count by 37.2%. Counts include the abstract, prose, headings, captions, table text and notes; symbolic mathematics and separate online resources are excluded. These are explicit editorial counting conventions, not an assumed journal rule. The analysis retains the historical and modern validation frames and all numerical results.
 
-The [journal's guidance](https://link.springer.com/journal/11135/submission-guidelines) reports an average of approximately 7,500 words and a 5,000–10,000-word range. The author allowed exceeding 5,000 words to include important results without padding. The earlier historical-only versions are preserved in `review/drafts/`.
+The [journal's guidance](https://link.springer.com/journal/11135/submission-guidelines) reports an average of approximately 7,500 words and a 5,000–10,000-word range. The author subsequently requested a 7,000–7,500-word target to remove repetition; the current inclusive count meets it. The earlier historical-only versions are preserved in `review/drafts/`.
 
 The paper reports human validation of 250 historical and 150 modern candidates, with the original 50 and additional 100 modern candidates reported separately, completed recall extraction on 215 historical articles, and economic scoring of 175,855 historical and 56,886 mature modern claims. Historical and modern results retain their own sampling denominators and use the same scoring definitions. The contribution is an empirical audit of this pipeline, using established validation concepts and statistical methods.
 
@@ -53,6 +53,34 @@ The [completion record](../data/scored/proquest/validation_completion_20261107/S
 
 `src/proquest_fresh_human_responses.py` reruns inclusion and all four existing modern deterministic-scoring variants using the completed additional 100-case response sets. Their sampling frame is the 91,068 remaining retained candidates after excluding the original fifty. The frame-specific outputs are in `validation_completion_20261107/fresh_human_analysis/`; both primary corrected baseline-gap intervals include zero. No pooled consensus is inferred.
 
-## Submission presentation
+## Earlier submission presentation revision
 
 The anonymous Overleaf ZIP includes the editable framework, Supplementary Note S2 and complete source-free recall decision log. The private author worksheet is supplied separately. The revised abstract has 188 words and six keywords; regular-weight mathematical minus signs are verified in the PDF. Eleven added methods references were checked against primary bibliographic sources; all 41 references are cited. Word counting merges included TeX sources, and all seven existing table datasets remain unchanged. See `review/SUBMISSION_FIXES_20261107.md`.
+
+## November 8 journal comparison and revision
+
+[The comparison and rating](review/QUALITY_QUANTITY_COMPARISON_20261108.md) examines five published *Quality & Quantity* papers on human validation and automated text analysis. The revision clarifies the research question and three contributions, adds the relevant journal literature, makes Table 1 explicit about inferential boundaries, distinguishes joint recovery from interpretation support among detections, and provides guidance for applying the framework to another study. It removes a peripheral survey-comparison paragraph and its four references. The 204-word abstract identifies the AI-assisted matching audit directly. Scientific results, sampling frames, and source exports are unchanged.
+
+The assessment is an assistant's editorial judgment: 7.0/10 before and 7.5/10 after, not an acceptance probability or independent peer review. The original manuscript and package, source/evidence hashes, build and test logs, standalone package check, and visual-review record are in `data/scored/proquest/quality_quantity_benchmark_20261107/` (the task began November 7 and finished November 8). All 97 offline, 33 scoring, and 33 forecast checks pass. The current anonymous ZIP compiles independently with matching PDF text. No submission has been made.
+
+## November 8 retrieval and processing audit
+
+The original TDM parser, batch, verifier and modern run logs were located and read. Citation exports now join all historical raw IDs and all modern retained IDs to the saved datasets, whose queries are the same. The original processing files explain all 9,715 historical and 2,128 modern retained-export article gaps. The modern gap consists of 2,063 rejected-only articles and 65 unpropagated no-prediction records. The historical raw export excludes one article that failed after retries; its later 42 candidates and 17 retained claims remain outside the frozen analysis. Filtering only that article from the current TDM exports reproduces all 222 frozen historical files byte-for-byte.
+
+Methods and Online Resource 1, Sect. S6, report the recovered flow and distinguish it from archive/query recall. Modern source and code hashes match the frozen manifest. Exact backend model snapshots and complete historical prompt/deployment histories remain incompletely documented. The manuscript has 9,688 words; source exports, saved human responses, scoring rules and numerical conclusions are unchanged. The prior manuscript is preserved under `data/scored/proquest/submission_readiness_20261108/before/`.
+
+The [submission-readiness report](../data/scored/proquest/submission_readiness_20261108/submission_readiness.txt) records the remaining practical steps. The current Overleaf ZIP is copied to Downloads after build, anonymity, standalone compilation and visual checks. No journal submission has been made.
+
+
+## November 8 concision revision
+
+The paper now follows one argument through selection, completeness, meaning and economic evaluation. Repeated framework definitions, denominator explanations and result recaps were removed; literature and methods were consolidated. The detailed before/after field, directional-association and modern topic tables, plus the historical coverage figure, now appear in Online Resource 1, Sect. S7. Its source is generated from `supplementary/additional_comparisons.tex` and included in Online Resource 2. The framework figure now correctly reports the recovered historical query and retrieval counts. All three numbered online resources remain available.
+
+The main paper has 7,063 words including 1,285 reference words, compared with 11,276 before this edit. The pre-edit source, PDF, package and evidence hashes are preserved under `data/scored/proquest/sol_paper_concision_20261108/before/`. All 290 frozen source and numerical evidence files are unchanged. The 19-page manuscript and eight-page supplement render cleanly and compile independently from the anonymous ZIP, with identical extracted PDF text and no LaTeX warnings. The portable reproduction scripts and all 97 offline, 33 scoring and 33 forecast checks pass. The current Overleaf ZIP and manuscript PDF are in Downloads.
+
+
+## November 8 final correctness and presentation audit
+
+The current paper is 7,085 words including references (5,798 excluding), with a 171-word abstract, six keywords, 45 cited references and 19 pages. The audit corrects the description of the human-horizon rule: the strict sensitivity excludes vague human codes, without independently establishing exact source-supported endpoints. It also defines abbreviations, clarifies the raw-export denominator, updates PPI++ to its 2026 published citation, alphabetizes references, and gives the eight-page supplement consistent numbering and Figure S1. The framework stays with the introduction.
+
+All 48 direct displayed-result comparisons, the portable reproduction scripts and all 163 required repository checks pass. All 290 frozen source and numerical evidence files remain unchanged. Main and supplementary PDFs compile independently from the final package with matching extracted text and no warnings; all final pages were visually inspected. See `data/scored/proquest/final_paper_audit_20261108/audit_report.txt` and the receipts there. The checked files replace the copies in Downloads.

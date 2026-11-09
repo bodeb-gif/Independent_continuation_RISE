@@ -1,0 +1,18 @@
+{
+  "frozen_evidence_files": 290,
+  "changed": [],
+  "pdfs": {
+    "manuscript": {
+      "pages": 19,
+      "out_of_page_text": [],
+      "replacement_glyph_pages": [],
+      "all_pages_visually_reviewed": true
+    },
+    "OnlineResource1": {
+      "pages": 8,
+      "out_of_page_text": [],
+      "replacement_glyph_pages": [],
+      "all_pages_visually_reviewed": true
+    }
+  }
+}

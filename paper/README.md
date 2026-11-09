@@ -1,5 +1,11 @@
 # ProQuest paper workspace
 
+**November 8, 2026:** this repository now targets an economics submission.
+Use the [economics revision plan](../docs/publication/ECONOMICS_SUBMISSION_20261108.md)
+to adapt the existing `Sol_paper/` draft. The Quality & Quantity and JCSS
+packages below are preserved working versions, not the current journal choice.
+The LOC methods paper uses the `LOC_validation` branch of this same repository.
+
 The new complete **Quality & Quantity** manuscript is in
 [`Sol_paper`](../Sol_paper/README.md), with an anonymous PDF, editable sources,
 supporting tables, and an iterative review record. It includes the annual

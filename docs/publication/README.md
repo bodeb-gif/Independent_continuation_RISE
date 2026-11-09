@@ -1,5 +1,13 @@
 # ProQuest publication evidence package
 
+**Current direction, November 8, 2026:** the active publication route is the
+[economics submission](ECONOMICS_SUBMISSION_20261108.md), including completed
+historical and modern ProQuest validation. The separate LOC methods paper is
+developed on the `LOC_validation` branch; see the
+[branch workflow](BRANCH_WORKFLOW_20261109.md).
+The dated preparation records below do not override completed validation or the
+[modern inclusion decision](MODERN_PAPER_INCLUSION_20261102.md).
+
 Started October 14, 2026 under the [publication plan](../PROQUEST_PUBLICATION_PLAN.md). The first paper concerns recovered economic forecasts in the selected annual ProQuest corpus, 1900–2010. Existing estimates are exploratory; direct source validation remains the main dependency.
 
 The existing writing now lives in the dedicated [paper workspace](../../paper/README.md).

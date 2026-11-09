@@ -2,8 +2,7 @@ PRIVATE SUBMISSION DETAILS - QUALITY & QUANTITY
 Keep outside the anonymous manuscript and reviewer-facing ZIP.
 
 ARTICLE TITLE
-Validating newspaper forecasts extracted by a large language model: Selection,
-completeness, meaning, and economic evaluation
+Validating LLM-extracted newspaper forecasts: From source coverage to economic evaluation
 
 AUTHOR AND CORRESPONDING AUTHOR
 Bode Bosell

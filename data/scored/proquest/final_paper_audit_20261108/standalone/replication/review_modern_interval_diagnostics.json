@@ -1,0 +1,68 @@
+[
+  {
+    "sample": "original50",
+    "response": "reviewer1",
+    "estimate": -0.033351950849756645,
+    "bootstrap_low": -0.09586020006277829,
+    "bootstrap_high": 0.0,
+    "replicates": 50000,
+    "nonpositive_denominator_draws": 0,
+    "n_eligible": 16,
+    "effective_eligible_n": 12.22579540846678,
+    "paired_discordance_counts": {
+      "-1": 1,
+      "0": 15
+    },
+    "note": "Exploratory within-year paired percentile bootstrap; tiny strata and unobserved discordance patterns limit coverage; finite-population correction omitted."
+  },
+  {
+    "sample": "original50",
+    "response": "reviewer2",
+    "estimate": -0.03474760189888638,
+    "bootstrap_low": -0.10171893694229668,
+    "bootstrap_high": 0.0,
+    "replicates": 50000,
+    "nonpositive_denominator_draws": 0,
+    "n_eligible": 16,
+    "effective_eligible_n": 12.59727963273758,
+    "paired_discordance_counts": {
+      "-1": 1,
+      "0": 15
+    },
+    "note": "Exploratory within-year paired percentile bootstrap; tiny strata and unobserved discordance patterns limit coverage; finite-population correction omitted."
+  },
+  {
+    "sample": "additional100",
+    "response": "a",
+    "estimate": 0.023951645612195455,
+    "bootstrap_low": -0.23933151299511043,
+    "bootstrap_high": 0.2751421012675784,
+    "replicates": 50000,
+    "nonpositive_denominator_draws": 0,
+    "n_eligible": 25,
+    "effective_eligible_n": 20.083025060432448,
+    "paired_discordance_counts": {
+      "-1": 5,
+      "0": 14,
+      "1": 6
+    },
+    "note": "Exploratory within-year paired percentile bootstrap; tiny strata and unobserved discordance patterns limit coverage; finite-population correction omitted."
+  },
+  {
+    "sample": "additional100",
+    "response": "b",
+    "estimate": -0.06270405856649117,
+    "bootstrap_low": -0.2831458312448073,
+    "bootstrap_high": 0.14700960906376362,
+    "replicates": 50000,
+    "nonpositive_denominator_draws": 0,
+    "n_eligible": 27,
+    "effective_eligible_n": 21.588269513201396,
+    "paired_discordance_counts": {
+      "-1": 5,
+      "0": 18,
+      "1": 4
+    },
+    "note": "Exploratory within-year paired percentile bootstrap; tiny strata and unobserved discordance patterns limit coverage; finite-population correction omitted."
+  }
+]

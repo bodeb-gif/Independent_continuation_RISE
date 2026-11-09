@@ -1,0 +1,14 @@
+{
+  "historical_raw": {
+    "files": 111,
+    "sha256": "8ec5d222620511e431034efee894b8e3f4a50f547a9d74a538eeb96e953e71bf"
+  },
+  "historical_verified": {
+    "files": 111,
+    "sha256": "e71cc182b7d4da1582fdc7074a523312defdcb81e99eef5cb60bd0c748d7185e"
+  },
+  "modern_verified": {
+    "files": 16,
+    "sha256": "d875618b67204486bc2e79729302fd17be3a1f7039fd79b3d785bbc0fa391ca8"
+  }
+}

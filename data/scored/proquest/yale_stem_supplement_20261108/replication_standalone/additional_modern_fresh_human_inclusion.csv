@@ -1,0 +1,7 @@
+response_set,decision,n_candidates,n,conditional_frame_n,weighted_share,provenance
+a,include,100,52,91068,0.5676966662274344,Author-confirmed fresh human form responses; original assistant-labelled export retained
+a,exclude,100,47,91068,0.4188534156580012,Author-confirmed fresh human form responses; original assistant-labelled export retained
+a,unclear,100,1,91068,0.013449918114564313,Author-confirmed fresh human form responses; original assistant-labelled export retained
+b,include,100,57,91068,0.6128850341032447,Author-confirmed fresh human form responses; original assistant-labelled export retained
+b,exclude,100,42,91068,0.3790184519364912,Author-confirmed fresh human form responses; original assistant-labelled export retained
+b,unclear,100,1,91068,0.008096513960264125,Author-confirmed fresh human form responses; original assistant-labelled export retained

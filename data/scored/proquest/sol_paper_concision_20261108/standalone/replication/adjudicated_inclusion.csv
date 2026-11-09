@@ -1,0 +1,5 @@
+frame,stage,n_candidates,include,exclude,unclear,precision_lower,precision_upper,interpretation
+historical_1900_2010,before_extra_pass,250,169,81,0,0.676,0.676,Author-approved inclusion adjudication; bounds classify unclear as excluded/included; no new interval
+historical_1900_2010,after_extra_pass,214,162,52,0,0.7570093457943925,0.7570093457943925,Author-approved inclusion adjudication; bounds classify unclear as excluded/included; no new interval
+modern_2011_2026,before_extra_pass,50,30,18,2,0.6,0.64,Author-approved inclusion adjudication; bounds classify unclear as excluded/included; no new interval
+modern_2011_2026,after_extra_pass,43,28,14,1,0.6511627906976745,0.6744186046511628,Author-approved inclusion adjudication; bounds classify unclear as excluded/included; no new interval

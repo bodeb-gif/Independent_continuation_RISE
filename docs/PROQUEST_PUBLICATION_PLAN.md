@@ -1,5 +1,15 @@
 # ProQuest research publication plan
 
+**November 8, 2026 scope update:** this repository now develops the economics
+submission. The active plan is [Economics submission](publication/ECONOMICS_SUBMISSION_20261108.md),
+with Eastern Economic Journal, Journal of Economic Studies, and Applied
+Economic Analysis as the initial shortlist. As clarified November 9, the LOC
+validation/methods paper uses the `LOC_validation` branch of this same project.
+The economics branch is `Bode_Econ`. The October plan below is
+retained as a dated record; its journal priority and pending-validation status
+are superseded. Completed ProQuest validation and the authorized modern period
+remain in the economics paper.
+
 Prepared October 14, 2026. Journal policies and prices below were checked on that date and should be checked again before submission. This is a proposed publication program, not a record of completed validation or a preregistration.
 
 **Recommendation:** develop one full empirical paper on the measurement, accuracy, and incremental information of economic forecasts reported in the selected ProQuest newspaper corpus. Journal of Computational Social Science is the strongest initial fit for a measurement-centered paper. Eastern Economic Journal is a plausible economics route. Journal of Business Cycle Research becomes attractive if the monthly forecasting question becomes the central contribution. None is an assured acceptance, and the current project still needs source-grounded validation before submission.

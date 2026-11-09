@@ -1,0 +1,5 @@
+reviewer,stage,p_unadjusted,odds_ratio,status
+reviewer1,before,0.006393402081705772,0.388422035480859,"Exploratory era contrast, no causal or project-wide significance claim"
+reviewer1,after,0.17655772330467812,0.5410044500953591,"Exploratory era contrast, no causal or project-wide significance claim"
+reviewer2,before,0.007847041128864073,0.40264127764127766,"Exploratory era contrast, no causal or project-wide significance claim"
+reviewer2,after,0.18866988806603352,0.5783365570599613,"Exploratory era contrast, no causal or project-wide significance claim"

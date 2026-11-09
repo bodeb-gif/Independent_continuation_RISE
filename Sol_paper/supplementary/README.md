@@ -2,7 +2,7 @@
 
 The manuscript identifies three numbered resources:
 
-- **Online Resource 1:** supplementary direction-selection table (S1), human annotation provenance (S2), interpretation failures and human benchmarks (S3), ratio estimators and sparse modern support (S4), and calendar-block uncertainty and precision planning (S5).
+- **Online Resource 1:** supplementary direction-selection table (S1), human annotation provenance (S2), interpretation failures and human benchmarks (S3), ratio estimators and sparse modern support (S4), calendar-block uncertainty and precision planning (S5), retrieval/processing reconciliation (S6), and additional coverage, field, directional and modern topic comparisons (S7).
 - **Online Resource 2:** source-free numerical data, categorical validation summaries, archived prompts, file index and portable reproduction scripts. `FILE_INDEX.csv` maps each packaged file to its purpose. All frame, weighting, variant, and uncertainty columns must be retained when interpreting a row.
 - **Online Resource 3:** the full 1,389-event AI-performed recall matching log, its summary, original assertion-capture bounds and the separate 124-event reassessment. The original log is author-approved; the separate AI reassessment has not received separate human approval.
 

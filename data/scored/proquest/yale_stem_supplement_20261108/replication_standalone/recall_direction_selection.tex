@@ -1,0 +1,37 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,tabularx,microtype}
+\usepackage[pdfauthor={},pdftitle={Supplementary Table S1}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\thispagestyle{empty}
+{\large\bfseries Supplementary Table S1. Forecast recovery by original-reference direction}\par\medskip
+Descriptive comparison of saved raw and retained ProQuest outputs on 203 historical articles with both stage records. Direction groups use the first human reference\textquotesingle s original categorical labels.\par\medskip
+{\bfseries A. Original reference (532 forecasts)}\par\smallskip
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Direction & Reference $n$ & Raw detected & Retained detected & Retained among raw\\\midrule
+Improvement & 230 & 149/230 (64.8\%) & 123/230 (53.5\%) & 122/149 (81.9\%)\\
+Deterioration & 252 & 160/252 (63.5\%) & 133/252 (52.8\%) & 132/160 (82.5\%)\\
+No change & 42 & 26/42 (61.9\%) & 14/42 (33.3\%) & 14/26 (53.8\%)\\
+Mixed & 3 & 3/3 (100.0\%) & 3/3 (100.0\%) & 3/3 (100.0\%)\\
+Unclear & 5 & 2/5 (40.0\%) & 0/5 (0.0\%) & 0/2 (0.0\%)\\
+\midrule
+All directions & 532 & 340/532 (63.9\%) & 273/532 (51.3\%) & 271/340 (79.7\%)\\
+\bottomrule\end{tabularx}\par\medskip
+{\bfseries B. Reference-exposed supported subset (319 forecasts)}\par\smallskip
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Direction & Reference $n$ & Raw detected & Retained detected & Retained among raw\\\midrule
+Improvement & 153 & 109/153 (71.2\%) & 95/153 (62.1\%) & 95/109 (87.2\%)\\
+Deterioration & 136 & 90/136 (66.2\%) & 78/136 (57.4\%) & 78/90 (86.7\%)\\
+No change & 24 & 15/24 (62.5\%) & 9/24 (37.5\%) & 9/15 (60.0\%)\\
+Mixed & 3 & 3/3 (100.0\%) & 3/3 (100.0\%) & 3/3 (100.0\%)\\
+Unclear & 3 & 1/3 (33.3\%) & 0/3 (0.0\%) & 0/1 (0.0\%)\\
+\midrule
+All directions & 319 & 218/319 (68.3\%) & 185/319 (58.0\%) & 185/218 (84.9\%)\\
+\bottomrule\end{tabularx}\par\medskip
+{\small\textit{Notes.} Detection means a saved certain source match; it does not require correct target, direction, scope, horizon or condition labels. Retained among raw uses only forecasts with certain matches at both stages in its numerator. Certain matches are not perfectly nested. For the original reference, 271 forecasts match both stages, 69 raw only, two retained only and 190 neither. The 67-detection difference is a net reduction, not an established count of individually deleted forecasts. Twelve other sampled articles lack retained-stage records; their eleven reference forecasts remain outside this paired comparison and are not coded as missed.\par\smallskip
+Panel B selects original reference candidates through reference-exposed support checks. It is not an independent reviewer or a repair of the original categorical labels. Targets, horizons, scope and source interpretation can differ across direction groups. Counts are descriptive, with no significance or causal filtering claim. Mixed and unclear labels remain in the denominators.\par\smallskip
+A separate reference-aligned national business signal check is inconclusive: the retained-minus-reference net-direction difference is $-0.073$, with a pointwise 95\% joint article-bootstrap interval of [$-0.201$, $0.052$]. The fixed-reference-article-weight sensitivity is $-0.143$ [$-0.302$, $0.011$]. These intervals use 5,000 joint resamples, condition on the saved reference and matching, omit reviewer and matching uncertainty, and provide no project-wide multiplicity protection. The source-free companion CSV retains the five-year-block sensitivity. This is not a correction of the complete machine-output signal, which also includes false positives.}
+\end{document}

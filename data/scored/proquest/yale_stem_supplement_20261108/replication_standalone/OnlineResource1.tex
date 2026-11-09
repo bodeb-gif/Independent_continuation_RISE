@@ -1,0 +1,236 @@
+\documentclass[10pt]{article}
+
+\usepackage[T1]{fontenc}
+
+\usepackage[margin=.8in]{geometry}
+
+\usepackage{booktabs,tabularx,amsmath,microtype,pdfpages}
+
+\usepackage[pdfauthor={Bode Bosell},pdftitle={Online Resource 1: Supplementary results and methods}]{hyperref}
+
+\setlength{\emergencystretch}{2em}
+
+\newcommand{\solnote}[1]{\par\smallskip{\footnotesize\textit{Notes:} #1\par}}
+
+\begin{document}
+
+\renewcommand{\thetable}{S\arabic{table}}\setcounter{table}{2}\renewcommand{\thefigure}{S\arabic{figure}}
+
+\includepdf[pages=-,pagecommand={\thispagestyle{plain}}]{supplementary/recall_direction_selection.pdf}
+
+\includepdf[pages=-,pagecommand={\thispagestyle{plain}}]{supplementary/provenance_note.pdf}
+
+\section*{S3. Interpretation failures and human benchmarks}
+
+\begin{table}[htbp]
+\caption{Applicable interpretation fields among 273 retained matches}\label{tab:s3}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}\toprule
+Field & Applicable & Incorrect & Unclear & Unassessable & Correct\\\midrule
+target & 273 & 9 & 0 & 0 & 264\\
+direction & 273 & 24 & 0 & 0 & 249\\
+scope & 273 & 60 & 0 & 0 & 213\\
+horizon & 273 & 56 & 22 & 74 & 121\\
+condition & 66 & 2 & 0 & 0 & 64\\
+\bottomrule\end{tabularx}
+\solnote{Failures overlap. All 532 reference forecasts form the supported-interpretation denominator. In a fixed target, direction, scope, horizon, condition ordering: 259 undetected; 9, 20, 52, 112 and 0 first failures; 80 fully supported. These field grades use GPT-4o-2024-08-06 matching, distinct from candidate-level human agreement.}
+\end{table}
+
+
+\begin{table}[htbp]
+\caption{Field agreement on identical human-accepted historical candidates}\label{tab:humanbenchmark}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
+Field & Machine--R1 & Machine--R2 & R1--R2\\\midrule
+Topic & 147/166 & 147/166 & 159/166\\
+Direction & 145/166 & 143/166 & 150/166\\
+Horizon & 107/166 & 115/166 & 147/166\\
+Scope & 109/166 & 111/166 & 157/166\\
+\bottomrule\end{tabularx}
+\solnote{All 166 candidates are accepted by both reviewers. Literal field matches; unresolved fields receive zero match credit. This common support differs from the reviewer-specific before/after table and from whole-article interpretation grading.}
+\end{table}
+
+
+\begin{table}[htbp]
+\caption{Era-specific historical candidate precision}\label{tab:era}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Era & Reviewer & Before & After & Dropped\\\midrule
+1900--1969 & 1 & 24/45 & 23/34 & 24.4\%\\
+1900--1969 & 2 & 23/45 & 23/34 & 24.4\%\\
+1970--2010 & 1 & 153/205 & 143/180 & 12.2\%\\
+1970--2010 & 2 & 148/205 & 141/180 & 12.2\%\\
+\bottomrule\end{tabularx}
+\solnote{Unclear counts as invalid. Pre-1970 includes 45 cases, later years 205. Exploratory pre-filter Fisher p=0.0064 and 0.0078; post-filter p=0.1766 and 0.1887. No adjustment across the wider analysis or causal era claim.}
+\end{table}
+
+
+\clearpage\section*{S4. Ratio correction, tuning and sparse paired support}
+
+Let $h_G=aG$, $h_X=aX$ be human eligibility and numerator scores, and $m_G,m_X$ the machine equivalents. Write $H=T_H(h_G)$, $K=T_H(h_X)$, $\delta_G=T_F(m_G)-T_M(m_G)$ and $\delta_X=T_F(m_X)-T_M(m_X)$. The corrected ratio is $\theta_\lambda=(K+\lambda\delta_X)/(H+\lambda\delta_G)$. Human-only and full DSL set $\lambda=0,1$. Correctness numerators are zero outside eligibility; for the paired gap, $X=Y-B$ with both $Y$ and $B$ already incorporating eligibility.
+
+For stratum $s$, population size $N_s$, reviewed sample $n_s$ and sampling fraction $f_s=n_s/N_s$, define the design covariance functional
+\[
+C(u,v)=\sum_s \frac{N_s^2(1-f_s)}{n_s}\widehat{\mathrm{Cov}}_s(u,v).
+\]
+At $\theta_\lambda$, set $u=h_X-\theta_\lambda h_G$ and $v=m_X-\theta_\lambda m_G$. The tuning equation is
+\[
+\lambda=\mathrm{clip}_{[0,1]}\left\{\frac{C(u,v)}{\sum_s N_s^2(1-f_s)S^2_{F,s}(v)/n_s}\right\},
+\]
+where $S^2_{F,s}$ is the known finite-frame machine-score variance. The admissible interval is shortened if necessary to keep corrected eligibility positive. The implementation solves this scalar equation numerically. No forecasting model is fitted. The plug-in standard error is $\sqrt{C(u-\lambda v,u-\lambda v)}/(H+\lambda\delta_G)$; normal intervals use 1.96 standard errors.
+
+This is a design-aware estimating-equation sensitivity inspired by PPI++, not the independent-sample PPI++ procedure. Estimated tuning contributes only second-order uncertainty under regular asymptotics, but no finite-sample variance or coverage guarantee is asserted. With $X=Y-B$ the paired gap is tuned directly; separately tuned accuracy and baseline need not subtract to that gap. Human references are treated as truth. The portable code in Online Resource 2 reproduces all 18 original and tuned historical estimate rows from anonymous review scores and four machine-frame cells.
+
+\begin{table}[htbp]
+\caption{Historical paired gap across human references and estimators}\label{tab:humanrescore}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}lXrrr@{}}\toprule
+Reviewer & Estimator & $\lambda$ & Gap, pp & 95\% interval, pp\\\midrule
+1 & Human only & 0.000 & $-10.9$ & $[-20.8,\,-1.0]$\\
+1 & Full DSL & 1.000 & $-1.8$ & $[-16.6,\,12.9]$\\
+1 & Power tuned & 0.319 & $-8.0$ & $[-16.4,\,0.4]$\\
+2 & Human only & 0.000 & $-7.2$ & $[-17.1,\,2.7]$\\
+2 & Full DSL & 1.000 & $+1.8$ & $[-12.8,\,16.3]$\\
+2 & Power tuned & 0.324 & $-4.3$ & $[-12.7,\,4.1]$\\
+\bottomrule\end{tabularx}
+\solnote{Historical frame 175,843 retained scored candidates; 250 reviewed. Eligibility is 110 for reviewer 1 and 111 for reviewer 2. Claim weights, review-design linearized normal intervals, finite-population correction. Human labels are treated as truth; intervals omit reviewer error and generalization across business cycles. Tuning uses the paired gap directly, so its estimate need not equal separately tuned accuracy minus separately tuned baseline.}
+\end{table}
+
+
+The original modern review contains 16 eligible cases per reviewer and only one model--baseline correctness disagreement, a model loss. Equal correctness in the other 15 includes both joint successes and joint failures. Effective weighted eligible sizes are 12.2 and 12.6. Within-year paired bootstrap intervals are $[-9.6,0.0]$ and $[-10.2,0.0]$ percentage points; the normal intervals span zero. These sparse-sample calculations cannot discover unobserved discordance patterns. Additional sets A/B contain 25/27 eligible cases and 11/9 discordances; their paired-bootstrap gap intervals are $[-23.9,27.5]$ and $[-28.3,14.7]$. All use 50,000 draws, joint row resampling within year, retaining eligibility and outcome pairing; no finite-population correction is applied to the bootstrap. Online Resource 2 supplies the complete diagnostic JSON and the design-based estimates.
+
+\clearpage\section*{S5. Calendar-block uncertainty and planning}
+
+\begin{table}[htbp]
+\caption{Block-t sensitivity on unchanged historical machine-score populations}\label{tab:blockt}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Population & Years & Blocks & Gap, pp & Adjusted interval, pp\\\midrule
+All topics & 2 & 56 & $-12.7$ & $[-26.0,\,0.6]$\\
+All topics & 5 & 23 & $-12.7$ & $[-28.6,\,3.3]$\\
+All topics & 10 & 12 & $-12.7$ & $[-36.7,\,11.3]$\\
+Business & 2 & 56 & $-12.4$ & $[-27.6,\,2.8]$\\
+Business & 5 & 23 & $-12.4$ & $[-30.4,\,5.7]$\\
+Business & 10 & 12 & $-12.4$ & $[-38.0,\,13.2]$\\
+Markets & 2 & 56 & $-19.6$ & $[-35.2,\,-3.9]$\\
+Markets & 5 & 23 & $-19.6$ & $[-39.9,\,0.7]$\\
+Markets & 10 & 12 & $-19.6$ & $[-50.2,\,11.0]$\\
+Prices & 2 & 50 & $-28.6$ & $[-37.7,\,-19.5]$\\
+Prices & 5 & 21 & $-28.6$ & $[-40.6,\,-16.6]$\\
+Prices & 10 & 11 & $-28.6$ & $[-46.5,\,-10.6]$\\
+Employment & 2 & 32 & $+13.7$ & $[-12.6,\,40.1]$\\
+Employment & 5 & 14 & $+13.7$ & $[-9.5,\,36.9]$\\
+Employment & 10 & 8 & $+13.7$ & $[-20.1,\,47.6]$\\
+\bottomrule\end{tabularx}
+\solnote{Let $d_i=hit_i-baseline_i$, $w_i$ be article-equal weights and $\hat\Delta=\sum w_i d_i/\sum w_i$. Block scores are $U_g=\sum_{i\in g}w_i(d_i-\hat\Delta)$. Variance is $[G/(G-1)]\sum_g U_g^2/(\sum_i w_i)^2$. Intervals use the $t_{G-1}$ critical value at $1-0.05/(2\cdot15)$. Calendar blocks are nonoverlapping, anchored at 1900. Approximate independence and regularity remain assumptions; this alternative is not a guarantee with few heterogeneous blocks.}
+\end{table}
+
+
+For planning only, scaling the present historical standard errors as $n^{-1/2}$ gives approximately 706--708 reviewed labels for a five-point 95\% half-width using the tuned estimator, 977--983 human-only and 2,114--2,166 full DSL. These are labels drawn from the retained scoring frame, including ineligible candidates. They assume unchanged composition, eligibility and surrogate quality, no reviewer error and the same sampling design. They are neither a power calculation nor a guarantee of era/topic precision. Stratification or targeted early-era recruitment requires a new probability design and weights.
+
+For the three-category diagnostic, joint weighted frequencies have forecast rows and outcome columns ordered economic improvement (including falling unemployment), flat, economic deterioration (including rising unemployment). The score is $(\mathrm{trace}(P)-f^\top o)/(1-o^\top o)$. It retains all original categories and outcomes, including the early business proxy. The score is undefined for a degenerate observed distribution. Source-free cells in Online Resource 2 reproduce each value; no uncertainty or significance claim is attached.
+
+\clearpage\section*{S6. Retrieval and processing reconciliation}
+
+A November 8, 2026 audit joined citation metadata from the saved TDM datasets to the frozen exports and read the original article, candidate, retained and rejected JSONL files in TDM Studio. Historical metadata contains 156,436 unique identifiers; every one of the 156,435 frozen raw-export identifiers matches. Modern metadata contains 46,248 identifiers; all 44,120 retained-export identifiers match. Neither join has a claim-article date mismatch. These are observations of saved datasets, rather than contemporaneous immutable search receipts.
+
+Both datasets show the query \texttt{(recession OR downturn OR depression OR recovery OR slump) NEAR/10 (predict* OR expect* OR forecast* OR outlook OR likely OR coming OR ahead OR fear*)}. The historical dataset covers January 1, 1900--December 31, 2010 and was created July 29, 2026. The modern dataset covers January 1, 2011--September 1, 2026 and was created September 16, 2026. Retrieval counts do not measure all searchable newspaper articles or forecasts missed by the query.
+
+\begin{table}[htbp]
+\caption{Reconciled processing stages for the frozen analysis populations}\label{tab:processingflow}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Stage or disposition & Historical & Modern\\\midrule
+Retrieved article identifiers & 156,436 & 46,248\\
+Article identifiers represented in raw extraction & 156,435 & 46,248\\
+Candidate claims & 488,660 & 174,684\\
+Retained candidate claims & 274,070 & 91,118\\
+Rejected candidate claims & 214,590 & 83,566\\
+Article identifiers represented in retained exports & 146,720 & 44,120\\
+Articles with only rejected candidates & 9,715 & 2,063\\
+Raw no-prediction articles absent from final files & 0 & 65\\
+Retrieved articles absent from frozen raw extraction & 1 & 0\\
+\bottomrule\end{tabularx}
+\solnote{Historical: 1900--2010; modern: 2011--2026. Retained exports include no-prediction rows. Modern retained counts precede removal of 19 default-kept exceptions. The 65 omitted empty records all belong to 2011. The 20,580 repeated modern empty rows are separate from these omissions. A no-prediction marker records a pipeline output, not independent evidence that an article contains no forecasts.}
+\end{table}
+
+The historical parser log records 156,436 source records across 111 annual shards and zero unparseable/empty skips. The one article absent from the frozen extraction has a recorded failure after retries. Current TDM files subsequently contain 42 candidates for that article, with 17 retained and 25 rejected. Filtering that identifier from current raw and retained exports reproduces all 222 frozen export files byte-for-byte, using filename-plus-SHA-256 inventories. The later records are excluded from the paper's results. Original downloaded annual archives and recorded Git import hashes independently match the same 222 files.
+
+Within each year, candidate-record multisets reconcile exactly to retained plus rejected records, with the added historical article excluded. Comparison uses complete candidate JSON, including source quotations, removing only the added verification reason. This checks multiplicities rather than deduplicating equal labels; no candidates remain unassigned. Modern source, prediction, retained and rejection files match all 64 source hashes in the saved modern manifest, and all five recorded code hashes match. The sixteen modern retained-export hashes match the frozen local files.
+
+Recovered parser, batch, verifier and modern run logs record the proxy alias \texttt{gpt\_4o\_mini}. The audit resolves the article-count gaps and links current source records to frozen exports. Exact backend snapshots, complete historical prompt/deployment histories, semantic correctness of empty outputs, archive-wide retrieval recall and within-article extraction recall remain separate questions. Licensed text and full original records remain in TDM Studio; this note reports only aggregate processing evidence.
+
+
+\graphicspath{{figures/}{supplementary/}}
+
+\clearpage\section*{S7. Additional comparisons}
+
+These comparisons report historical coverage, annotation agreement, directional association, and modern topic-level accuracy. Each exhibit states its population and uncertainty definition.
+
+\subsection*{Historical coverage}
+\begin{figure}[htbp]
+\centering\includegraphics[width=.9\linewidth]{historical_coverage.pdf}
+\caption{Historical retained, scored, and reviewed candidates by decade. Review is concentrated in recent decades: 205 of 250 candidates date from 1970 onward; only three date from 1900--1929. Counts describe the query-selected corpus and candidate sample, not general newspaper coverage.}
+\end{figure}
+
+\subsection*{Field agreement before and after filtering}
+
+\begin{table}[htbp]
+\caption{Historical field agreement conditional on each reviewer's inclusion}\label{tab:fields}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+& \multicolumn{2}{c}{Reviewer 1} & \multicolumn{2}{c}{Reviewer 2}\\
+Field & Before & After & Before & After\\\midrule
+Topic & 156/177 & 148/166 & 152/171 & 146/164\\
+Direction & 154/177 & 145/166 & 148/171 & 143/164\\
+Horizon & 115/177 & 106/166 & 118/171 & 112/164\\
+Scope & 114/177 & 108/166 & 113/171 & 108/164\\\bottomrule
+\end{tabularx}
+\solnote{Unresolved and missing fields receive zero match credit. Counts condition on inclusion by the named reviewer. Before/after supports differ. On the identical retained claims, attributes and field agreement are unchanged by construction. These measures describe annotation agreement; economic correctness is evaluated separately.}
+\end{table}
+
+
+Modern horizon agreement is 26/35 and 27/33 before filtering, and 24/32 and 25/31 afterward, against reviewers 1 and 2. Scope agreement is 24/35 and 23/33 before, and 22/32 and 22/31 afterward. Filtering changes the accepted support without editing attributes.
+
+Reviewer 1's historical direction agreement is 65/71 (91.5\%) with machine labels visible and 89/106 (84.0\%) with labels concealed; horizon agreement is 51/71 (71.8\%) and 64/106 (60.4\%). Batches differ in both exposure and composition, preventing a causal blinding interpretation. Price and unemployment fields contain not-applicable matches, so overall field match rates do not measure accuracy among substantive price or employment forecasts. Reviewer 1's current-state convention is incompatible in the first batch and is omitted from comparable field summaries.
+
+\clearpage\subsection*{Directional association and horizon sensitivity}
+
+\begin{table}[htbp]
+\caption{Exploratory historical directional association under machine interpretations}\label{tab:directional}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Measure & Markets & Prices\\\midrule
+Directional claims & 24,466 & 20,670\\
+Forecasts predicting a rise & 49.6\% & 59.8\%\\
+Outcomes that rise & 70.0\% & 91.3\%\\
+Rise after an up forecast & 69.7\% & 92.7\%\\
+Rise after a down forecast & 70.3\% & 89.3\%\\
+True-skill statistic & $-0.007$ & 0.103\\
+Pointwise 95\% interval & [$-0.065$, 0.019] & [0.038, 0.189]\\\bottomrule
+\end{tabularx}
+\solnote{Claim weights, sign-only outcomes, flat forecasts and exactly flat outcomes excluded. Original eligible price and market supports include inferred/default horizons. The statistic is $P(\widehat y=\mathrm{up}\mid y=\mathrm{up})+P(\widehat y=\mathrm{down}\mid y=\mathrm{down})-1$. Intervals use 23 market and 21 price five-year blocks with 20,000 draws; exploratory, pointwise, conditional on machine interpretations. No independent-claim Pesaran--Timmermann significance test is asserted.}
+\end{table}
+
+
+Equal-article directional scores are similar: markets $-0.008$ [$-0.064$, 0.021] and prices 0.100 [0.030, 0.186], using pointwise five-year intervals. On numeric-horizon common support, 11,805 market claims yield comparator gaps of $-14.1$, $-17.0$ and $-18.5$ points under original-band, horizon-scaled-band and sign-only specifications; 10,828 price claims yield $-28.0$, $-33.4$ and $-36.9$. All six pointwise five-year intervals exclude zero. These comparisons do not correct the machine interpretations or establish incremental skill conditional on print-date information.
+
+\subsection*{Modern machine-scored topic comparisons}
+
+\begin{table}[htbp]
+\caption{Modern descriptive accuracy under the unchanged scoring rules}\label{tab:modern}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Population & Claims & Accuracy & Baseline & Gap, pp\\\midrule
+Business & 33,509 & 23.5\% & 31.7\% & $-8.2$\\
+Markets & 9,234 & 36.2\% & 75.3\% & $-39.1$\\
+Prices & 6,750 & 44.2\% & 73.7\% & $-29.5$\\
+Employment & 7,393 & 29.0\% & 55.6\% & $-26.7$\\
+All topics & 56,886 & 28.7\% & 46.4\% & $-17.7$\\\bottomrule
+\end{tabularx}
+\solnote{2011--2026 exports; mature outcomes under the October 20, 2026 snapshots. Equal article weights within each population; 23,775 articles overall. Baselines predict rising production, stock prices and price levels, and falling unemployment. Modern contrasts are descriptive and do not inherit the historical adjusted intervals.}
+\end{table}
+
+
+
+\end{document}

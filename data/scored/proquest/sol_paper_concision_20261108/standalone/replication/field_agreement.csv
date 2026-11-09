@@ -1,0 +1,23 @@
+reviewer,field,before_matches,before_n,after_matches,after_n,interpretation
+reviewer1,topic,156,177,148,166,Literal field agreement; may include not-applicable matches
+reviewer1,direction,154,177,145,166,Literal field agreement; may include not-applicable matches
+reviewer1,price_direction,132,177,125,166,Literal field agreement; may include not-applicable matches
+reviewer1,unemployment_direction,150,177,140,166,Literal field agreement; may include not-applicable matches
+reviewer1,horizon_months,115,177,106,166,Literal field agreement; may include not-applicable matches
+reviewer1,confidence,130,177,124,166,Literal field agreement; may include not-applicable matches
+reviewer1,voice,136,177,126,166,Literal field agreement; may include not-applicable matches
+reviewer1,speaker_name,117,177,107,166,Literal field agreement; may include not-applicable matches
+reviewer1,scope,114,177,108,166,Literal field agreement; may include not-applicable matches
+reviewer1,is_quoted_forecaster,131,177,122,166,Literal field agreement; may include not-applicable matches
+reviewer1,current_state,55,72,53,70,Incompatible original-batch convention; not a comparable overall accuracy
+reviewer2,topic,152,171,146,164,Literal field agreement; may include not-applicable matches
+reviewer2,direction,148,171,143,164,Literal field agreement; may include not-applicable matches
+reviewer2,price_direction,127,171,123,164,Literal field agreement; may include not-applicable matches
+reviewer2,unemployment_direction,145,171,139,164,Literal field agreement; may include not-applicable matches
+reviewer2,horizon_months,118,171,112,164,Literal field agreement; may include not-applicable matches
+reviewer2,confidence,127,171,121,164,Literal field agreement; may include not-applicable matches
+reviewer2,voice,127,171,121,164,Literal field agreement; may include not-applicable matches
+reviewer2,speaker_name,101,171,96,164,Literal field agreement; may include not-applicable matches
+reviewer2,scope,113,171,108,164,Literal field agreement; may include not-applicable matches
+reviewer2,is_quoted_forecaster,129,171,123,164,Literal field agreement; may include not-applicable matches
+reviewer2,current_state,123,171,120,164,Literal field agreement; may include not-applicable matches

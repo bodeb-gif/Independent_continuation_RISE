@@ -1,0 +1,3 @@
+reviewer,accepted,n_reviewed,unweighted_precision,weighted_accepted_total,frame_n,weighted_precision,weighted_precision_exact
+1,87,150,0.58,56602.50303030303,91118,0.621200015697261,9339413/15034470
+2,90,150,0.6,57520.29090909091,91118,0.6312725357129317,1581808/2505745

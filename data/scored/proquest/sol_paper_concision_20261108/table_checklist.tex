@@ -1,0 +1,13 @@
+\begin{table}[htbp]
+\caption{Validation evidence and the inference it supports}\label{tab:checklist}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.14\linewidth}*{3}{>{\raggedright\arraybackslash}X}@{}}\toprule
+Stage & Reference and unit & Required comparison & Boundary on inference\\\midrule
+0. Retrieval & Searchable and returned articles & Query coverage and processing manifests & Without coverage, restrict claims to recovered material.\\
+1. Selection & Human-reviewed candidates in the sampled frame & Inclusion precision and accepted-candidate retention & Valid survivors do not establish source completeness.\\
+2. Completeness & Source assertions in whole-article inventories & Detection, stage coverage, and one-to-one matching bounds & Candidate-only review cannot estimate missed forecasts.\\
+3. Meaning & Matched assertions and accepted candidates, on explicit supports & Joint interpretation support and field agreement & A detected forecast need not support its assigned target or horizon.\\
+4. Evaluation & Eligible national forecasts in the retained frame & Paired baseline gap; human-only, DSL, and tuned estimates & Corrections do not recover forecasts outside the frame.\\\bottomrule
+\end{tabularx}
+\solnote{Report exclusions, reviewer exposure, model versions, weights, and field-specific denominators. Uncertainty requires article resampling for selection and completeness, reference and matching sensitivities for meaning, and review-design and calendar-block calculations for evaluation. No single interval incorporates all these errors. Online Resource 2 indexes the corresponding data and code.}
+\end{table}

@@ -1,10 +1,24 @@
-# Economic forecasts in historical newspapers
+# Bode Econ — newspaper forecasts and economic expectations
 
 This project studies the measurement, accuracy and predictive information of
-forecasts reported in selected US newspapers. The active corpus is **annual
-ProQuest economy claims, 1900–2010**. Machine-verified exports are primary and
-raw exports provide sensitivity checks. LOC supports extraction validation;
-its historical results are kept separate.
+forecasts reported in selected US newspapers. The `Bode_Econ` branch develops the
+**economics submission**, using annual ProQuest claims for **1900–2010** and
+the authorized, validated **2011–2026** extension, with separate period-specific
+denominators. Machine-verified exports are primary and historical raw exports
+provide sensitivity checks.
+
+The central question is: **What can newspaper forecasts tell us about economic
+expectations once their original meaning is respected?** Start with the
+[economics submission plan](docs/publication/ECONOMICS_SUBMISSION_20261108.md).
+The initial shortlist is Eastern Economic Journal, Journal of Economic Studies,
+and Applied Economic Analysis.
+
+The `LOC_validation` branch of this same repository develops the **Library of
+Congress validation and methods paper**. Both branches contain the full project;
+their active paper scopes differ. The
+[branch workflow](docs/publication/BRANCH_WORKFLOW_20261109.md) explains the
+boundary and switching commands. Historical LOC material remains on this branch
+for reproduction only.
 
 Start with the [research plan](docs/RESEARCH_PLAN.md) and
 [active analysis guide](docs/PROQUEST_ANALYSIS.md).
@@ -13,7 +27,7 @@ Start with the [research plan](docs/RESEARCH_PLAN.md) and
 
 | Area | Starting point |
 | --- | --- |
-| Paper | [Workspace and existing outline](paper/README.md) |
+| Paper | [Existing full draft](Sol_paper/README.md), [economics revision plan](docs/publication/ECONOMICS_SUBMISSION_20261108.md) |
 | Analysis | [Findings and interpretation](docs/PROQUEST_ANALYSIS_DEEP_DIVE.md) |
 | Results | [Evidence and experiment index](data/scored/proquest/README.md) |
 | Code | [Entry points by workstream](src/README.md) |
@@ -25,7 +39,10 @@ The evidence distinguishes forecast measurement from model improvement.
 Outcome definitions materially affect some conclusions; historical RNN
 superiority and stable incremental predictive value have not been established.
 All tested model arms, including unsuccessful candidates, remain available.
-Source validation, modern evaluation and substantive paper drafting are deferred.
+Completed ProQuest human validation and saved modern results remain part of the
+paper. Earlier documents that describe them as deferred are dated records,
+superseded by the [modern inclusion decision](docs/publication/MODERN_PAPER_INCLUSION_20261102.md)
+and the economics submission plan.
 
 ## Running the analysis
 

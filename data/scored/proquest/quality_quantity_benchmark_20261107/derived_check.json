@@ -1,0 +1,10 @@
+{
+  "description": "Arithmetic clarification only; existing first-reference counts unchanged",
+  "reference_forecasts": 532,
+  "retained_detections": 273,
+  "supported_interpretations": 80,
+  "joint_recovery_percent": 15.0,
+  "supported_among_detected_percent": 29.3,
+  "new_model_calls": 0,
+  "new_fits": 0
+}

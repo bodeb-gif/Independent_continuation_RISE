@@ -1,0 +1,59 @@
+{
+  "n_reviewed": 150,
+  "frame_n": 91118,
+  "precision": [
+    {
+      "reviewer": 1,
+      "accepted": 87,
+      "n_reviewed": 150,
+      "unweighted_precision": 0.58,
+      "weighted_accepted_total": 56602.50303030303,
+      "frame_n": 91118,
+      "weighted_precision": 0.621200015697261,
+      "weighted_precision_exact": "9339413/15034470"
+    },
+    {
+      "reviewer": 2,
+      "accepted": 90,
+      "n_reviewed": 150,
+      "unweighted_precision": 0.6,
+      "weighted_accepted_total": 57520.29090909091,
+      "frame_n": 91118,
+      "weighted_precision": 0.6312725357129317,
+      "weighted_precision_exact": "1581808/2505745"
+    }
+  ],
+  "agreement_count": 134,
+  "observed_agreement": 0.8933333333333333,
+  "chance_agreement": 0.5106222222222222,
+  "kappa": 0.7820361456725093,
+  "kappa_exact": "8611/11011",
+  "decision_marginals": [
+    {
+      "include": 87,
+      "exclude": 62,
+      "unclear": 1
+    },
+    {
+      "include": 90,
+      "exclude": 59,
+      "unclear": 1
+    }
+  ],
+  "precision_method": "Sum over years of N_y times accepted_y/(n0_y+n1_y), divided by 91,118.",
+  "combined_probability": "n0_y/N_y + (1-n0_y/N_y)*n1_y/(N_y-n0_y) = (n0_y+n1_y)/N_y",
+  "kappa_method": "Unweighted categorical Cohen kappa; include/exclude/unclear remain separate.",
+  "unclear_precision_rule": "Unclear counts as not accepted; all 150 remain in the denominator.",
+  "response_mapping": "A paired with original reviewer 1; B with original reviewer 2, matching author-supplied 87/90 totals. Earlier confirmation leaves individual mapping unspecified.",
+  "historical_modern_pooled": false,
+  "source_exports_modified": false,
+  "input_sha256": {
+    "data/scored/proquest/reverify300_20261022/paired_comparison.json": "ca5fe8e60f7abda44c30c4dbd1bd047343f2e00e5e70bd8c22d9386ffb86b2a6",
+    "data/scored/proquest/source_review_additional150_v1/manifest.json": "da8789bfc1e47b711b564004496090cd7c6d768a43bc27b2ae84371afcdf786a",
+    "data/scored/proquest/validation_followup_20261107/modern_additional100_sample.csv": "aa5bbe55c92d62da57bdbac81cf370787889e3f5fae87b4133086865ed651146",
+    "data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_a/categorical_transcription.json": "c39ffcc62b7740663607ee6970a1447c278ce999bedbba83098ed6b82c89afce",
+    "data/scored/proquest/validation_resolution_20261107/demonstrations/sol61_b/categorical_transcription_corrected_candidate.json": "ea08ca225137821cf1325bcd9ce4febd8d8f44c50d1c8d7f4ce397f8a4567472",
+    "data/scored/proquest/validation_completion_20261107/fresh_human_response_confirmation.json": "13b2e047ef262e6201c1089688876665645f047e553e5e3e3c6ed0f87cb4b29b"
+  },
+  "reproduction_script_sha256": "482a900f8df531fca9ccf9bc89a366a34db3ac7acf29dc350d0ac3f5f737a35e"
+}

@@ -1,0 +1,3 @@
+reviewer,reviewer_type,articles_completed,extraction_status,definite_forecasts,uncertain_candidates,source_support_unresolved_candidates,zero_definite_forecast_articles,quantitative_comparison
+human_1,human,215,complete,543,50,47,not tabulated here,Reported raw/retained recall percentages use this reference
+human_2,human,215,complete,463,135,not separately classified,107,Completed separate inventory; second-reference capture bounds reported separately

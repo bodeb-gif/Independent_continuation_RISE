@@ -1,0 +1,45 @@
+Final paper audit - 8 November 2026
+
+Outcome
+
+The shortened manuscript and supplements are internally consistent with the audited saved numerical evidence. Final length is 7,085 words INCLUDING references (5,798 excluding references), 19 pages, a 171-word abstract, six keywords, five main tables, two main figures, and 45 cited references. Online Resource 1 has eight pages. The original shorter draft is preserved in before/.
+
+Corrections made
+
+1. Corrected the description of the strict human-horizon sensitivity. It excludes human-vague codes; it does not independently establish exact source-supported endpoints. Added the actual compatible-horizon rule from src/proquest_human_rescore.py, including the 4-8 and 9-15 month ranges and vague/default treatment. No score or outcome changed.
+2. Specified that the 9,715 historical articles missing from retained exports are raw-export articles, preserving the distinction from the separately failed retrieved article.
+3. Defined abbreviations, removed an unnecessary assertion of review independence, specified the horizon scaling factor, and clarified eligibility in the supplementary ratio notation.
+4. Updated PPI++ from a preprint citation to Angelopoulos, Duchi and Zrnic (2026), Annals of Applied Statistics 20(3), 2235-2252, DOI 10.1214/26-AOAS2215. Removed the obsolete 2023a/2023b distinction. Corrected alphabetical reference order and contiguous FRED date suffixes.
+5. Fixed supplement page numbering to 1-8, labelled the supplementary figure S1, and removed editorial-history wording from S7.
+6. Kept the framework figure with the introduction, tightened repetitive explanatory sentences and the abstract, and avoided an almost-empty final reference page.
+
+Checks completed
+
+- 48 direct comparisons of displayed table rows and narrative numerical anchors against frozen CSV evidence passed, including precision/retention, common-support field agreement, human estimators, employment definitions, historical intervals, modern topic results, and directional association.
+- The portable archive independently reproduces all 18 historical estimator rows, all 15 block-t intervals, field and era tables, interpretation arithmetic, precision counts, directional intervals and figures.
+- All 97 offline, 33 scoring and 33 forecast checks pass.
+- All 290 frozen source and numerical evidence files retain their previous SHA-256 hashes; no source exports, human responses, scoring rules or numerical conclusions changed.
+- All 45 bibliography entries are cited. Journal-article metadata was checked against primary registration/publisher records; books, preprints and data/platform citations were checked against their official sources where accessible. Crossref did not cover the Törnberg DOI, which was confirmed directly with Sociologica. Automated access to JSTOR and NBER is restricted; no content was invented from those retrieval failures.
+- The current journal guidance was checked: the paper's length, abstract, keywords, heading structure, editable sources, anonymous package and data availability statement remain compatible with the documented requirements. Private submission fields still require author review in the portal.
+- Main and supplementary PDFs compile independently from the delivered ZIP, producing matching extracted text with no undefined references or LaTeX warnings. Portable reproduction scripts pass from that independent extraction.
+- All final manuscript and supplement pages were visually reviewed. No clipped text, replacement glyphs, broken tables, inconsistent supplement page numbers or orphan final reference page remained.
+
+Primary reference and submission checks
+
+https://link.springer.com/journal/11135/submission-guidelines
+https://web.stanford.edu/~jduchi/publications.html
+https://api.crossref.org/works/10.1214/26-AOAS2215
+https://sociologica.unibo.it/article/view/19461
+https://link.springer.com/article/10.1007/s11135-026-02894-9
+https://link.springer.com/article/10.1007/s11135-025-02357-7
+The saved reference_metadata.json records the primary metadata checks for the article DOIs; numerical and standalone receipts are alongside this report.
+
+Scope
+
+This is a reproducibility, reporting, reference and presentation audit of the saved evidence, not a new independent human recoding of every source passage. Existing limits on annotation, source coverage, exact model snapshots and economic inference remain disclosed. The audit makes no new claim of general newspaper forecasting accuracy or publication acceptance. No submission or external message was sent.
+
+Delivery
+
+Downloads/Bode_Econ_Overleaf_2026-11-08.zip
+Downloads/Bode_Econ_Manuscript_2026-11-08.pdf
+Downloads/Bode_Econ_Submission_Readiness_2026-11-08.txt
