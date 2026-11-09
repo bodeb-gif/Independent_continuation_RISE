@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-09",
+  "source_commit": "55aa5311529e4901376acf0ba3944ced12bf89a3",
+  "purpose": "Retain useful LOC planning and partial page inputs before deleting mistakenly created standalone repository. All existing project files remain on both branches.",
+  "files": [
+    {
+      "source": "/Users/bodebosell/Documents/GitHub/Bode_LOC_Validation/docs/PAPER_PLAN.md",
+      "destination": "docs/loc/PAPER_PLAN.md",
+      "sha256": "68e32a48388da8734a8cd393164f6272b13f2df34569e7b60f845565afdde0ee"
+    },
+    {
+      "source": "/Users/bodebosell/Documents/GitHub/Bode_LOC_Validation/docs/DATA_STATUS.md",
+      "destination": "docs/loc/DATA_STATUS.md",
+      "sha256": "bf52480d41248d78a23cade25d024423ccbf10f3033cd6e5a862cd524830155d"
+    },
+    {
+      "source": "/Users/bodebosell/Documents/GitHub/Bode_LOC_Validation/docs/IMPORTED_DATA_COUNTS_20261108.json",
+      "destination": "docs/loc/IMPORTED_DATA_COUNTS_20261108.json",
+      "sha256": "88237c29ac6be7802954e9d884091c1ce16808d18a631b9feec9e86f16baffc8"
+    },
+    {
+      "source": "/Users/bodebosell/Documents/GitHub/Bode_LOC_Validation/paper/outline.md",
+      "destination": "paper/loc_validation/outline.md",
+      "sha256": "aeb90d5f4ba34102e7278a86c54c529c161d155397d5ace5cc66770d135c6ae9"
+    },
+    {
+      "source": "/Users/bodebosell/Documents/GitHub/Bode_LOC_Validation/requirements.txt",
+      "destination": "requirements-loc.txt",
+      "sha256": "7f109f8d122161cf2d9b82e922f141e58ab4bf01bbec8bef5c2358f3c1be14ba"
+    },
+    {
+      "source": "/Users/bodebosell/Documents/GitHub/Bode_LOC_Validation/data/loc/partial/monthly_manifest.csv",
+      "destination": "data/loc/partial/monthly_manifest.csv",
+      "sha256": "9ea93927373175e576d8f06419be757708d2c89fdc4ce7cc79cd9f461d7f6741"
+    },
+    {
+      "source": "/Users/bodebosell/Documents/GitHub/Bode_LOC_Validation/data/loc/partial/pages_monthly.shard1of153.jsonl",
+      "destination": "data/loc/partial/pages_monthly.shard1of153.jsonl",
+      "sha256": "306507235d28e817330daa441e980a1c5812ad0275356ee9bfd8cc4d7218e926"
+    },
+    {
+      "source": "/Users/bodebosell/Documents/GitHub/Bode_LOC_Validation/data/loc/partial/monthly_denominators.csv",
+      "destination": "data/loc/partial/monthly_denominators.csv",
+      "sha256": "094cfdeed1f69cdae198c5b640c99996d21884dbb9df03fd27907b75cf0a838f"
+    }
+  ],
+  "documentation_adapted_after_copy": true
+}

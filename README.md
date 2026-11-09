@@ -1,4 +1,29 @@
-# Bode Econ — newspaper forecasts and economic expectations
+# LOC validation — newspaper forecast methods
+
+You are on the **`LOC_validation` branch** of the full Bode_Econ project.
+This branch develops the Library of Congress validation and methods paper.
+Start with the [LOC paper plan](docs/loc/PAPER_PLAN.md),
+[data status](docs/loc/DATA_STATUS.md), and
+[manuscript outline](paper/loc_validation/outline.md).
+The economics paper is on `Bode_Econ`; switch with `git switch Bode_Econ`.
+Both branches preserve the complete project. The economics overview below
+documents retained work and does not change this branch's LOC research scope.
+
+To rebuild the LOC review using local sources:
+
+```bash
+python3 src/loc_validation.py claim-review \
+  --pages data/loc/partial/pages_monthly.shard1of153.jsonl \
+  --pages validation/gold_extraction/gold_pages.jsonl \
+  --n 120 --seed 20260924 \
+  --out validation/loc_review/generated/loc_claim_review.html
+```
+
+The available OCR is a partial collection. The existing gold is model-annotated,
+and a prepared review interface is not a completed human review. Preserve these
+limits when writing the methods paper.
+
+## Retained economics project
 
 This project studies the measurement, accuracy and predictive information of
 forecasts reported in selected US newspapers. The `Bode_Econ` branch develops the

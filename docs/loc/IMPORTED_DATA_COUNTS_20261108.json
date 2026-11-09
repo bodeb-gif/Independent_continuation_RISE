@@ -1,0 +1,44 @@
+[
+  {
+    "path": "data/claims/claims_monthly.jsonl",
+    "records": 30765,
+    "unique_pages": 11736,
+    "no_predictions_records": 0,
+    "parse_errors": []
+  },
+  {
+    "path": "data/loc/partial/pages_monthly.shard1of153.jsonl",
+    "records": 103,
+    "unique_pages": 103,
+    "no_predictions_records": 0,
+    "parse_errors": []
+  },
+  {
+    "path": "validation/gold_extraction/gold_pages.jsonl",
+    "records": 16,
+    "unique_pages": 16,
+    "no_predictions_records": 0,
+    "parse_errors": []
+  },
+  {
+    "path": "validation/gold_extraction/gold_claims.jsonl",
+    "records": 16,
+    "unique_pages": 16,
+    "no_predictions_records": 0,
+    "parse_errors": []
+  },
+  {
+    "path": "validation/loc_review/loc_claim_review.manifest.jsonl",
+    "records": 120,
+    "unique_pages": 62,
+    "no_predictions_records": 0,
+    "parse_errors": []
+  },
+  {
+    "path": "validation/loc_review/recall_pilot_pages.jsonl",
+    "records": 24,
+    "unique_pages": 24,
+    "no_predictions_records": 0,
+    "parse_errors": []
+  }
+]
