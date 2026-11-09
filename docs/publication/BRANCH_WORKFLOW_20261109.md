@@ -1,7 +1,8 @@
 # Two paper branches — November 9, 2026
 
 The author clarified that the two papers should use branches of this existing
-project. The separate LOC repository was created in error and is being removed.
+project. The separate LOC repository was created in error. Its local checkout
+has been removed; deletion of its GitHub copy is pending the permission below.
 The existing project, Git history, source exports, results, and manuscripts are
 retained. Its workspace directory remains `Bode_Econ`.
 
@@ -31,6 +32,11 @@ argument; LOC development evidence is not a replacement for it.
 
 This setup creates local branches. The existing origin and its remote branches
 are retained; no full-workspace checkpoint is published to the public origin as
-part of this correction. The separate `bodeb-gif/Bode_LOC_Validation` GitHub repo
-and its sibling checkout are removed once their useful LOC planning files have
-been retained on `LOC_validation`.
+part of this correction. Useful LOC planning files and partial OCR inputs were
+retained on `LOC_validation` before removing the standalone sibling checkout.
+
+GitHub rejected deletion of `bodeb-gif/Bode_LOC_Validation` because the current
+CLI token lacks the `delete_repo` scope. Browser control was unavailable. That
+private remote copy remains pending either GitHub reauthorization or deletion
+in its repository Settings. The existing project repository is not a deletion
+target.
