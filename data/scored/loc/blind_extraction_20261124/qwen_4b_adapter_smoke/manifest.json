@@ -1,0 +1,149 @@
+{
+  "population": "LOC local monthly OCR shard, exploratory pilot",
+  "source_path": "data/loc/partial/pages_monthly.shard1of153.jsonl",
+  "source_sha256": "306507235d28e817330daa441e980a1c5812ad0275356ee9bfd8cc4d7218e926",
+  "frame_pages": 103,
+  "selected_pages": 6,
+  "selected_page_ids_in_run_order": [
+    "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+    "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+    "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml",
+    "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+    "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+    "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml"
+  ],
+  "selection_rule": "ascending SHA-256 of decimal seed, colon, then page_id",
+  "fraction_selected_from_local_frame": 0.05825242718446602,
+  "seed": 20261124,
+  "inputs": [
+    "raw OCR",
+    "allowlisted print-time page metadata"
+  ],
+  "model": {
+    "directory": "/Users/bodebosell/.cache/huggingface/hub/models--mlx-community--Qwen3.5-4B-4bit/snapshots/0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "file_sha256": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "f3efc81b2ea8d96a45301037d3ccccbcccdef44a961845c87f286aaddbc6eaaa",
+      "model.safetensors": "5fb9acd0246866381cf8c5c354c6db1019f6498eec4ccb4f5edcc71ffeacb2db",
+      "model.safetensors.index.json": "52e534c41f7b97708329c85f762e5882bf48bd5955a422c6ae74eba321e6048a",
+      "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "processor_config.json": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+      "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+      "tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182",
+      "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    },
+    "backend": "MLX-LM",
+    "packages": {
+      "mlx": "0.31.2",
+      "mlx-lm": "0.31.3",
+      "transformers": "5.9.0"
+    },
+    "hardware": "arm64",
+    "os": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "context_limit": 32768,
+    "max_output_tokens": 2048,
+    "temperature": 0.35,
+    "top_p": 0.8,
+    "top_k": 20,
+    "enable_thinking": false,
+    "cache": "shared input-only prefix per source page"
+  },
+  "stages": [
+    "one_pass",
+    "verify",
+    "independent",
+    "recover",
+    "verify_recovery"
+  ],
+  "offset_unit": "Python Unicode code points, zero-based and end-exclusive",
+  "code_sha256": {
+    "loc_blind_extract.py": "89ec7b5f9b0c3b880f4fd04c101d6734d6306eabbd3664f9e26fe2cdcd862637",
+    "loc_method_switches.py": "947a027cadd65720eb2e5aada356f6e4de34507b183cd87c7a3d30942b509800",
+    "loc_validation.py": "fdeb4153665b5b2b762a6490129edfd40afd5c70f80f99a26ead26fddc624e5f"
+  },
+  "state": "interrupted_after_adapter_smoke",
+  "summary": {
+    "one_pass": {
+      "pages": 1,
+      "attempted_calls": 1,
+      "statuses": {
+        "invalid_output": 1
+      },
+      "pages_with_zero_candidates": 0,
+      "pages_with_supported_candidates": 0,
+      "candidates": 0,
+      "source_statuses": {},
+      "decisions": {},
+      "output_envelopes": {},
+      "prompt_tokens": 2492,
+      "output_tokens": 127,
+      "elapsed_seconds": 10.9363
+    },
+    "verify": {
+      "pages": 1,
+      "attempted_calls": 0,
+      "statuses": {
+        "blocked_by_parent": 1
+      },
+      "pages_with_zero_candidates": 0,
+      "pages_with_supported_candidates": 0,
+      "candidates": 0,
+      "source_statuses": {},
+      "decisions": {},
+      "output_envelopes": {},
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "elapsed_seconds": 0
+    },
+    "independent": {
+      "pages": 1,
+      "attempted_calls": 1,
+      "statuses": {
+        "invalid_output": 1
+      },
+      "pages_with_zero_candidates": 0,
+      "pages_with_supported_candidates": 0,
+      "candidates": 0,
+      "source_statuses": {},
+      "decisions": {},
+      "output_envelopes": {},
+      "prompt_tokens": 2492,
+      "output_tokens": 11,
+      "elapsed_seconds": 0.7223
+    },
+    "recover": {
+      "pages": 1,
+      "attempted_calls": 0,
+      "statuses": {
+        "blocked_by_parent": 1
+      },
+      "pages_with_zero_candidates": 0,
+      "pages_with_supported_candidates": 0,
+      "candidates": 0,
+      "source_statuses": {},
+      "decisions": {},
+      "output_envelopes": {},
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "elapsed_seconds": 0
+    },
+    "verify_recovery": {
+      "pages": 1,
+      "attempted_calls": 0,
+      "statuses": {
+        "blocked_by_parent": 1
+      },
+      "pages_with_zero_candidates": 0,
+      "pages_with_supported_candidates": 0,
+      "candidates": 0,
+      "source_statuses": {},
+      "decisions": {},
+      "output_envelopes": {},
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "elapsed_seconds": 0
+    }
+  },
+  "output_sha256": "b7b1324fb9374aafc16afaef6a3716284e36f7120a12916649c9c20df0396a9d"
+}

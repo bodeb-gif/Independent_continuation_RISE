@@ -16,12 +16,24 @@ filling results. No new empirical estimates are asserted here.
 3. **Annotation design.** Inclusion rules, span boundaries, economic fields,
    independent blinded first passes, adjudication and disagreement retention.
 4. **Extraction and verification.** Reproducible baselines, model/prompt versions,
-   quote anchoring, handling empty outputs, and the verifier's role.
+   quote anchoring, handling empty outputs, and the verifier's role. Compare
+   GPT-6.1 Sol, Claude Opus 5.5, DeepSeek V4.1 Flash, Qwen3.5-4B/9B and an
+   optional Qwen3.5-27B capacity control using recorded provider/model identifiers. Distinguish
+   single-pass extraction, verification, independent re-extraction, targeted
+   recovery, and selected mixed-model pipelines; freeze configurations before
+   held-out evaluation. Include independent-reader and compute controls, and
+   staged tests of source context, evidence grounding, conventional classifiers
+   and selective cascades. See `../../docs/loc/METHODS_PROTOCOL_20261124.md`.
+   Use the [whole-page pilot audit](../../docs/loc/PAPER_PLAN.md#whole-page-pilot-and-offline-audit)
+   to report stage availability and source-span counts on the paired pages.
 5. **Evaluation.** One-to-one matching, manual resolution, precision/recall,
    field-specific agreement, sample weights, page dependence, and uncertainty.
 6. **Results.** Populate only from completed LOC validation with exact provenance;
    show errors and subgroup coverage without replacing absent evidence with
-   earlier model-gold or reconciled-consensus statistics.
+   earlier model-gold or reconciled-consensus statistics. Report paired model
+   and pass comparisons, true claims gained and lost at each pass, field
+   revisions, run variability, and quality relative to total/incremental cost,
+   latency, and human adjudication effort.
 7. **Interpretation and limitations.** Generalization beyond sampled pages,
    OCR and retrieval selection, boundary ambiguity, and consequences for
    subsequent economic research.

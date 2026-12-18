@@ -1,0 +1,98 @@
+{
+  "checked_date": "2026-11-24",
+  "user_spelling_interpretation": {
+    "gwen": "Qwen"
+  },
+  "models": [
+    {
+      "key": "sol_6_1",
+      "label": "GPT-6.1 Sol",
+      "model_id": "gpt-6.1-sol",
+      "provider": "OpenAI",
+      "role": "primary",
+      "interface": "Responses API",
+      "revision_status": "API alias; capture response model identifier and run date",
+      "reasoning_profile": "medium; fixed across both passes",
+      "sampling_policy": "Only explicitly supported settings; no cross-provider temperature equivalence assumed",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      "documentation_checked": "2026-11-24",
+      "account_access_verified": false,
+      "execution_ready": false
+    },
+    {
+      "key": "opus_5_5",
+      "label": "Claude Opus 5.5",
+      "model_id": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "role": "primary",
+      "interface": "Messages API",
+      "revision_status": "Record resolved model/version and run date",
+      "reasoning_profile": "medium; fixed across both passes",
+      "sampling_policy": "Omit temperature, top_p and top_k; required by Opus 5.5 documentation",
+      "source": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide",
+      "documentation_checked": "2026-11-24",
+      "account_access_verified": false,
+      "execution_ready": false
+    },
+    {
+      "key": "deepseek_4_1_flash",
+      "label": "DeepSeek V4.1 Flash",
+      "model_id": "deepseek-flash",
+      "provider": "DeepSeek",
+      "role": "primary",
+      "interface": "OpenAI-compatible Chat Completions",
+      "revision_status": "Documentation maps alias to DeepSeek-V4.1-Flash-1017 as of 2026-11-24; recheck before runs",
+      "reasoning_profile": "thinking enabled, explicit supported profile frozen after development calibration",
+      "sampling_policy": "Record thinking/effort and any supported sampling settings; do not assume defaults match other providers",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "documentation_checked": "2026-11-24",
+      "account_access_verified": false,
+      "execution_ready": false
+    },
+    {
+      "key": "qwen_3_5_4b",
+      "label": "Qwen3.5-4B",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "provider": "Qwen open weights",
+      "role": "primary",
+      "interface": "Pinned inference backend or provider to be selected before execution",
+      "revision_status": "Pin weight revision, tokenizer/chat template, precision/quantization and serving version; not yet pinned",
+      "reasoning_profile": "thinking mode fixed across passes; development effort ablation separate",
+      "sampling_policy": "Follow the model card; freeze supported settings and decoding limits within model",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "documentation_checked": "2026-11-24",
+      "account_access_verified": false,
+      "execution_ready": false
+    },
+    {
+      "key": "qwen_3_5_9b",
+      "label": "Qwen3.5-9B",
+      "model_id": "Qwen/Qwen3.5-9B",
+      "provider": "Qwen open weights",
+      "role": "primary",
+      "interface": "Pinned inference backend or provider to be selected before execution",
+      "revision_status": "Pin weight revision, tokenizer/chat template, precision/quantization and serving version; not yet pinned",
+      "reasoning_profile": "thinking mode fixed across passes; development effort ablation separate",
+      "sampling_policy": "Follow the model card; freeze supported settings and decoding limits within model",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "documentation_checked": "2026-11-24",
+      "account_access_verified": false,
+      "execution_ready": false
+    },
+    {
+      "key": "qwen_3_5_27b",
+      "label": "Qwen3.5-27B",
+      "model_id": "Qwen/Qwen3.5-27B",
+      "provider": "Qwen open weights",
+      "role": "optional_capacity_control",
+      "interface": "Pinned inference backend or provider to be selected before execution",
+      "revision_status": "Pin weight revision, tokenizer/chat template, precision/quantization and serving version; not yet pinned",
+      "reasoning_profile": "thinking mode fixed across passes; development effort ablation separate",
+      "sampling_policy": "Follow the model card; freeze supported settings and decoding limits within model",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-27B",
+      "documentation_checked": "2026-11-24",
+      "account_access_verified": false,
+      "execution_ready": false
+    }
+  ]
+}

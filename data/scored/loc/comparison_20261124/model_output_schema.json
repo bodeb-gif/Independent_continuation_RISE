@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LOC candidate-review output v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claim_id",
+    "input_mode",
+    "evidence_quote",
+    "source_location",
+    "horizon_text",
+    "speaker_name",
+    "ambiguity_note",
+    "is_forecast",
+    "quote_support",
+    "topic",
+    "direction",
+    "scope"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string"
+    },
+    "input_mode": {
+      "enum": [
+        "quote_only",
+        "full_page_ocr"
+      ]
+    },
+    "evidence_quote": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_location": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "horizon_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "speaker_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ambiguity_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "is_forecast": {
+      "enum": [
+        "yes",
+        "no",
+        "uncertain"
+      ]
+    },
+    "quote_support": {
+      "enum": [
+        "verbatim",
+        "OCR_variation",
+        "partial",
+        "not_found",
+        "unable_to_check"
+      ]
+    },
+    "topic": {
+      "enum": [
+        "general_business",
+        "prices",
+        "employment",
+        "markets",
+        "other",
+        "unclear",
+        null
+      ]
+    },
+    "direction": {
+      "enum": [
+        "improve",
+        "worsen",
+        "no_change",
+        "unclear",
+        null
+      ]
+    },
+    "scope": {
+      "enum": [
+        "national",
+        "regional",
+        "local",
+        "international",
+        "unclear",
+        null
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "input_mode": {
+            "const": "quote_only"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "quote_support": {
+            "const": "unable_to_check"
+          },
+          "evidence_quote": {
+            "type": "null"
+          },
+          "source_location": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "is_forecast": {
+            "const": "yes"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "topic": {
+            "enum": [
+              "general_business",
+              "prices",
+              "employment",
+              "markets",
+              "other",
+              "unclear"
+            ]
+          },
+          "direction": {
+            "enum": [
+              "improve",
+              "worsen",
+              "no_change",
+              "unclear"
+            ]
+          },
+          "scope": {
+            "enum": [
+              "national",
+              "regional",
+              "local",
+              "international",
+              "unclear"
+            ]
+          },
+          "horizon_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "speaker_name": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "topic": {
+            "type": "null"
+          },
+          "direction": {
+            "type": "null"
+          },
+          "scope": {
+            "type": "null"
+          },
+          "horizon_text": {
+            "type": "null"
+          },
+          "speaker_name": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

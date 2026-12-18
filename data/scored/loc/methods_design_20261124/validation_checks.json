@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-24",
+  "original_comparison_package_unchanged": true,
+  "design_input_and_output_hashes_verified": true,
+  "source_pages": 952,
+  "required_claims": 1000,
+  "missing_pages": 951,
+  "primary_conditions": 10,
+  "optional_conditions": 2,
+  "secondary_controls": 4,
+  "ranked_development_ablations": 9,
+  "smoke_requests": 15,
+  "executed_model_calls": 0,
+  "human_labels_and_notes_excluded_from_requests": true,
+  "quote_only_smoke_has_no_source_ocr": true,
+  "regression_tests_passed": true,
+  "protocol_download": "/Users/bodebosell/Downloads/LOC_methods_protocol_2026-11-24.md",
+  "protocol_sha256": "d8cdea3dec8f87bb79bbe09225579ba86456bde19366a90d57420c7948eeb9b4"
+}

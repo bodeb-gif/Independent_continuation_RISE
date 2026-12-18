@@ -1,0 +1,24 @@
+{
+  "created_date": "2026-11-24",
+  "comparison_code_sha256": "b71c99d3b4c8244bbd93128e3e25b93658bb756f216608db7a8259c27c486e8e",
+  "files": {
+    "model_inputs_evaluation.jsonl": "50d43b5e7e1f20a13b14f744b3e75f5ea991c9a8638131ffdf88183e40abcd26",
+    "experiment_plan.json": "15f87942c2b69a288aa7e00d4285706d15ebcff777bad3e05641837c1f1c1931",
+    "model_inputs.jsonl": "b2200f5f81466b4a0ba6b59162644bd72b9686e4ba9945528d2a9550ae6afe51",
+    "validation_checks.json": "95486a9c77ae6e4cf5dbb01d33356c21ee878c0e71dc755c1aac6129c7a0fcff",
+    "compiled_reviews.csv": "c1acf2df24ca8e4b6c8d41a28f4e20b48ab5861bcae173e337333ba7f40cbfea",
+    "shared_labels_not_gold.jsonl": "8dc7ff565656089fa460d9650f64f3dc0d713ca069072086dfd023271d087c1e",
+    "split_manifest.csv": "51d8466869cec4bb211c2c42e75b3ca8346c4b70189d538f3c0f3579c8d8ebb9",
+    "comparison_report.json": "59c2a18c351fec47384e0b8fd0bf5b93fe81a7df7784e9c8d5b2507365c5e48d",
+    "model_output_schema.json": "0ebb16d8d48ebf4e6ab1c687b5a2fa4189bc2e930cd621d1badd9781200b6018",
+    "adjudication_queue.jsonl": "710e0bdc63896604c41028984e77cee1adef34a3141480824e27710af151644e",
+    "compiled_reviews.jsonl": "11fd14c077589ae64eec59619abe3d76b41713fea0137b92cbd9aea987d11362",
+    "adjudication_queue.csv": "75ecf6224dcc9dfbc6c0850c73de586980a04bec96a2bb23df5910f89703122e",
+    "model_inputs_development.jsonl": "1d6f3fcf4e80546e7bdaff1a2fd4cd31ce24251deb0012382292992034ae51a7",
+    "source_coverage.csv": "24c59639dede6017903b198225570b3b0363b03417e0d478737cedcf26e4d2ed"
+  },
+  "workbook": {
+    "path": "/Users/bodebosell/Downloads/LOC_reviews_compiled_2026-11-24.xlsx",
+    "sha256": "eadfbad073d847876debceda302557cf64b6c9a3ee3a5ee858348ee6c0601ea5"
+  }
+}

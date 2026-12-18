@@ -1,0 +1,31 @@
+{
+  "same_sample_different_orders": true,
+  "packets": [
+    {
+      "reviewer": "Bode",
+      "file": "/Users/bodebosell/Downloads/LOC_review_Bode_1000.xlsx",
+      "sha256": "de26265b5838dd9e1820f6c0f7e03189341ac570fc65e46f2d1c33596695b618",
+      "claims": 1000,
+      "all_human_cells_blank": true,
+      "dropdown_ranges": 6,
+      "frozen_rows": 1,
+      "frozen_columns": 2,
+      "source_quotes_exact": true,
+      "formula_errors": 0,
+      "rendered_sheets_visually_reviewed": true
+    },
+    {
+      "reviewer": "Diego",
+      "file": "/Users/bodebosell/Downloads/LOC_review_Diego_1000.xlsx",
+      "sha256": "96bb5df98494ffc4b9fb7a1184304e9528c2562eff10d37cb656ac80c82e8348",
+      "claims": 1000,
+      "all_human_cells_blank": true,
+      "dropdown_ranges": 6,
+      "frozen_rows": 1,
+      "frozen_columns": 2,
+      "source_quotes_exact": true,
+      "formula_errors": 0,
+      "rendered_sheets_visually_reviewed": true
+    }
+  ]
+}

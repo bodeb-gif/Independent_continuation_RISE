@@ -1,0 +1,5 @@
+Read the supplied candidate and, when present, the full source page. Apply the
+common rubric independently. Decide forecast validity, check source support,
+and label applicable interpretation fields. Copy source evidence when supplied.
+Return one complete JSON object under the output schema. Make no assumptions
+about why the candidate was selected or how another system would classify it.

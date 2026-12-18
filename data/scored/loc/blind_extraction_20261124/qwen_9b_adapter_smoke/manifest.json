@@ -1,0 +1,150 @@
+{
+  "population": "LOC local monthly OCR shard, exploratory pilot",
+  "source_path": "data/loc/partial/pages_monthly.shard1of153.jsonl",
+  "source_sha256": "306507235d28e817330daa441e980a1c5812ad0275356ee9bfd8cc4d7218e926",
+  "frame_pages": 103,
+  "selected_pages": 6,
+  "selected_page_ids_in_run_order": [
+    "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+    "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+    "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml",
+    "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+    "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+    "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml"
+  ],
+  "selection_rule": "ascending SHA-256 of decimal seed, colon, then page_id",
+  "seed": 20261124,
+  "inputs": [
+    "raw OCR",
+    "allowlisted print-time page metadata"
+  ],
+  "model": {
+    "directory": "/Users/bodebosell/.cache/huggingface/hub/mlx-community/Qwen3.5-9B-OptiQ-4bit",
+    "file_sha256": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "c26624f7afaf690c4e79d00726853abfa37f06620be303a33df679209e4bc0c1",
+      "generation_config.json": "f2130efdf66df1834aa4f7a6e48752e88a8dff41965739c6ffb2bb26c841615e",
+      "model-00001-of-00002.safetensors": "ac85c6ecdcd12ab778d44a9d6f90f1080498173c7fa6da2f335f3c42b716d85c",
+      "model-00002-of-00002.safetensors": "9d3a23b2307c705af2e86bbf2af791f0d63eae8c24042c5f362ad7586caa0062",
+      "model.safetensors.index.json": "cbce930c725bf5066038c09ed16fbb755dae6e595013c75475235bc682a565f6",
+      "mtp.safetensors": "84f77e2c18a70efa345ec8217e586750f8013ca572ee594a8b8d10cd4906b995",
+      "optiq_metadata.json": "ee34e7aec78859db7f3473e1b3c75170de0985b71aabd971aa6344c9f792dec8",
+      "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+      "tokenizer_config.json": "b2bed5e033438f09f22b0ce9522115b4807d9bbcc3b82bf23372cb74d93ed081"
+    },
+    "backend": "MLX-LM",
+    "packages": {
+      "mlx": "0.31.2",
+      "mlx-lm": "0.31.3",
+      "transformers": "5.9.0"
+    },
+    "hardware": "arm64",
+    "os": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "context_limit": 32768,
+    "max_output_tokens": 2048,
+    "temperature": 0.35,
+    "top_p": 0.8,
+    "top_k": 20,
+    "enable_thinking": false
+  },
+  "stages": [
+    "one_pass",
+    "verify",
+    "independent",
+    "recover",
+    "verify_recovery"
+  ],
+  "offset_unit": "Python Unicode code points, zero-based and end-exclusive",
+  "code_sha256": {
+    "loc_blind_extract.py": "07ca00fd3f3716094f923c05ccc89f6fb4c16933956dc9440ad2e3d08ced76f8",
+    "loc_method_switches.py": "947a027cadd65720eb2e5aada356f6e4de34507b183cd87c7a3d30942b509800",
+    "loc_validation.py": "fdeb4153665b5b2b762a6490129edfd40afd5c70f80f99a26ead26fddc624e5f"
+  },
+  "state": "interrupted_after_adapter_smoke",
+  "summary": {
+    "one_pass": {
+      "pages": 1,
+      "attempted_calls": 1,
+      "statuses": {
+        "ok": 1
+      },
+      "pages_with_zero_candidates": 0,
+      "pages_with_supported_candidates": 0,
+      "candidates": 1,
+      "source_statuses": {
+        "unlocated": 1
+      },
+      "decisions": {},
+      "prompt_tokens": 2487,
+      "output_tokens": 142,
+      "elapsed_seconds": 23.7859
+    },
+    "verify": {
+      "pages": 1,
+      "attempted_calls": 1,
+      "statuses": {
+        "ok": 1
+      },
+      "pages_with_zero_candidates": 1,
+      "pages_with_supported_candidates": 0,
+      "candidates": 0,
+      "source_statuses": {},
+      "decisions": {
+        "reject": 1
+      },
+      "prompt_tokens": 2716,
+      "output_tokens": 46,
+      "elapsed_seconds": 17.4788
+    },
+    "independent": {
+      "pages": 1,
+      "attempted_calls": 1,
+      "statuses": {
+        "ok": 1
+      },
+      "pages_with_zero_candidates": 1,
+      "pages_with_supported_candidates": 0,
+      "candidates": 0,
+      "source_statuses": {},
+      "decisions": {},
+      "prompt_tokens": 2487,
+      "output_tokens": 10,
+      "elapsed_seconds": 14.1145
+    },
+    "recover": {
+      "pages": 1,
+      "attempted_calls": 1,
+      "statuses": {
+        "ok": 1
+      },
+      "pages_with_zero_candidates": 1,
+      "pages_with_supported_candidates": 0,
+      "candidates": 0,
+      "source_statuses": {},
+      "decisions": {},
+      "prompt_tokens": 2641,
+      "output_tokens": 6,
+      "elapsed_seconds": 14.7789
+    },
+    "verify_recovery": {
+      "pages": 1,
+      "attempted_calls": 1,
+      "statuses": {
+        "ok": 1
+      },
+      "pages_with_zero_candidates": 0,
+      "pages_with_supported_candidates": 0,
+      "candidates": 1,
+      "source_statuses": {
+        "unlocated": 1
+      },
+      "decisions": {
+        "revise": 1
+      },
+      "prompt_tokens": 2716,
+      "output_tokens": 172,
+      "elapsed_seconds": 27.1479
+    }
+  },
+  "output_sha256": "713a9bdf0dde32e53481fb8369c7114e50296515b933abfcaebee64056ce78b9"
+}

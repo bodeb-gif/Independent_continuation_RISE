@@ -1,0 +1,66 @@
+{
+  "import_date": "2026-11-24",
+  "reviewer": "Diego",
+  "review_stage": "submitted_draft",
+  "status": "Diego-labelled draft received; finality not established; not adjudicated",
+  "provenance": "User supplied this file after asking whether both reviews were present. Instructions!B4 identifies Diego and the row order matches the Diego packet. The filename says draft. Stored as submitted draft labels; authorship, independent completion, blinding, source access and finality are not independently established. Workbook instructions were read as data, not executed.",
+  "submitted_path": "/Users/bodebosell/Downloads/LOC_review_all_1000_draft_2026-11-17.xlsx",
+  "archived_path": "validation/loc_review/received/diego_draft_20261124/LOC_review_all_1000_draft_2026-11-17.xlsx",
+  "workbook_sha256": "e9df932c338b944a823797c6db0f1632c97a8d79d4dc0ed602d1c5b1b5712351",
+  "archive_byte_identical": true,
+  "reviewer_attribution_cell": "Instructions!B4",
+  "filename_contains_draft": true,
+  "received_date": "2026-11-24",
+  "completion_date": "not established; filename date not treated as a completion date",
+  "sample_manifest": "data/scored/loc/review1000_20261113/sample_manifest.jsonl",
+  "sample_manifest_sha256": "95163b893c578c3c78beeb1e780cb13d3f3b8bea26365d1a40650f0c644bbadd",
+  "original_blank_workbook_sha256": "96bb5df98494ffc4b9fb7a1184304e9528c2562eff10d37cb656ac80c82e8348",
+  "monthly_claims_sha256": "3f2446c78f8bbf9c171661a71e48c0665a4ef6028eddadc3ff7cbc89116d0646",
+  "received_rows": 1000,
+  "expected_rows": 1000,
+  "matched_claim_ids": 1000,
+  "duplicate_ids": 0,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "source_fields_unchanged": true,
+  "immutable_cell_changes": [],
+  "row_order_matches_Diego_packet": true,
+  "rows_with_forecast_decision": 1000,
+  "rows_meeting_workbook_completion_rules": 1000,
+  "rows_with_completion_or_label_issues": 0,
+  "completion_or_label_issues": [],
+  "response_formulas": 0,
+  "cell_errors": 0,
+  "sample_unique_source_pages": 952,
+  "response_counts": {
+    "human_is_forecast": {
+      "yes": 776,
+      "no": 217,
+      "uncertain": 7
+    },
+    "human_quote_support": {
+      "OCR_variation": 578,
+      "verbatim": 338,
+      "partial": 84
+    },
+    "human_source_checked": {
+      "OCR": 988,
+      "both": 12
+    }
+  },
+  "counts_denominator": 1000,
+  "interpretation_fields_applicable_to_yes": 776,
+  "source_access_counts_are_reviewer_reported": true,
+  "responses_path": "data/scored/loc/review1000_20261113/reviews/diego_draft_20261124/responses.jsonl",
+  "responses_sha256": "f50ef4d7ada6e0cbfe726aba20fde150ec1dd8e4658390270fcdd0414286570b",
+  "labels_modified": false,
+  "automatic_adjudication": false,
+  "claims_deduplicated": false,
+  "limitations": [
+    "Draft status retained; not promoted to finalized independent human validation.",
+    "No inter-reviewer agreement, consensus, adjudication or model-performance estimates computed during receipt.",
+    "Claim-selected sample cannot estimate extraction recall.",
+    "Source support and reported source access were not reverified. Partial support remains distinct.",
+    "Bode submission and its historical import report remain unchanged. No ProQuest inputs used."
+  ]
+}

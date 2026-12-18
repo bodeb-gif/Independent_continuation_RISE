@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-24",
+  "meaning": "Local preparation/baseline outputs, not model inference or accuracy results",
+  "runs": [
+    {
+      "name": "quote_only_one_pass",
+      "manifest": "data/scored/loc/method_switches_20261124/quote_only_one_pass/manifest.json",
+      "selected_claims": 3,
+      "prepared_requests": 3,
+      "outputs": 0,
+      "blocked_claims": 0,
+      "provider_calls": 0
+    },
+    {
+      "name": "quote_only_two_pass_prefix",
+      "manifest": "data/scored/loc/method_switches_20261124/quote_only_two_pass_prefix/manifest.json",
+      "selected_claims": 3,
+      "prepared_requests": 3,
+      "outputs": 0,
+      "blocked_claims": 0,
+      "provider_calls": 0
+    },
+    {
+      "name": "quote_only_decomposed",
+      "manifest": "data/scored/loc/method_switches_20261124/quote_only_decomposed/manifest.json",
+      "selected_claims": 3,
+      "prepared_requests": 3,
+      "outputs": 0,
+      "blocked_claims": 0,
+      "provider_calls": 0
+    },
+    {
+      "name": "quote_only_three_mixed",
+      "manifest": "data/scored/loc/method_switches_20261124/quote_only_three_mixed/manifest.json",
+      "selected_claims": 3,
+      "prepared_requests": 9,
+      "outputs": 0,
+      "blocked_claims": 0,
+      "provider_calls": 0
+    },
+    {
+      "name": "window_evidence_cascade_readiness",
+      "manifest": "data/scored/loc/method_switches_20261124/window_evidence_cascade_readiness/manifest.json",
+      "selected_claims": 200,
+      "prepared_requests": 0,
+      "outputs": 0,
+      "blocked_claims": 200,
+      "provider_calls": 0
+    },
+    {
+      "name": "article_readiness",
+      "manifest": "data/scored/loc/method_switches_20261124/article_readiness/manifest.json",
+      "selected_claims": 3,
+      "prepared_requests": 0,
+      "outputs": 0,
+      "blocked_claims": 3,
+      "provider_calls": 0
+    },
+    {
+      "name": "scan_readiness",
+      "manifest": "data/scored/loc/method_switches_20261124/scan_readiness/manifest.json",
+      "selected_claims": 3,
+      "prepared_requests": 0,
+      "outputs": 0,
+      "blocked_claims": 3,
+      "provider_calls": 0
+    },
+    {
+      "name": "few_shot_readiness",
+      "manifest": "data/scored/loc/method_switches_20261124/few_shot_readiness/manifest.json",
+      "selected_claims": 3,
+      "prepared_requests": 0,
+      "outputs": 0,
+      "blocked_claims": 3,
+      "provider_calls": 0
+    },
+    {
+      "name": "development_regex",
+      "manifest": "data/scored/loc/method_switches_20261124/development_regex/manifest.json",
+      "selected_claims": 200,
+      "prepared_requests": 0,
+      "outputs": 200,
+      "blocked_claims": 0,
+      "provider_calls": 0
+    },
+    {
+      "name": "tfidf_reference_readiness",
+      "manifest": "data/scored/loc/method_switches_20261124/tfidf_reference_readiness/manifest.json",
+      "selected_claims": 200,
+      "prepared_requests": 0,
+      "outputs": 0,
+      "blocked_claims": 200,
+      "provider_calls": 0
+    }
+  ]
+}

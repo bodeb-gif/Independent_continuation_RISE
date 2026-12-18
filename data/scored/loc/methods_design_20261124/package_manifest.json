@@ -1,0 +1,14 @@
+{
+  "created_date": "2026-11-24",
+  "code_sha256": "f76dc2ac4248e818e19b4741bf3c75b1ce4f6a1cc23843001bda6b7c2cf381aa",
+  "files": {
+    "sources.json": "e2d650ff9a4d5e02b2efe8800227eac97868c31726b1b24da278f3bb9545e752",
+    "validation_checks.json": "a7c9869d32ef49ed9ded1bdac05cda6b6c32df37f7597b70ef5177f564202b06",
+    "smoke_requests_quote_only.jsonl": "dc7be54be4b437f0a13b6aef6304da25045013305cade9ee548606b549c69f1d",
+    "required_sources.jsonl": "182401be021e7c018f3997608ce6dd142487dc302a90163948e499f26fbb5233",
+    "model_registry.json": "1cbf5b1c0c40ccb7459aa0d13694a347fc851f652f9d20a4f5c8b4518f896312",
+    "design_manifest.json": "9e8ec7fbb9da12e65ebd78612a7a31ad8afa9bd15f9c2e1f28e2cc4a69a930cb",
+    "experiment_matrix.json": "d3603f9dd9ab961f9521699657b0d37964340097739107c83eb00fa15e56590a",
+    "test_results.json": "9f508f2b1c6ecf91ab17d6e90ff0df0b8a3d63c00b6980b2ddfb53a2c2e49f9f"
+  }
+}

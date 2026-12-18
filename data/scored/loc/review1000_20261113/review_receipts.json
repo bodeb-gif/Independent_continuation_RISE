@@ -1,0 +1,32 @@
+{
+  "updated_date": "2026-11-24",
+  "sample_manifest_sha256": "95163b893c578c3c78beeb1e780cb13d3f3b8bea26365d1a40650f0c644bbadd",
+  "shared_claim_records": 1000,
+  "shared_source_pages": 952,
+  "reviews": [
+    {
+      "reviewer": "Bode",
+      "stage": "submitted_first_pass",
+      "received_date": "2026-11-17",
+      "import_report": "data/scored/loc/review1000_20261113/reviews/bode_20261117/import_report.json",
+      "workbook_sha256": "5539f387d09ce9affdee810194a505c09dfb3b0b15a03d3fdcbe1e4b27fb268e",
+      "effective_status": "definitive",
+      "status_source": "review_status_confirmation_20261124.json",
+      "effective_stage": "definitive_first_pass"
+    },
+    {
+      "reviewer": "Diego",
+      "stage": "submitted_draft",
+      "received_date": "2026-11-24",
+      "import_report": "data/scored/loc/review1000_20261113/reviews/diego_draft_20261124/import_report.json",
+      "workbook_sha256": "e9df932c338b944a823797c6db0f1632c97a8d79d4dc0ed602d1c5b1b5712351",
+      "effective_status": "definitive",
+      "status_source": "review_status_confirmation_20261124.json",
+      "effective_stage": "definitive_first_pass"
+    }
+  ],
+  "agreement_computed": true,
+  "adjudication_completed": false,
+  "outstanding": "Resolve separate adjudication, retrieve/hash 951 missing source OCR pages, and freeze exact model identifiers/prompts before evaluation.",
+  "comparison_report": "data/scored/loc/comparison_20261124/comparison_report.json"
+}

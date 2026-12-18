@@ -1,0 +1,6061 @@
+{
+  "created_date": "2026-11-24",
+  "paired_claims": 1000,
+  "paired_source_pages": 952,
+  "reviewer_status": {
+    "Bode": "definitive",
+    "Diego": "definitive"
+  },
+  "both_yes": 700,
+  "claims_with_label_disagreement": 699,
+  "claims_requiring_adjudication": 724,
+  "claims_with_identical_labels_and_no_source_flags": 276,
+  "adjudication_items": 1830,
+  "review_reason_counts": {
+    "disagreement:human_quote_support": 107,
+    "disagreement:human_topic": 208,
+    "disagreement:human_is_forecast": 109,
+    "disagreement:human_scope": 177,
+    "disagreement:human_horizon_text": 107,
+    "disagreement:human_speaker_name": 363,
+    "source_support_requires_review": 107,
+    "disagreement:human_direction": 101,
+    "uncertain_forecast": 8
+  },
+  "forecast_pair_counts": [
+    {
+      "bode": "no",
+      "diego": "no",
+      "count": 190
+    },
+    {
+      "bode": "no",
+      "diego": "uncertain",
+      "count": 2
+    },
+    {
+      "bode": "no",
+      "diego": "yes",
+      "count": 76
+    },
+    {
+      "bode": "uncertain",
+      "diego": "no",
+      "count": 1
+    },
+    {
+      "bode": "uncertain",
+      "diego": "uncertain",
+      "count": 1
+    },
+    {
+      "bode": "yes",
+      "diego": "no",
+      "count": 26
+    },
+    {
+      "bode": "yes",
+      "diego": "uncertain",
+      "count": 4
+    },
+    {
+      "bode": "yes",
+      "diego": "yes",
+      "count": 700
+    }
+  ],
+  "metrics": [
+    {
+      "n": 1000,
+      "agreed": 891,
+      "agreement": 0.891,
+      "kappa": 0.7096043692553616,
+      "field": "human_is_forecast",
+      "eligibility": "all matched claims",
+      "excluded_not_both_yes": 0,
+      "excluded_claim_ids": [],
+      "eligible_pages": 952,
+      "full_paired_pages": 952,
+      "disagreed": 109,
+      "kappa_note": "nominal, unweighted",
+      "intervals": {
+        "agreement": {
+          "low": 0.87250730017615,
+          "high": 0.9097381929772012,
+          "valid_replicates": 2000
+        },
+        "kappa": {
+          "low": 0.6589560725328336,
+          "high": 0.7566413996744157,
+          "valid_replicates": 2000
+        }
+      },
+      "confusion": [
+        {
+          "bode": "no",
+          "diego": "no",
+          "count": 190
+        },
+        {
+          "bode": "no",
+          "diego": "uncertain",
+          "count": 2
+        },
+        {
+          "bode": "no",
+          "diego": "yes",
+          "count": 76
+        },
+        {
+          "bode": "uncertain",
+          "diego": "no",
+          "count": 1
+        },
+        {
+          "bode": "uncertain",
+          "diego": "uncertain",
+          "count": 1
+        },
+        {
+          "bode": "yes",
+          "diego": "no",
+          "count": 26
+        },
+        {
+          "bode": "yes",
+          "diego": "uncertain",
+          "count": 4
+        },
+        {
+          "bode": "yes",
+          "diego": "yes",
+          "count": 700
+        }
+      ]
+    },
+    {
+      "n": 1000,
+      "agreed": 893,
+      "agreement": 0.893,
+      "kappa": 0.7998256425222717,
+      "field": "human_quote_support",
+      "eligibility": "all matched claims",
+      "excluded_not_both_yes": 0,
+      "excluded_claim_ids": [],
+      "eligible_pages": 952,
+      "full_paired_pages": 952,
+      "disagreed": 107,
+      "kappa_note": "nominal, unweighted",
+      "intervals": {
+        "agreement": {
+          "low": 0.8740122011775555,
+          "high": 0.9112903225806451,
+          "valid_replicates": 2000
+        },
+        "kappa": {
+          "low": 0.763984114767298,
+          "high": 0.8336486435327756,
+          "valid_replicates": 2000
+        }
+      },
+      "confusion": [
+        {
+          "bode": "OCR_variation",
+          "diego": "OCR_variation",
+          "count": 555
+        },
+        {
+          "bode": "OCR_variation",
+          "diego": "partial",
+          "count": 6
+        },
+        {
+          "bode": "OCR_variation",
+          "diego": "verbatim",
+          "count": 77
+        },
+        {
+          "bode": "partial",
+          "diego": "OCR_variation",
+          "count": 22
+        },
+        {
+          "bode": "partial",
+          "diego": "partial",
+          "count": 78
+        },
+        {
+          "bode": "partial",
+          "diego": "verbatim",
+          "count": 1
+        },
+        {
+          "bode": "verbatim",
+          "diego": "OCR_variation",
+          "count": 1
+        },
+        {
+          "bode": "verbatim",
+          "diego": "verbatim",
+          "count": 260
+        }
+      ]
+    },
+    {
+      "n": 700,
+      "agreed": 492,
+      "agreement": 0.7028571428571428,
+      "kappa": 0.5590818242383865,
+      "field": "human_topic",
+      "eligibility": "both reviewers say yes",
+      "excluded_not_both_yes": 300,
+      "excluded_claim_ids": [
+        "loc_eb1986d3d9ff70229c12",
+        "loc_5a74366cc60c3b13852d",
+        "loc_0bfe9a3ca8298be3d55c",
+        "loc_66e20504f83b2ba8cd4a",
+        "loc_98d6e458bbcaa5b2e1c4",
+        "loc_898765e17629f8d132de",
+        "loc_0f6de7a6b0e188f04af2",
+        "loc_f2ebc498d509c2754c5e",
+        "loc_1e756d6097534973bca1",
+        "loc_566222e2e1b5b110ded8",
+        "loc_2e3da52a3877849544fb",
+        "loc_bddc1c7cb47c8d39356c",
+        "loc_dacf62ad1578269cfda7",
+        "loc_d5b2838c4e257cf61798",
+        "loc_313dd2ca55d3cb84cb11",
+        "loc_50f7c791a877b331a9ef",
+        "loc_703ab65e0d982229ee76",
+        "loc_b53a737313108d3ba995",
+        "loc_d10fe78e45e8aae15bde",
+        "loc_6aa1b6528100a5d8cc57",
+        "loc_60bba99be422d1867f32",
+        "loc_7bf253de9e86a195b2af",
+        "loc_8ab6568c234b8b188422",
+        "loc_6a701f30b5ebf2864b1d",
+        "loc_02c5288da62acb56a3d4",
+        "loc_466e975a560910d69e7b",
+        "loc_661858773250a2f49bf2",
+        "loc_18a4dfd6bc268a1174f4",
+        "loc_f99573282c42e12c6823",
+        "loc_b123180a05f0b11f512d",
+        "loc_3dd6ff9fc59109126876",
+        "loc_9573a3ab0a0fda57f4db",
+        "loc_5578cdbf0805a86e8cbf",
+        "loc_ee6bd06099730187a50b",
+        "loc_d014fc04dae4a798dd2e",
+        "loc_3b3cb21add866387c709",
+        "loc_071c9864890c67b57f78",
+        "loc_7ee773cc2cf14f3ce294",
+        "loc_8fa722d11a05db5d1c79",
+        "loc_ab037a6b88847bf8b2ab",
+        "loc_c88c442bacf7dc47ebc1",
+        "loc_13439fb893ea357a9fcb",
+        "loc_48a0a33baed1f663fad7",
+        "loc_84fe954296ca31464449",
+        "loc_d1d7a7cfa42402594c72",
+        "loc_eda62e5b5b4c508d1f52",
+        "loc_2973cdf52ce59fc167c8",
+        "loc_3dd58ee0c2fbadf8fe43",
+        "loc_b8bc014800d6d65ba63b",
+        "loc_9eddd99d584e1c0ad77c",
+        "loc_2c71bb3ae9ad60f12299",
+        "loc_35aa960331a459dce283",
+        "loc_b097599a826fdde41bcd",
+        "loc_ab26ddeca5617807d2ac",
+        "loc_638bbed9cb9aaa3aac4d",
+        "loc_218089755e1a2b66e2e8",
+        "loc_86f069abb7688c37bfec",
+        "loc_f969a30f340b01cd7895",
+        "loc_caab470625bed9b10bd2",
+        "loc_f3bcb86a049d75d8257f",
+        "loc_6582e54406842dca9401",
+        "loc_90ebacbaf9b6edd4a9ea",
+        "loc_28e6c18465ff954cbeda",
+        "loc_fbf9659178e8545e04df",
+        "loc_f26e39a1dc5b18944ab7",
+        "loc_b064fb23ec36228235f0",
+        "loc_1e2e20d74ba3d5935ea2",
+        "loc_93af19ad74509b65b315",
+        "loc_fb5141b81e58ee506c71",
+        "loc_5bebbafc4ababb784f6e",
+        "loc_cc17be7707b748aa0ee7",
+        "loc_ac80eaa64ccad3b880a1",
+        "loc_a6a905d3066c0567bc4c",
+        "loc_946292b41efab2220740",
+        "loc_9eef292958bfc09fbafd",
+        "loc_86827cd5e9ca89e1ad43",
+        "loc_c7b352fcdb8096d35b2a",
+        "loc_fa807877ae141737e428",
+        "loc_1101bd983e866d45d961",
+        "loc_9518f1379928b7cc5bf2",
+        "loc_e69ef4804d5842de7756",
+        "loc_8094cf5560e47ce915d2",
+        "loc_12d0f63446908ae9a7ab",
+        "loc_bf2c5acb7b32be0af255",
+        "loc_462da81fa814d0ba5a85",
+        "loc_c9a2cca2517f277950e8",
+        "loc_b0950a3ff43c312d20f4",
+        "loc_5eac8fed9c5d066eb2d8",
+        "loc_41af60bfffe9946fe19c",
+        "loc_6af3852ac7f565b54df7",
+        "loc_30bd7a4f6123b1f71f4f",
+        "loc_41db616b8307607472aa",
+        "loc_25288b686cfcbe908152",
+        "loc_9f32522df3d0767a9a46",
+        "loc_7ba9deaa02e733a849b8",
+        "loc_97c74dd8f4785943fe44",
+        "loc_9493ac534728b0068126",
+        "loc_981fba6118a041411a5a",
+        "loc_2c3b5ee3a3e56073e22f",
+        "loc_0778259f779679b063b6",
+        "loc_b65e569c5706e744245d",
+        "loc_414f02de562825c2dbe6",
+        "loc_40a06cb57c49318af40a",
+        "loc_b890cbede3e788c03805",
+        "loc_108d932355d8afbdfd71",
+        "loc_e2933e5b3ea685592f53",
+        "loc_f36990081de0e8c65d72",
+        "loc_1faa96c0da01b2c5158f",
+        "loc_c7833c809083d8dbee84",
+        "loc_b32465557512543187d1",
+        "loc_bdab033d34c386cd3fd4",
+        "loc_abde474f781bb4c1389b",
+        "loc_a4e3626d05d7ed78fbb4",
+        "loc_ce9d16187ae92484b302",
+        "loc_81557f318745fa5266e5",
+        "loc_efc8e2435ee6a1b65c4f",
+        "loc_a61c2cd68e166ebc026b",
+        "loc_213b8b4e8aae7567cbdf",
+        "loc_76d7a7b1ed5ed062894f",
+        "loc_01c1c89dec562676fe68",
+        "loc_139e8c50ef489d1579cf",
+        "loc_a91b74a8e9513606a845",
+        "loc_f1f520f6bdc5564b4957",
+        "loc_a48b8a7a5644dd6d28db",
+        "loc_0094f62cd67cb58c7c6c",
+        "loc_54a151ff9660dff8fb68",
+        "loc_9155a782e48d0c4a050f",
+        "loc_ec51f73345366c2c4884",
+        "loc_b82ccec2e8c222051ed8",
+        "loc_94c782d0efd34094507a",
+        "loc_53a980c8df1b9e5fa541",
+        "loc_6f1970252f8ed31e507e",
+        "loc_c692a97880898661ffdb",
+        "loc_5a3ea402209ab348f023",
+        "loc_8033d7b47cd67c7f7f7b",
+        "loc_e246d5da295ce87e6234",
+        "loc_9de245862812022a205f",
+        "loc_6c9a3f942b0cfec80415",
+        "loc_f9cc8b9c5e4b983b0276",
+        "loc_a870e479294c173ef60b",
+        "loc_6eb435f9a1f51722cbcf",
+        "loc_a4655f427f950a93202e",
+        "loc_9b8da3ff643d70c69aaf",
+        "loc_0384807772c2acd8adce",
+        "loc_c73c0439afb2b4a5d858",
+        "loc_5d7cc70a9696260ebb8b",
+        "loc_f54e7006f5131377a00a",
+        "loc_36822b203a87656a1c19",
+        "loc_a3d5367be4012418cc2b",
+        "loc_70619f618ba4d78c4ff8",
+        "loc_dc5a7ddfef30650c91b2",
+        "loc_a9461a36aa9c76478da7",
+        "loc_fd0c26c3fa7c037cb836",
+        "loc_e9eb8ec7524addaf57f8",
+        "loc_49f3e272defb16b5e20b",
+        "loc_8dba194cd389bfdf548e",
+        "loc_2ad47ba45fb6b9b0e8f7",
+        "loc_9ea3e4a9e732ef02f6a7",
+        "loc_3db851b4655f27c92356",
+        "loc_06d1698533e3e21d9458",
+        "loc_f8ca9e95039fdb4a32fb",
+        "loc_730c8e4ce21e545e621d",
+        "loc_fefdd8e04b5a33abfd26",
+        "loc_b4b6558a4613c0eedd56",
+        "loc_7c10fe1e9e72e7afac8e",
+        "loc_20fe03c914e7063c8e3c",
+        "loc_c32ea5c7e16f59617a6c",
+        "loc_2f30501f13c958c8bb03",
+        "loc_654caf407d38124f4f90",
+        "loc_ae15531c9ebaf634664c",
+        "loc_7e317dfc269e9ad11039",
+        "loc_314d875f9a7558d6ca6d",
+        "loc_45c7cc6276947a2412b5",
+        "loc_60ce2d7188a3c0281f3d",
+        "loc_89105b6fa0d3af9f91c5",
+        "loc_6ef76a85cbf83b3b05a1",
+        "loc_ea81e7da9ac81a5287b4",
+        "loc_ea0ddc146583dd9e0a65",
+        "loc_d323de2d8408bd75d418",
+        "loc_13bdb611c76fe0e73445",
+        "loc_ef97903b3b8f75cbe7d8",
+        "loc_05af7074b1860886cea5",
+        "loc_d7131864ae22ff4ec6f8",
+        "loc_196df7878934054bf778",
+        "loc_58283f86c83b5d3fd883",
+        "loc_5081fc6698e810de4cd8",
+        "loc_399ed3526d38503a31a4",
+        "loc_dc6a4819f5fede2368f9",
+        "loc_4266250be5963c657f53",
+        "loc_37e5fed723ab68777030",
+        "loc_a1e26520195a8147d216",
+        "loc_9c0de4e5652d203bb64a",
+        "loc_515d4935334b56441df4",
+        "loc_b71b90611682936309ac",
+        "loc_431cc75a6c3d4cbd02f2",
+        "loc_e616c0a1d80498085a63",
+        "loc_9d6fddc0fba42c4c34a0",
+        "loc_02739342b603ce78cc87",
+        "loc_b22e471cebbc9375691d",
+        "loc_f7dfef91717eae3b940c",
+        "loc_151f124f83b4080b1678",
+        "loc_b1d0cc3f5268dce06199",
+        "loc_58aae06969d05a8d74a7",
+        "loc_1fb587338b694e477cef",
+        "loc_5b74b1ac3f1345fcbe84",
+        "loc_3aac4c3053b8835ceb15",
+        "loc_d25d9e7728e6dc55e620",
+        "loc_5cae052e9743df6f4fa4",
+        "loc_cc2fa49d130229e88c95",
+        "loc_68d2f10bfc01bc866017",
+        "loc_adccd82396f82b5c7066",
+        "loc_d38fe34987c6879f40b9",
+        "loc_bb8a66bad19e68cdd478",
+        "loc_e83cd4ba8250e7f15658",
+        "loc_39c09a6e507325062a4d",
+        "loc_ff5a640fb6b0bf1b6775",
+        "loc_14e20e7b147466fd0135",
+        "loc_5931a2f25925483e3b3a",
+        "loc_0dace77988f4b3d010fe",
+        "loc_b95f513cd55ca0cf5abf",
+        "loc_47a9e79cd66b0790cb26",
+        "loc_4ec41347542e28f50503",
+        "loc_4c8c5b7f15371afec526",
+        "loc_9c2217346bc06649c4de",
+        "loc_ff7c492b91c575e8d950",
+        "loc_aca5ecfb42202d7aba70",
+        "loc_c53fad4dea1b7f7b38bf",
+        "loc_a283123c82cd3704cc47",
+        "loc_94406558debdbbfaf060",
+        "loc_8988b84a81493004499c",
+        "loc_32a041d56500cc974428",
+        "loc_dc2e199583440f1f2cf7",
+        "loc_d291667e30755b59f96f",
+        "loc_5f35d207ce1935fccdd6",
+        "loc_29e1879d336290b24cf1",
+        "loc_c5a69c66102511898f5a",
+        "loc_f4c34a24761420b0ecde",
+        "loc_08612d3703a7130630d5",
+        "loc_af50ba0d9ac2dab01395",
+        "loc_a9b2f6169ba622edd1c7",
+        "loc_f21f225d1e3e35733eac",
+        "loc_b0907ee337543347e69e",
+        "loc_73faab299c368bf198b4",
+        "loc_c89a628a0e794c7b4f5d",
+        "loc_4fde470ed497e1c2a57d",
+        "loc_2ad1c8298441a0445c4a",
+        "loc_cdadb46a966890f68200",
+        "loc_2ace85f75dbef413b7f9",
+        "loc_848fb03014dd3ca31c48",
+        "loc_5da7e29bb9af5005e417",
+        "loc_dc35aae25945667d1dab",
+        "loc_92d9c14ade4abdb47e15",
+        "loc_6022dab130b2b285326c",
+        "loc_87460c7d8ff6785e60fa",
+        "loc_420384a8e647257a7211",
+        "loc_5ce41c26f4f8fbb7629e",
+        "loc_cb6bd5da2ace168f0849",
+        "loc_470669b420588c84f5c8",
+        "loc_d19ecd2ba6da2eebdf80",
+        "loc_c8a04f6205c42fbc3b8c",
+        "loc_571a1883fb89b472b8de",
+        "loc_108d4733c97ac5a5ae99",
+        "loc_c6f5f97aaa3c79a371b0",
+        "loc_b146fe57f5193025b8dd",
+        "loc_27dba02e01a238bf48b4",
+        "loc_cee438b655a62da836bf",
+        "loc_9bd433637160326fa305",
+        "loc_5f4e02ba59907b50ea0f",
+        "loc_a2e812fdf0b45cbfa00c",
+        "loc_bcab275812be31b3871d",
+        "loc_23e453adce69efeb847a",
+        "loc_11f98f26ce1bea0d7167",
+        "loc_af56c02c39ab38100156",
+        "loc_0ab84d415e1b6205ed01",
+        "loc_bacf17476ebcce01612d",
+        "loc_abb4f6af097a4913091d",
+        "loc_3fb7acbc316da7197dda",
+        "loc_d693ae9f71f51b14909c",
+        "loc_14db9af74e10a83b2c63",
+        "loc_0f3493188de93e62c1e3",
+        "loc_549ed28f52f70b930353",
+        "loc_8d64978581e2db89f327",
+        "loc_06e4f97cd30a05d4d794",
+        "loc_e5d7117cb162f9f84ce9",
+        "loc_412c2807cd30cec02e1b",
+        "loc_c382c2f28107c45fb2ae",
+        "loc_7948d0497112c6bd051d",
+        "loc_af08095a7daa1ac1d861",
+        "loc_60252ddaa6767ee32081",
+        "loc_83dd5e6b972bc68da262",
+        "loc_053499d7225be8fb177e",
+        "loc_f2707e851fb7025018e3",
+        "loc_a175890f657ece11a0c8",
+        "loc_c0e35c133c8558dfd6b8",
+        "loc_b5a05bf1094a65f0f447",
+        "loc_9f8cde63a8fb610dbcfb",
+        "loc_854fa2ec5d1606f7e021",
+        "loc_cbc654193593a3bb8d4e",
+        "loc_dbd306b648bf3928f6f7",
+        "loc_ec02b6b1999548f54f25"
+      ],
+      "eligible_pages": 674,
+      "full_paired_pages": 952,
+      "disagreed": 208,
+      "kappa_note": "nominal, unweighted",
+      "intervals": {
+        "agreement": {
+          "low": 0.6680842235366822,
+          "high": 0.7356362656739811,
+          "valid_replicates": 2000
+        },
+        "kappa": {
+          "low": 0.510441443049006,
+          "high": 0.6047993596390705,
+          "valid_replicates": 2000
+        }
+      },
+      "confusion": [
+        {
+          "bode": "employment",
+          "diego": "employment",
+          "count": 39
+        },
+        {
+          "bode": "employment",
+          "diego": "other",
+          "count": 1
+        },
+        {
+          "bode": "general_business",
+          "diego": "employment",
+          "count": 1
+        },
+        {
+          "bode": "general_business",
+          "diego": "general_business",
+          "count": 291
+        },
+        {
+          "bode": "general_business",
+          "diego": "markets",
+          "count": 2
+        },
+        {
+          "bode": "general_business",
+          "diego": "other",
+          "count": 158
+        },
+        {
+          "bode": "general_business",
+          "diego": "prices",
+          "count": 2
+        },
+        {
+          "bode": "markets",
+          "diego": "general_business",
+          "count": 8
+        },
+        {
+          "bode": "markets",
+          "diego": "markets",
+          "count": 39
+        },
+        {
+          "bode": "markets",
+          "diego": "other",
+          "count": 27
+        },
+        {
+          "bode": "markets",
+          "diego": "prices",
+          "count": 7
+        },
+        {
+          "bode": "other",
+          "diego": "other",
+          "count": 57
+        },
+        {
+          "bode": "prices",
+          "diego": "markets",
+          "count": 2
+        },
+        {
+          "bode": "prices",
+          "diego": "prices",
+          "count": 66
+        }
+      ]
+    },
+    {
+      "n": 700,
+      "agreed": 599,
+      "agreement": 0.8557142857142858,
+      "kappa": 0.7717565704729837,
+      "field": "human_direction",
+      "eligibility": "both reviewers say yes",
+      "excluded_not_both_yes": 300,
+      "excluded_claim_ids": [
+        "loc_eb1986d3d9ff70229c12",
+        "loc_5a74366cc60c3b13852d",
+        "loc_0bfe9a3ca8298be3d55c",
+        "loc_66e20504f83b2ba8cd4a",
+        "loc_98d6e458bbcaa5b2e1c4",
+        "loc_898765e17629f8d132de",
+        "loc_0f6de7a6b0e188f04af2",
+        "loc_f2ebc498d509c2754c5e",
+        "loc_1e756d6097534973bca1",
+        "loc_566222e2e1b5b110ded8",
+        "loc_2e3da52a3877849544fb",
+        "loc_bddc1c7cb47c8d39356c",
+        "loc_dacf62ad1578269cfda7",
+        "loc_d5b2838c4e257cf61798",
+        "loc_313dd2ca55d3cb84cb11",
+        "loc_50f7c791a877b331a9ef",
+        "loc_703ab65e0d982229ee76",
+        "loc_b53a737313108d3ba995",
+        "loc_d10fe78e45e8aae15bde",
+        "loc_6aa1b6528100a5d8cc57",
+        "loc_60bba99be422d1867f32",
+        "loc_7bf253de9e86a195b2af",
+        "loc_8ab6568c234b8b188422",
+        "loc_6a701f30b5ebf2864b1d",
+        "loc_02c5288da62acb56a3d4",
+        "loc_466e975a560910d69e7b",
+        "loc_661858773250a2f49bf2",
+        "loc_18a4dfd6bc268a1174f4",
+        "loc_f99573282c42e12c6823",
+        "loc_b123180a05f0b11f512d",
+        "loc_3dd6ff9fc59109126876",
+        "loc_9573a3ab0a0fda57f4db",
+        "loc_5578cdbf0805a86e8cbf",
+        "loc_ee6bd06099730187a50b",
+        "loc_d014fc04dae4a798dd2e",
+        "loc_3b3cb21add866387c709",
+        "loc_071c9864890c67b57f78",
+        "loc_7ee773cc2cf14f3ce294",
+        "loc_8fa722d11a05db5d1c79",
+        "loc_ab037a6b88847bf8b2ab",
+        "loc_c88c442bacf7dc47ebc1",
+        "loc_13439fb893ea357a9fcb",
+        "loc_48a0a33baed1f663fad7",
+        "loc_84fe954296ca31464449",
+        "loc_d1d7a7cfa42402594c72",
+        "loc_eda62e5b5b4c508d1f52",
+        "loc_2973cdf52ce59fc167c8",
+        "loc_3dd58ee0c2fbadf8fe43",
+        "loc_b8bc014800d6d65ba63b",
+        "loc_9eddd99d584e1c0ad77c",
+        "loc_2c71bb3ae9ad60f12299",
+        "loc_35aa960331a459dce283",
+        "loc_b097599a826fdde41bcd",
+        "loc_ab26ddeca5617807d2ac",
+        "loc_638bbed9cb9aaa3aac4d",
+        "loc_218089755e1a2b66e2e8",
+        "loc_86f069abb7688c37bfec",
+        "loc_f969a30f340b01cd7895",
+        "loc_caab470625bed9b10bd2",
+        "loc_f3bcb86a049d75d8257f",
+        "loc_6582e54406842dca9401",
+        "loc_90ebacbaf9b6edd4a9ea",
+        "loc_28e6c18465ff954cbeda",
+        "loc_fbf9659178e8545e04df",
+        "loc_f26e39a1dc5b18944ab7",
+        "loc_b064fb23ec36228235f0",
+        "loc_1e2e20d74ba3d5935ea2",
+        "loc_93af19ad74509b65b315",
+        "loc_fb5141b81e58ee506c71",
+        "loc_5bebbafc4ababb784f6e",
+        "loc_cc17be7707b748aa0ee7",
+        "loc_ac80eaa64ccad3b880a1",
+        "loc_a6a905d3066c0567bc4c",
+        "loc_946292b41efab2220740",
+        "loc_9eef292958bfc09fbafd",
+        "loc_86827cd5e9ca89e1ad43",
+        "loc_c7b352fcdb8096d35b2a",
+        "loc_fa807877ae141737e428",
+        "loc_1101bd983e866d45d961",
+        "loc_9518f1379928b7cc5bf2",
+        "loc_e69ef4804d5842de7756",
+        "loc_8094cf5560e47ce915d2",
+        "loc_12d0f63446908ae9a7ab",
+        "loc_bf2c5acb7b32be0af255",
+        "loc_462da81fa814d0ba5a85",
+        "loc_c9a2cca2517f277950e8",
+        "loc_b0950a3ff43c312d20f4",
+        "loc_5eac8fed9c5d066eb2d8",
+        "loc_41af60bfffe9946fe19c",
+        "loc_6af3852ac7f565b54df7",
+        "loc_30bd7a4f6123b1f71f4f",
+        "loc_41db616b8307607472aa",
+        "loc_25288b686cfcbe908152",
+        "loc_9f32522df3d0767a9a46",
+        "loc_7ba9deaa02e733a849b8",
+        "loc_97c74dd8f4785943fe44",
+        "loc_9493ac534728b0068126",
+        "loc_981fba6118a041411a5a",
+        "loc_2c3b5ee3a3e56073e22f",
+        "loc_0778259f779679b063b6",
+        "loc_b65e569c5706e744245d",
+        "loc_414f02de562825c2dbe6",
+        "loc_40a06cb57c49318af40a",
+        "loc_b890cbede3e788c03805",
+        "loc_108d932355d8afbdfd71",
+        "loc_e2933e5b3ea685592f53",
+        "loc_f36990081de0e8c65d72",
+        "loc_1faa96c0da01b2c5158f",
+        "loc_c7833c809083d8dbee84",
+        "loc_b32465557512543187d1",
+        "loc_bdab033d34c386cd3fd4",
+        "loc_abde474f781bb4c1389b",
+        "loc_a4e3626d05d7ed78fbb4",
+        "loc_ce9d16187ae92484b302",
+        "loc_81557f318745fa5266e5",
+        "loc_efc8e2435ee6a1b65c4f",
+        "loc_a61c2cd68e166ebc026b",
+        "loc_213b8b4e8aae7567cbdf",
+        "loc_76d7a7b1ed5ed062894f",
+        "loc_01c1c89dec562676fe68",
+        "loc_139e8c50ef489d1579cf",
+        "loc_a91b74a8e9513606a845",
+        "loc_f1f520f6bdc5564b4957",
+        "loc_a48b8a7a5644dd6d28db",
+        "loc_0094f62cd67cb58c7c6c",
+        "loc_54a151ff9660dff8fb68",
+        "loc_9155a782e48d0c4a050f",
+        "loc_ec51f73345366c2c4884",
+        "loc_b82ccec2e8c222051ed8",
+        "loc_94c782d0efd34094507a",
+        "loc_53a980c8df1b9e5fa541",
+        "loc_6f1970252f8ed31e507e",
+        "loc_c692a97880898661ffdb",
+        "loc_5a3ea402209ab348f023",
+        "loc_8033d7b47cd67c7f7f7b",
+        "loc_e246d5da295ce87e6234",
+        "loc_9de245862812022a205f",
+        "loc_6c9a3f942b0cfec80415",
+        "loc_f9cc8b9c5e4b983b0276",
+        "loc_a870e479294c173ef60b",
+        "loc_6eb435f9a1f51722cbcf",
+        "loc_a4655f427f950a93202e",
+        "loc_9b8da3ff643d70c69aaf",
+        "loc_0384807772c2acd8adce",
+        "loc_c73c0439afb2b4a5d858",
+        "loc_5d7cc70a9696260ebb8b",
+        "loc_f54e7006f5131377a00a",
+        "loc_36822b203a87656a1c19",
+        "loc_a3d5367be4012418cc2b",
+        "loc_70619f618ba4d78c4ff8",
+        "loc_dc5a7ddfef30650c91b2",
+        "loc_a9461a36aa9c76478da7",
+        "loc_fd0c26c3fa7c037cb836",
+        "loc_e9eb8ec7524addaf57f8",
+        "loc_49f3e272defb16b5e20b",
+        "loc_8dba194cd389bfdf548e",
+        "loc_2ad47ba45fb6b9b0e8f7",
+        "loc_9ea3e4a9e732ef02f6a7",
+        "loc_3db851b4655f27c92356",
+        "loc_06d1698533e3e21d9458",
+        "loc_f8ca9e95039fdb4a32fb",
+        "loc_730c8e4ce21e545e621d",
+        "loc_fefdd8e04b5a33abfd26",
+        "loc_b4b6558a4613c0eedd56",
+        "loc_7c10fe1e9e72e7afac8e",
+        "loc_20fe03c914e7063c8e3c",
+        "loc_c32ea5c7e16f59617a6c",
+        "loc_2f30501f13c958c8bb03",
+        "loc_654caf407d38124f4f90",
+        "loc_ae15531c9ebaf634664c",
+        "loc_7e317dfc269e9ad11039",
+        "loc_314d875f9a7558d6ca6d",
+        "loc_45c7cc6276947a2412b5",
+        "loc_60ce2d7188a3c0281f3d",
+        "loc_89105b6fa0d3af9f91c5",
+        "loc_6ef76a85cbf83b3b05a1",
+        "loc_ea81e7da9ac81a5287b4",
+        "loc_ea0ddc146583dd9e0a65",
+        "loc_d323de2d8408bd75d418",
+        "loc_13bdb611c76fe0e73445",
+        "loc_ef97903b3b8f75cbe7d8",
+        "loc_05af7074b1860886cea5",
+        "loc_d7131864ae22ff4ec6f8",
+        "loc_196df7878934054bf778",
+        "loc_58283f86c83b5d3fd883",
+        "loc_5081fc6698e810de4cd8",
+        "loc_399ed3526d38503a31a4",
+        "loc_dc6a4819f5fede2368f9",
+        "loc_4266250be5963c657f53",
+        "loc_37e5fed723ab68777030",
+        "loc_a1e26520195a8147d216",
+        "loc_9c0de4e5652d203bb64a",
+        "loc_515d4935334b56441df4",
+        "loc_b71b90611682936309ac",
+        "loc_431cc75a6c3d4cbd02f2",
+        "loc_e616c0a1d80498085a63",
+        "loc_9d6fddc0fba42c4c34a0",
+        "loc_02739342b603ce78cc87",
+        "loc_b22e471cebbc9375691d",
+        "loc_f7dfef91717eae3b940c",
+        "loc_151f124f83b4080b1678",
+        "loc_b1d0cc3f5268dce06199",
+        "loc_58aae06969d05a8d74a7",
+        "loc_1fb587338b694e477cef",
+        "loc_5b74b1ac3f1345fcbe84",
+        "loc_3aac4c3053b8835ceb15",
+        "loc_d25d9e7728e6dc55e620",
+        "loc_5cae052e9743df6f4fa4",
+        "loc_cc2fa49d130229e88c95",
+        "loc_68d2f10bfc01bc866017",
+        "loc_adccd82396f82b5c7066",
+        "loc_d38fe34987c6879f40b9",
+        "loc_bb8a66bad19e68cdd478",
+        "loc_e83cd4ba8250e7f15658",
+        "loc_39c09a6e507325062a4d",
+        "loc_ff5a640fb6b0bf1b6775",
+        "loc_14e20e7b147466fd0135",
+        "loc_5931a2f25925483e3b3a",
+        "loc_0dace77988f4b3d010fe",
+        "loc_b95f513cd55ca0cf5abf",
+        "loc_47a9e79cd66b0790cb26",
+        "loc_4ec41347542e28f50503",
+        "loc_4c8c5b7f15371afec526",
+        "loc_9c2217346bc06649c4de",
+        "loc_ff7c492b91c575e8d950",
+        "loc_aca5ecfb42202d7aba70",
+        "loc_c53fad4dea1b7f7b38bf",
+        "loc_a283123c82cd3704cc47",
+        "loc_94406558debdbbfaf060",
+        "loc_8988b84a81493004499c",
+        "loc_32a041d56500cc974428",
+        "loc_dc2e199583440f1f2cf7",
+        "loc_d291667e30755b59f96f",
+        "loc_5f35d207ce1935fccdd6",
+        "loc_29e1879d336290b24cf1",
+        "loc_c5a69c66102511898f5a",
+        "loc_f4c34a24761420b0ecde",
+        "loc_08612d3703a7130630d5",
+        "loc_af50ba0d9ac2dab01395",
+        "loc_a9b2f6169ba622edd1c7",
+        "loc_f21f225d1e3e35733eac",
+        "loc_b0907ee337543347e69e",
+        "loc_73faab299c368bf198b4",
+        "loc_c89a628a0e794c7b4f5d",
+        "loc_4fde470ed497e1c2a57d",
+        "loc_2ad1c8298441a0445c4a",
+        "loc_cdadb46a966890f68200",
+        "loc_2ace85f75dbef413b7f9",
+        "loc_848fb03014dd3ca31c48",
+        "loc_5da7e29bb9af5005e417",
+        "loc_dc35aae25945667d1dab",
+        "loc_92d9c14ade4abdb47e15",
+        "loc_6022dab130b2b285326c",
+        "loc_87460c7d8ff6785e60fa",
+        "loc_420384a8e647257a7211",
+        "loc_5ce41c26f4f8fbb7629e",
+        "loc_cb6bd5da2ace168f0849",
+        "loc_470669b420588c84f5c8",
+        "loc_d19ecd2ba6da2eebdf80",
+        "loc_c8a04f6205c42fbc3b8c",
+        "loc_571a1883fb89b472b8de",
+        "loc_108d4733c97ac5a5ae99",
+        "loc_c6f5f97aaa3c79a371b0",
+        "loc_b146fe57f5193025b8dd",
+        "loc_27dba02e01a238bf48b4",
+        "loc_cee438b655a62da836bf",
+        "loc_9bd433637160326fa305",
+        "loc_5f4e02ba59907b50ea0f",
+        "loc_a2e812fdf0b45cbfa00c",
+        "loc_bcab275812be31b3871d",
+        "loc_23e453adce69efeb847a",
+        "loc_11f98f26ce1bea0d7167",
+        "loc_af56c02c39ab38100156",
+        "loc_0ab84d415e1b6205ed01",
+        "loc_bacf17476ebcce01612d",
+        "loc_abb4f6af097a4913091d",
+        "loc_3fb7acbc316da7197dda",
+        "loc_d693ae9f71f51b14909c",
+        "loc_14db9af74e10a83b2c63",
+        "loc_0f3493188de93e62c1e3",
+        "loc_549ed28f52f70b930353",
+        "loc_8d64978581e2db89f327",
+        "loc_06e4f97cd30a05d4d794",
+        "loc_e5d7117cb162f9f84ce9",
+        "loc_412c2807cd30cec02e1b",
+        "loc_c382c2f28107c45fb2ae",
+        "loc_7948d0497112c6bd051d",
+        "loc_af08095a7daa1ac1d861",
+        "loc_60252ddaa6767ee32081",
+        "loc_83dd5e6b972bc68da262",
+        "loc_053499d7225be8fb177e",
+        "loc_f2707e851fb7025018e3",
+        "loc_a175890f657ece11a0c8",
+        "loc_c0e35c133c8558dfd6b8",
+        "loc_b5a05bf1094a65f0f447",
+        "loc_9f8cde63a8fb610dbcfb",
+        "loc_854fa2ec5d1606f7e021",
+        "loc_cbc654193593a3bb8d4e",
+        "loc_dbd306b648bf3928f6f7",
+        "loc_ec02b6b1999548f54f25"
+      ],
+      "eligible_pages": 674,
+      "full_paired_pages": 952,
+      "disagreed": 101,
+      "kappa_note": "nominal, unweighted",
+      "intervals": {
+        "agreement": {
+          "low": 0.8284096417990843,
+          "high": 0.8816742881531614,
+          "valid_replicates": 2000
+        },
+        "kappa": {
+          "low": 0.7296269646843615,
+          "high": 0.8110782317784125,
+          "valid_replicates": 2000
+        }
+      },
+      "confusion": [
+        {
+          "bode": "improve",
+          "diego": "improve",
+          "count": 353
+        },
+        {
+          "bode": "improve",
+          "diego": "no_change",
+          "count": 5
+        },
+        {
+          "bode": "improve",
+          "diego": "unclear",
+          "count": 12
+        },
+        {
+          "bode": "improve",
+          "diego": "worsen",
+          "count": 2
+        },
+        {
+          "bode": "no_change",
+          "diego": "improve",
+          "count": 2
+        },
+        {
+          "bode": "no_change",
+          "diego": "no_change",
+          "count": 66
+        },
+        {
+          "bode": "unclear",
+          "diego": "improve",
+          "count": 37
+        },
+        {
+          "bode": "unclear",
+          "diego": "no_change",
+          "count": 16
+        },
+        {
+          "bode": "unclear",
+          "diego": "unclear",
+          "count": 68
+        },
+        {
+          "bode": "unclear",
+          "diego": "worsen",
+          "count": 10
+        },
+        {
+          "bode": "worsen",
+          "diego": "improve",
+          "count": 1
+        },
+        {
+          "bode": "worsen",
+          "diego": "no_change",
+          "count": 7
+        },
+        {
+          "bode": "worsen",
+          "diego": "unclear",
+          "count": 9
+        },
+        {
+          "bode": "worsen",
+          "diego": "worsen",
+          "count": 112
+        }
+      ]
+    },
+    {
+      "n": 700,
+      "agreed": 523,
+      "agreement": 0.7471428571428571,
+      "kappa": 0.6596640040433783,
+      "field": "human_scope",
+      "eligibility": "both reviewers say yes",
+      "excluded_not_both_yes": 300,
+      "excluded_claim_ids": [
+        "loc_eb1986d3d9ff70229c12",
+        "loc_5a74366cc60c3b13852d",
+        "loc_0bfe9a3ca8298be3d55c",
+        "loc_66e20504f83b2ba8cd4a",
+        "loc_98d6e458bbcaa5b2e1c4",
+        "loc_898765e17629f8d132de",
+        "loc_0f6de7a6b0e188f04af2",
+        "loc_f2ebc498d509c2754c5e",
+        "loc_1e756d6097534973bca1",
+        "loc_566222e2e1b5b110ded8",
+        "loc_2e3da52a3877849544fb",
+        "loc_bddc1c7cb47c8d39356c",
+        "loc_dacf62ad1578269cfda7",
+        "loc_d5b2838c4e257cf61798",
+        "loc_313dd2ca55d3cb84cb11",
+        "loc_50f7c791a877b331a9ef",
+        "loc_703ab65e0d982229ee76",
+        "loc_b53a737313108d3ba995",
+        "loc_d10fe78e45e8aae15bde",
+        "loc_6aa1b6528100a5d8cc57",
+        "loc_60bba99be422d1867f32",
+        "loc_7bf253de9e86a195b2af",
+        "loc_8ab6568c234b8b188422",
+        "loc_6a701f30b5ebf2864b1d",
+        "loc_02c5288da62acb56a3d4",
+        "loc_466e975a560910d69e7b",
+        "loc_661858773250a2f49bf2",
+        "loc_18a4dfd6bc268a1174f4",
+        "loc_f99573282c42e12c6823",
+        "loc_b123180a05f0b11f512d",
+        "loc_3dd6ff9fc59109126876",
+        "loc_9573a3ab0a0fda57f4db",
+        "loc_5578cdbf0805a86e8cbf",
+        "loc_ee6bd06099730187a50b",
+        "loc_d014fc04dae4a798dd2e",
+        "loc_3b3cb21add866387c709",
+        "loc_071c9864890c67b57f78",
+        "loc_7ee773cc2cf14f3ce294",
+        "loc_8fa722d11a05db5d1c79",
+        "loc_ab037a6b88847bf8b2ab",
+        "loc_c88c442bacf7dc47ebc1",
+        "loc_13439fb893ea357a9fcb",
+        "loc_48a0a33baed1f663fad7",
+        "loc_84fe954296ca31464449",
+        "loc_d1d7a7cfa42402594c72",
+        "loc_eda62e5b5b4c508d1f52",
+        "loc_2973cdf52ce59fc167c8",
+        "loc_3dd58ee0c2fbadf8fe43",
+        "loc_b8bc014800d6d65ba63b",
+        "loc_9eddd99d584e1c0ad77c",
+        "loc_2c71bb3ae9ad60f12299",
+        "loc_35aa960331a459dce283",
+        "loc_b097599a826fdde41bcd",
+        "loc_ab26ddeca5617807d2ac",
+        "loc_638bbed9cb9aaa3aac4d",
+        "loc_218089755e1a2b66e2e8",
+        "loc_86f069abb7688c37bfec",
+        "loc_f969a30f340b01cd7895",
+        "loc_caab470625bed9b10bd2",
+        "loc_f3bcb86a049d75d8257f",
+        "loc_6582e54406842dca9401",
+        "loc_90ebacbaf9b6edd4a9ea",
+        "loc_28e6c18465ff954cbeda",
+        "loc_fbf9659178e8545e04df",
+        "loc_f26e39a1dc5b18944ab7",
+        "loc_b064fb23ec36228235f0",
+        "loc_1e2e20d74ba3d5935ea2",
+        "loc_93af19ad74509b65b315",
+        "loc_fb5141b81e58ee506c71",
+        "loc_5bebbafc4ababb784f6e",
+        "loc_cc17be7707b748aa0ee7",
+        "loc_ac80eaa64ccad3b880a1",
+        "loc_a6a905d3066c0567bc4c",
+        "loc_946292b41efab2220740",
+        "loc_9eef292958bfc09fbafd",
+        "loc_86827cd5e9ca89e1ad43",
+        "loc_c7b352fcdb8096d35b2a",
+        "loc_fa807877ae141737e428",
+        "loc_1101bd983e866d45d961",
+        "loc_9518f1379928b7cc5bf2",
+        "loc_e69ef4804d5842de7756",
+        "loc_8094cf5560e47ce915d2",
+        "loc_12d0f63446908ae9a7ab",
+        "loc_bf2c5acb7b32be0af255",
+        "loc_462da81fa814d0ba5a85",
+        "loc_c9a2cca2517f277950e8",
+        "loc_b0950a3ff43c312d20f4",
+        "loc_5eac8fed9c5d066eb2d8",
+        "loc_41af60bfffe9946fe19c",
+        "loc_6af3852ac7f565b54df7",
+        "loc_30bd7a4f6123b1f71f4f",
+        "loc_41db616b8307607472aa",
+        "loc_25288b686cfcbe908152",
+        "loc_9f32522df3d0767a9a46",
+        "loc_7ba9deaa02e733a849b8",
+        "loc_97c74dd8f4785943fe44",
+        "loc_9493ac534728b0068126",
+        "loc_981fba6118a041411a5a",
+        "loc_2c3b5ee3a3e56073e22f",
+        "loc_0778259f779679b063b6",
+        "loc_b65e569c5706e744245d",
+        "loc_414f02de562825c2dbe6",
+        "loc_40a06cb57c49318af40a",
+        "loc_b890cbede3e788c03805",
+        "loc_108d932355d8afbdfd71",
+        "loc_e2933e5b3ea685592f53",
+        "loc_f36990081de0e8c65d72",
+        "loc_1faa96c0da01b2c5158f",
+        "loc_c7833c809083d8dbee84",
+        "loc_b32465557512543187d1",
+        "loc_bdab033d34c386cd3fd4",
+        "loc_abde474f781bb4c1389b",
+        "loc_a4e3626d05d7ed78fbb4",
+        "loc_ce9d16187ae92484b302",
+        "loc_81557f318745fa5266e5",
+        "loc_efc8e2435ee6a1b65c4f",
+        "loc_a61c2cd68e166ebc026b",
+        "loc_213b8b4e8aae7567cbdf",
+        "loc_76d7a7b1ed5ed062894f",
+        "loc_01c1c89dec562676fe68",
+        "loc_139e8c50ef489d1579cf",
+        "loc_a91b74a8e9513606a845",
+        "loc_f1f520f6bdc5564b4957",
+        "loc_a48b8a7a5644dd6d28db",
+        "loc_0094f62cd67cb58c7c6c",
+        "loc_54a151ff9660dff8fb68",
+        "loc_9155a782e48d0c4a050f",
+        "loc_ec51f73345366c2c4884",
+        "loc_b82ccec2e8c222051ed8",
+        "loc_94c782d0efd34094507a",
+        "loc_53a980c8df1b9e5fa541",
+        "loc_6f1970252f8ed31e507e",
+        "loc_c692a97880898661ffdb",
+        "loc_5a3ea402209ab348f023",
+        "loc_8033d7b47cd67c7f7f7b",
+        "loc_e246d5da295ce87e6234",
+        "loc_9de245862812022a205f",
+        "loc_6c9a3f942b0cfec80415",
+        "loc_f9cc8b9c5e4b983b0276",
+        "loc_a870e479294c173ef60b",
+        "loc_6eb435f9a1f51722cbcf",
+        "loc_a4655f427f950a93202e",
+        "loc_9b8da3ff643d70c69aaf",
+        "loc_0384807772c2acd8adce",
+        "loc_c73c0439afb2b4a5d858",
+        "loc_5d7cc70a9696260ebb8b",
+        "loc_f54e7006f5131377a00a",
+        "loc_36822b203a87656a1c19",
+        "loc_a3d5367be4012418cc2b",
+        "loc_70619f618ba4d78c4ff8",
+        "loc_dc5a7ddfef30650c91b2",
+        "loc_a9461a36aa9c76478da7",
+        "loc_fd0c26c3fa7c037cb836",
+        "loc_e9eb8ec7524addaf57f8",
+        "loc_49f3e272defb16b5e20b",
+        "loc_8dba194cd389bfdf548e",
+        "loc_2ad47ba45fb6b9b0e8f7",
+        "loc_9ea3e4a9e732ef02f6a7",
+        "loc_3db851b4655f27c92356",
+        "loc_06d1698533e3e21d9458",
+        "loc_f8ca9e95039fdb4a32fb",
+        "loc_730c8e4ce21e545e621d",
+        "loc_fefdd8e04b5a33abfd26",
+        "loc_b4b6558a4613c0eedd56",
+        "loc_7c10fe1e9e72e7afac8e",
+        "loc_20fe03c914e7063c8e3c",
+        "loc_c32ea5c7e16f59617a6c",
+        "loc_2f30501f13c958c8bb03",
+        "loc_654caf407d38124f4f90",
+        "loc_ae15531c9ebaf634664c",
+        "loc_7e317dfc269e9ad11039",
+        "loc_314d875f9a7558d6ca6d",
+        "loc_45c7cc6276947a2412b5",
+        "loc_60ce2d7188a3c0281f3d",
+        "loc_89105b6fa0d3af9f91c5",
+        "loc_6ef76a85cbf83b3b05a1",
+        "loc_ea81e7da9ac81a5287b4",
+        "loc_ea0ddc146583dd9e0a65",
+        "loc_d323de2d8408bd75d418",
+        "loc_13bdb611c76fe0e73445",
+        "loc_ef97903b3b8f75cbe7d8",
+        "loc_05af7074b1860886cea5",
+        "loc_d7131864ae22ff4ec6f8",
+        "loc_196df7878934054bf778",
+        "loc_58283f86c83b5d3fd883",
+        "loc_5081fc6698e810de4cd8",
+        "loc_399ed3526d38503a31a4",
+        "loc_dc6a4819f5fede2368f9",
+        "loc_4266250be5963c657f53",
+        "loc_37e5fed723ab68777030",
+        "loc_a1e26520195a8147d216",
+        "loc_9c0de4e5652d203bb64a",
+        "loc_515d4935334b56441df4",
+        "loc_b71b90611682936309ac",
+        "loc_431cc75a6c3d4cbd02f2",
+        "loc_e616c0a1d80498085a63",
+        "loc_9d6fddc0fba42c4c34a0",
+        "loc_02739342b603ce78cc87",
+        "loc_b22e471cebbc9375691d",
+        "loc_f7dfef91717eae3b940c",
+        "loc_151f124f83b4080b1678",
+        "loc_b1d0cc3f5268dce06199",
+        "loc_58aae06969d05a8d74a7",
+        "loc_1fb587338b694e477cef",
+        "loc_5b74b1ac3f1345fcbe84",
+        "loc_3aac4c3053b8835ceb15",
+        "loc_d25d9e7728e6dc55e620",
+        "loc_5cae052e9743df6f4fa4",
+        "loc_cc2fa49d130229e88c95",
+        "loc_68d2f10bfc01bc866017",
+        "loc_adccd82396f82b5c7066",
+        "loc_d38fe34987c6879f40b9",
+        "loc_bb8a66bad19e68cdd478",
+        "loc_e83cd4ba8250e7f15658",
+        "loc_39c09a6e507325062a4d",
+        "loc_ff5a640fb6b0bf1b6775",
+        "loc_14e20e7b147466fd0135",
+        "loc_5931a2f25925483e3b3a",
+        "loc_0dace77988f4b3d010fe",
+        "loc_b95f513cd55ca0cf5abf",
+        "loc_47a9e79cd66b0790cb26",
+        "loc_4ec41347542e28f50503",
+        "loc_4c8c5b7f15371afec526",
+        "loc_9c2217346bc06649c4de",
+        "loc_ff7c492b91c575e8d950",
+        "loc_aca5ecfb42202d7aba70",
+        "loc_c53fad4dea1b7f7b38bf",
+        "loc_a283123c82cd3704cc47",
+        "loc_94406558debdbbfaf060",
+        "loc_8988b84a81493004499c",
+        "loc_32a041d56500cc974428",
+        "loc_dc2e199583440f1f2cf7",
+        "loc_d291667e30755b59f96f",
+        "loc_5f35d207ce1935fccdd6",
+        "loc_29e1879d336290b24cf1",
+        "loc_c5a69c66102511898f5a",
+        "loc_f4c34a24761420b0ecde",
+        "loc_08612d3703a7130630d5",
+        "loc_af50ba0d9ac2dab01395",
+        "loc_a9b2f6169ba622edd1c7",
+        "loc_f21f225d1e3e35733eac",
+        "loc_b0907ee337543347e69e",
+        "loc_73faab299c368bf198b4",
+        "loc_c89a628a0e794c7b4f5d",
+        "loc_4fde470ed497e1c2a57d",
+        "loc_2ad1c8298441a0445c4a",
+        "loc_cdadb46a966890f68200",
+        "loc_2ace85f75dbef413b7f9",
+        "loc_848fb03014dd3ca31c48",
+        "loc_5da7e29bb9af5005e417",
+        "loc_dc35aae25945667d1dab",
+        "loc_92d9c14ade4abdb47e15",
+        "loc_6022dab130b2b285326c",
+        "loc_87460c7d8ff6785e60fa",
+        "loc_420384a8e647257a7211",
+        "loc_5ce41c26f4f8fbb7629e",
+        "loc_cb6bd5da2ace168f0849",
+        "loc_470669b420588c84f5c8",
+        "loc_d19ecd2ba6da2eebdf80",
+        "loc_c8a04f6205c42fbc3b8c",
+        "loc_571a1883fb89b472b8de",
+        "loc_108d4733c97ac5a5ae99",
+        "loc_c6f5f97aaa3c79a371b0",
+        "loc_b146fe57f5193025b8dd",
+        "loc_27dba02e01a238bf48b4",
+        "loc_cee438b655a62da836bf",
+        "loc_9bd433637160326fa305",
+        "loc_5f4e02ba59907b50ea0f",
+        "loc_a2e812fdf0b45cbfa00c",
+        "loc_bcab275812be31b3871d",
+        "loc_23e453adce69efeb847a",
+        "loc_11f98f26ce1bea0d7167",
+        "loc_af56c02c39ab38100156",
+        "loc_0ab84d415e1b6205ed01",
+        "loc_bacf17476ebcce01612d",
+        "loc_abb4f6af097a4913091d",
+        "loc_3fb7acbc316da7197dda",
+        "loc_d693ae9f71f51b14909c",
+        "loc_14db9af74e10a83b2c63",
+        "loc_0f3493188de93e62c1e3",
+        "loc_549ed28f52f70b930353",
+        "loc_8d64978581e2db89f327",
+        "loc_06e4f97cd30a05d4d794",
+        "loc_e5d7117cb162f9f84ce9",
+        "loc_412c2807cd30cec02e1b",
+        "loc_c382c2f28107c45fb2ae",
+        "loc_7948d0497112c6bd051d",
+        "loc_af08095a7daa1ac1d861",
+        "loc_60252ddaa6767ee32081",
+        "loc_83dd5e6b972bc68da262",
+        "loc_053499d7225be8fb177e",
+        "loc_f2707e851fb7025018e3",
+        "loc_a175890f657ece11a0c8",
+        "loc_c0e35c133c8558dfd6b8",
+        "loc_b5a05bf1094a65f0f447",
+        "loc_9f8cde63a8fb610dbcfb",
+        "loc_854fa2ec5d1606f7e021",
+        "loc_cbc654193593a3bb8d4e",
+        "loc_dbd306b648bf3928f6f7",
+        "loc_ec02b6b1999548f54f25"
+      ],
+      "eligible_pages": 674,
+      "full_paired_pages": 952,
+      "disagreed": 177,
+      "kappa_note": "nominal, unweighted",
+      "intervals": {
+        "agreement": {
+          "low": 0.7155244574108409,
+          "high": 0.7790368271954674,
+          "valid_replicates": 2000
+        },
+        "kappa": {
+          "low": 0.6159654311092243,
+          "high": 0.7025138653043347,
+          "valid_replicates": 2000
+        }
+      },
+      "confusion": [
+        {
+          "bode": "international",
+          "diego": "international",
+          "count": 61
+        },
+        {
+          "bode": "international",
+          "diego": "national",
+          "count": 2
+        },
+        {
+          "bode": "international",
+          "diego": "regional",
+          "count": 1
+        },
+        {
+          "bode": "international",
+          "diego": "unclear",
+          "count": 2
+        },
+        {
+          "bode": "local",
+          "diego": "international",
+          "count": 2
+        },
+        {
+          "bode": "local",
+          "diego": "local",
+          "count": 76
+        },
+        {
+          "bode": "local",
+          "diego": "national",
+          "count": 1
+        },
+        {
+          "bode": "local",
+          "diego": "regional",
+          "count": 4
+        },
+        {
+          "bode": "local",
+          "diego": "unclear",
+          "count": 3
+        },
+        {
+          "bode": "national",
+          "diego": "international",
+          "count": 5
+        },
+        {
+          "bode": "national",
+          "diego": "local",
+          "count": 3
+        },
+        {
+          "bode": "national",
+          "diego": "national",
+          "count": 214
+        },
+        {
+          "bode": "national",
+          "diego": "regional",
+          "count": 1
+        },
+        {
+          "bode": "national",
+          "diego": "unclear",
+          "count": 26
+        },
+        {
+          "bode": "regional",
+          "diego": "local",
+          "count": 6
+        },
+        {
+          "bode": "regional",
+          "diego": "national",
+          "count": 2
+        },
+        {
+          "bode": "regional",
+          "diego": "regional",
+          "count": 60
+        },
+        {
+          "bode": "regional",
+          "diego": "unclear",
+          "count": 4
+        },
+        {
+          "bode": "unclear",
+          "diego": "international",
+          "count": 8
+        },
+        {
+          "bode": "unclear",
+          "diego": "local",
+          "count": 12
+        },
+        {
+          "bode": "unclear",
+          "diego": "national",
+          "count": 74
+        },
+        {
+          "bode": "unclear",
+          "diego": "regional",
+          "count": 21
+        },
+        {
+          "bode": "unclear",
+          "diego": "unclear",
+          "count": 112
+        }
+      ]
+    },
+    {
+      "n": 700,
+      "agreed": 593,
+      "agreement": 0.8471428571428572,
+      "kappa": null,
+      "field": "human_horizon_text",
+      "eligibility": "both reviewers say yes",
+      "excluded_not_both_yes": 300,
+      "excluded_claim_ids": [
+        "loc_eb1986d3d9ff70229c12",
+        "loc_5a74366cc60c3b13852d",
+        "loc_0bfe9a3ca8298be3d55c",
+        "loc_66e20504f83b2ba8cd4a",
+        "loc_98d6e458bbcaa5b2e1c4",
+        "loc_898765e17629f8d132de",
+        "loc_0f6de7a6b0e188f04af2",
+        "loc_f2ebc498d509c2754c5e",
+        "loc_1e756d6097534973bca1",
+        "loc_566222e2e1b5b110ded8",
+        "loc_2e3da52a3877849544fb",
+        "loc_bddc1c7cb47c8d39356c",
+        "loc_dacf62ad1578269cfda7",
+        "loc_d5b2838c4e257cf61798",
+        "loc_313dd2ca55d3cb84cb11",
+        "loc_50f7c791a877b331a9ef",
+        "loc_703ab65e0d982229ee76",
+        "loc_b53a737313108d3ba995",
+        "loc_d10fe78e45e8aae15bde",
+        "loc_6aa1b6528100a5d8cc57",
+        "loc_60bba99be422d1867f32",
+        "loc_7bf253de9e86a195b2af",
+        "loc_8ab6568c234b8b188422",
+        "loc_6a701f30b5ebf2864b1d",
+        "loc_02c5288da62acb56a3d4",
+        "loc_466e975a560910d69e7b",
+        "loc_661858773250a2f49bf2",
+        "loc_18a4dfd6bc268a1174f4",
+        "loc_f99573282c42e12c6823",
+        "loc_b123180a05f0b11f512d",
+        "loc_3dd6ff9fc59109126876",
+        "loc_9573a3ab0a0fda57f4db",
+        "loc_5578cdbf0805a86e8cbf",
+        "loc_ee6bd06099730187a50b",
+        "loc_d014fc04dae4a798dd2e",
+        "loc_3b3cb21add866387c709",
+        "loc_071c9864890c67b57f78",
+        "loc_7ee773cc2cf14f3ce294",
+        "loc_8fa722d11a05db5d1c79",
+        "loc_ab037a6b88847bf8b2ab",
+        "loc_c88c442bacf7dc47ebc1",
+        "loc_13439fb893ea357a9fcb",
+        "loc_48a0a33baed1f663fad7",
+        "loc_84fe954296ca31464449",
+        "loc_d1d7a7cfa42402594c72",
+        "loc_eda62e5b5b4c508d1f52",
+        "loc_2973cdf52ce59fc167c8",
+        "loc_3dd58ee0c2fbadf8fe43",
+        "loc_b8bc014800d6d65ba63b",
+        "loc_9eddd99d584e1c0ad77c",
+        "loc_2c71bb3ae9ad60f12299",
+        "loc_35aa960331a459dce283",
+        "loc_b097599a826fdde41bcd",
+        "loc_ab26ddeca5617807d2ac",
+        "loc_638bbed9cb9aaa3aac4d",
+        "loc_218089755e1a2b66e2e8",
+        "loc_86f069abb7688c37bfec",
+        "loc_f969a30f340b01cd7895",
+        "loc_caab470625bed9b10bd2",
+        "loc_f3bcb86a049d75d8257f",
+        "loc_6582e54406842dca9401",
+        "loc_90ebacbaf9b6edd4a9ea",
+        "loc_28e6c18465ff954cbeda",
+        "loc_fbf9659178e8545e04df",
+        "loc_f26e39a1dc5b18944ab7",
+        "loc_b064fb23ec36228235f0",
+        "loc_1e2e20d74ba3d5935ea2",
+        "loc_93af19ad74509b65b315",
+        "loc_fb5141b81e58ee506c71",
+        "loc_5bebbafc4ababb784f6e",
+        "loc_cc17be7707b748aa0ee7",
+        "loc_ac80eaa64ccad3b880a1",
+        "loc_a6a905d3066c0567bc4c",
+        "loc_946292b41efab2220740",
+        "loc_9eef292958bfc09fbafd",
+        "loc_86827cd5e9ca89e1ad43",
+        "loc_c7b352fcdb8096d35b2a",
+        "loc_fa807877ae141737e428",
+        "loc_1101bd983e866d45d961",
+        "loc_9518f1379928b7cc5bf2",
+        "loc_e69ef4804d5842de7756",
+        "loc_8094cf5560e47ce915d2",
+        "loc_12d0f63446908ae9a7ab",
+        "loc_bf2c5acb7b32be0af255",
+        "loc_462da81fa814d0ba5a85",
+        "loc_c9a2cca2517f277950e8",
+        "loc_b0950a3ff43c312d20f4",
+        "loc_5eac8fed9c5d066eb2d8",
+        "loc_41af60bfffe9946fe19c",
+        "loc_6af3852ac7f565b54df7",
+        "loc_30bd7a4f6123b1f71f4f",
+        "loc_41db616b8307607472aa",
+        "loc_25288b686cfcbe908152",
+        "loc_9f32522df3d0767a9a46",
+        "loc_7ba9deaa02e733a849b8",
+        "loc_97c74dd8f4785943fe44",
+        "loc_9493ac534728b0068126",
+        "loc_981fba6118a041411a5a",
+        "loc_2c3b5ee3a3e56073e22f",
+        "loc_0778259f779679b063b6",
+        "loc_b65e569c5706e744245d",
+        "loc_414f02de562825c2dbe6",
+        "loc_40a06cb57c49318af40a",
+        "loc_b890cbede3e788c03805",
+        "loc_108d932355d8afbdfd71",
+        "loc_e2933e5b3ea685592f53",
+        "loc_f36990081de0e8c65d72",
+        "loc_1faa96c0da01b2c5158f",
+        "loc_c7833c809083d8dbee84",
+        "loc_b32465557512543187d1",
+        "loc_bdab033d34c386cd3fd4",
+        "loc_abde474f781bb4c1389b",
+        "loc_a4e3626d05d7ed78fbb4",
+        "loc_ce9d16187ae92484b302",
+        "loc_81557f318745fa5266e5",
+        "loc_efc8e2435ee6a1b65c4f",
+        "loc_a61c2cd68e166ebc026b",
+        "loc_213b8b4e8aae7567cbdf",
+        "loc_76d7a7b1ed5ed062894f",
+        "loc_01c1c89dec562676fe68",
+        "loc_139e8c50ef489d1579cf",
+        "loc_a91b74a8e9513606a845",
+        "loc_f1f520f6bdc5564b4957",
+        "loc_a48b8a7a5644dd6d28db",
+        "loc_0094f62cd67cb58c7c6c",
+        "loc_54a151ff9660dff8fb68",
+        "loc_9155a782e48d0c4a050f",
+        "loc_ec51f73345366c2c4884",
+        "loc_b82ccec2e8c222051ed8",
+        "loc_94c782d0efd34094507a",
+        "loc_53a980c8df1b9e5fa541",
+        "loc_6f1970252f8ed31e507e",
+        "loc_c692a97880898661ffdb",
+        "loc_5a3ea402209ab348f023",
+        "loc_8033d7b47cd67c7f7f7b",
+        "loc_e246d5da295ce87e6234",
+        "loc_9de245862812022a205f",
+        "loc_6c9a3f942b0cfec80415",
+        "loc_f9cc8b9c5e4b983b0276",
+        "loc_a870e479294c173ef60b",
+        "loc_6eb435f9a1f51722cbcf",
+        "loc_a4655f427f950a93202e",
+        "loc_9b8da3ff643d70c69aaf",
+        "loc_0384807772c2acd8adce",
+        "loc_c73c0439afb2b4a5d858",
+        "loc_5d7cc70a9696260ebb8b",
+        "loc_f54e7006f5131377a00a",
+        "loc_36822b203a87656a1c19",
+        "loc_a3d5367be4012418cc2b",
+        "loc_70619f618ba4d78c4ff8",
+        "loc_dc5a7ddfef30650c91b2",
+        "loc_a9461a36aa9c76478da7",
+        "loc_fd0c26c3fa7c037cb836",
+        "loc_e9eb8ec7524addaf57f8",
+        "loc_49f3e272defb16b5e20b",
+        "loc_8dba194cd389bfdf548e",
+        "loc_2ad47ba45fb6b9b0e8f7",
+        "loc_9ea3e4a9e732ef02f6a7",
+        "loc_3db851b4655f27c92356",
+        "loc_06d1698533e3e21d9458",
+        "loc_f8ca9e95039fdb4a32fb",
+        "loc_730c8e4ce21e545e621d",
+        "loc_fefdd8e04b5a33abfd26",
+        "loc_b4b6558a4613c0eedd56",
+        "loc_7c10fe1e9e72e7afac8e",
+        "loc_20fe03c914e7063c8e3c",
+        "loc_c32ea5c7e16f59617a6c",
+        "loc_2f30501f13c958c8bb03",
+        "loc_654caf407d38124f4f90",
+        "loc_ae15531c9ebaf634664c",
+        "loc_7e317dfc269e9ad11039",
+        "loc_314d875f9a7558d6ca6d",
+        "loc_45c7cc6276947a2412b5",
+        "loc_60ce2d7188a3c0281f3d",
+        "loc_89105b6fa0d3af9f91c5",
+        "loc_6ef76a85cbf83b3b05a1",
+        "loc_ea81e7da9ac81a5287b4",
+        "loc_ea0ddc146583dd9e0a65",
+        "loc_d323de2d8408bd75d418",
+        "loc_13bdb611c76fe0e73445",
+        "loc_ef97903b3b8f75cbe7d8",
+        "loc_05af7074b1860886cea5",
+        "loc_d7131864ae22ff4ec6f8",
+        "loc_196df7878934054bf778",
+        "loc_58283f86c83b5d3fd883",
+        "loc_5081fc6698e810de4cd8",
+        "loc_399ed3526d38503a31a4",
+        "loc_dc6a4819f5fede2368f9",
+        "loc_4266250be5963c657f53",
+        "loc_37e5fed723ab68777030",
+        "loc_a1e26520195a8147d216",
+        "loc_9c0de4e5652d203bb64a",
+        "loc_515d4935334b56441df4",
+        "loc_b71b90611682936309ac",
+        "loc_431cc75a6c3d4cbd02f2",
+        "loc_e616c0a1d80498085a63",
+        "loc_9d6fddc0fba42c4c34a0",
+        "loc_02739342b603ce78cc87",
+        "loc_b22e471cebbc9375691d",
+        "loc_f7dfef91717eae3b940c",
+        "loc_151f124f83b4080b1678",
+        "loc_b1d0cc3f5268dce06199",
+        "loc_58aae06969d05a8d74a7",
+        "loc_1fb587338b694e477cef",
+        "loc_5b74b1ac3f1345fcbe84",
+        "loc_3aac4c3053b8835ceb15",
+        "loc_d25d9e7728e6dc55e620",
+        "loc_5cae052e9743df6f4fa4",
+        "loc_cc2fa49d130229e88c95",
+        "loc_68d2f10bfc01bc866017",
+        "loc_adccd82396f82b5c7066",
+        "loc_d38fe34987c6879f40b9",
+        "loc_bb8a66bad19e68cdd478",
+        "loc_e83cd4ba8250e7f15658",
+        "loc_39c09a6e507325062a4d",
+        "loc_ff5a640fb6b0bf1b6775",
+        "loc_14e20e7b147466fd0135",
+        "loc_5931a2f25925483e3b3a",
+        "loc_0dace77988f4b3d010fe",
+        "loc_b95f513cd55ca0cf5abf",
+        "loc_47a9e79cd66b0790cb26",
+        "loc_4ec41347542e28f50503",
+        "loc_4c8c5b7f15371afec526",
+        "loc_9c2217346bc06649c4de",
+        "loc_ff7c492b91c575e8d950",
+        "loc_aca5ecfb42202d7aba70",
+        "loc_c53fad4dea1b7f7b38bf",
+        "loc_a283123c82cd3704cc47",
+        "loc_94406558debdbbfaf060",
+        "loc_8988b84a81493004499c",
+        "loc_32a041d56500cc974428",
+        "loc_dc2e199583440f1f2cf7",
+        "loc_d291667e30755b59f96f",
+        "loc_5f35d207ce1935fccdd6",
+        "loc_29e1879d336290b24cf1",
+        "loc_c5a69c66102511898f5a",
+        "loc_f4c34a24761420b0ecde",
+        "loc_08612d3703a7130630d5",
+        "loc_af50ba0d9ac2dab01395",
+        "loc_a9b2f6169ba622edd1c7",
+        "loc_f21f225d1e3e35733eac",
+        "loc_b0907ee337543347e69e",
+        "loc_73faab299c368bf198b4",
+        "loc_c89a628a0e794c7b4f5d",
+        "loc_4fde470ed497e1c2a57d",
+        "loc_2ad1c8298441a0445c4a",
+        "loc_cdadb46a966890f68200",
+        "loc_2ace85f75dbef413b7f9",
+        "loc_848fb03014dd3ca31c48",
+        "loc_5da7e29bb9af5005e417",
+        "loc_dc35aae25945667d1dab",
+        "loc_92d9c14ade4abdb47e15",
+        "loc_6022dab130b2b285326c",
+        "loc_87460c7d8ff6785e60fa",
+        "loc_420384a8e647257a7211",
+        "loc_5ce41c26f4f8fbb7629e",
+        "loc_cb6bd5da2ace168f0849",
+        "loc_470669b420588c84f5c8",
+        "loc_d19ecd2ba6da2eebdf80",
+        "loc_c8a04f6205c42fbc3b8c",
+        "loc_571a1883fb89b472b8de",
+        "loc_108d4733c97ac5a5ae99",
+        "loc_c6f5f97aaa3c79a371b0",
+        "loc_b146fe57f5193025b8dd",
+        "loc_27dba02e01a238bf48b4",
+        "loc_cee438b655a62da836bf",
+        "loc_9bd433637160326fa305",
+        "loc_5f4e02ba59907b50ea0f",
+        "loc_a2e812fdf0b45cbfa00c",
+        "loc_bcab275812be31b3871d",
+        "loc_23e453adce69efeb847a",
+        "loc_11f98f26ce1bea0d7167",
+        "loc_af56c02c39ab38100156",
+        "loc_0ab84d415e1b6205ed01",
+        "loc_bacf17476ebcce01612d",
+        "loc_abb4f6af097a4913091d",
+        "loc_3fb7acbc316da7197dda",
+        "loc_d693ae9f71f51b14909c",
+        "loc_14db9af74e10a83b2c63",
+        "loc_0f3493188de93e62c1e3",
+        "loc_549ed28f52f70b930353",
+        "loc_8d64978581e2db89f327",
+        "loc_06e4f97cd30a05d4d794",
+        "loc_e5d7117cb162f9f84ce9",
+        "loc_412c2807cd30cec02e1b",
+        "loc_c382c2f28107c45fb2ae",
+        "loc_7948d0497112c6bd051d",
+        "loc_af08095a7daa1ac1d861",
+        "loc_60252ddaa6767ee32081",
+        "loc_83dd5e6b972bc68da262",
+        "loc_053499d7225be8fb177e",
+        "loc_f2707e851fb7025018e3",
+        "loc_a175890f657ece11a0c8",
+        "loc_c0e35c133c8558dfd6b8",
+        "loc_b5a05bf1094a65f0f447",
+        "loc_9f8cde63a8fb610dbcfb",
+        "loc_854fa2ec5d1606f7e021",
+        "loc_cbc654193593a3bb8d4e",
+        "loc_dbd306b648bf3928f6f7",
+        "loc_ec02b6b1999548f54f25"
+      ],
+      "eligible_pages": 674,
+      "full_paired_pages": 952,
+      "disagreed": 107,
+      "kappa_note": "not calculated for free text",
+      "intervals": {
+        "agreement": {
+          "low": 0.8188271123472122,
+          "high": 0.8739498708070486,
+          "valid_replicates": 2000
+        },
+        "kappa": {
+          "low": null,
+          "high": null,
+          "valid_replicates": 0
+        }
+      },
+      "confusion": [
+        {
+          "bode": "1040",
+          "diego": "1040",
+          "count": 1
+        },
+        {
+          "bode": "1910",
+          "diego": "1910",
+          "count": 1
+        },
+        {
+          "bode": "1910",
+          "diego": "for 1910",
+          "count": 1
+        },
+        {
+          "bode": "1912",
+          "diego": "1912",
+          "count": 1
+        },
+        {
+          "bode": "1915",
+          "diego": "for 1915",
+          "count": 1
+        },
+        {
+          "bode": "1916",
+          "diego": "FOR 1916",
+          "count": 1
+        },
+        {
+          "bode": "1917",
+          "diego": "fof 1917",
+          "count": 1
+        },
+        {
+          "bode": "1918",
+          "diego": "1918",
+          "count": 1
+        },
+        {
+          "bode": "1920",
+          "diego": "for 1920",
+          "count": 1
+        },
+        {
+          "bode": "1922",
+          "diego": "for 1922",
+          "count": 1
+        },
+        {
+          "bode": "1924",
+          "diego": "1924",
+          "count": 1
+        },
+        {
+          "bode": "1926",
+          "diego": "for 1926",
+          "count": 1
+        },
+        {
+          "bode": "1927",
+          "diego": "for 1927",
+          "count": 1
+        },
+        {
+          "bode": "1934",
+          "diego": "1934",
+          "count": 1
+        },
+        {
+          "bode": "1937",
+          "diego": "1937",
+          "count": 1
+        },
+        {
+          "bode": "1940",
+          "diego": "1940",
+          "count": 1
+        },
+        {
+          "bode": "1940",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "1940 as a whole",
+          "diego": "1940 as a whole",
+          "count": 1
+        },
+        {
+          "bode": "1944",
+          "diego": "1944",
+          "count": 1
+        },
+        {
+          "bode": "1944",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "1945",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "1946",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "1949",
+          "diego": "1949",
+          "count": 2
+        },
+        {
+          "bode": "1953",
+          "diego": "1953",
+          "count": 2
+        },
+        {
+          "bode": "A WEEK HENCE",
+          "diego": "A WEEK HENCE",
+          "count": 1
+        },
+        {
+          "bode": "April 1",
+          "diego": "April 1",
+          "count": 1
+        },
+        {
+          "bode": "August",
+          "diego": "July",
+          "count": 1
+        },
+        {
+          "bode": "Before End of Next Month",
+          "diego": "Before End of Next Month",
+          "count": 1
+        },
+        {
+          "bode": "By July 1, 1947",
+          "diego": "By July 1, 1947",
+          "count": 1
+        },
+        {
+          "bode": "By autumn",
+          "diego": "By autumn",
+          "count": 1
+        },
+        {
+          "bode": "By the time this is read",
+          "diego": "By the time this is read",
+          "count": 1
+        },
+        {
+          "bode": "Christmas",
+          "diego": "Christmas",
+          "count": 1
+        },
+        {
+          "bode": "De cember",
+          "diego": "in De cember",
+          "count": 1
+        },
+        {
+          "bode": "December",
+          "diego": "December",
+          "count": 1
+        },
+        {
+          "bode": "Fall",
+          "diego": "for Fall",
+          "count": 1
+        },
+        {
+          "bode": "For the fiscal year 1957",
+          "diego": "For the fiscal year 1957",
+          "count": 1
+        },
+        {
+          "bode": "From now on",
+          "diego": "From now on",
+          "count": 1
+        },
+        {
+          "bode": "IN MARCH",
+          "diego": "IN MARCH",
+          "count": 1
+        },
+        {
+          "bode": "In 1018",
+          "diego": "In 1018",
+          "count": 1
+        },
+        {
+          "bode": "In 1924",
+          "diego": "In 1924",
+          "count": 1
+        },
+        {
+          "bode": "In April",
+          "diego": "In April",
+          "count": 1
+        },
+        {
+          "bode": "In the very near future",
+          "diego": "In the very near future",
+          "count": 1
+        },
+        {
+          "bode": "June",
+          "diego": "In June",
+          "count": 1
+        },
+        {
+          "bode": "March",
+          "diego": "the March outlook",
+          "count": 1
+        },
+        {
+          "bode": "March 1",
+          "diego": "March 1",
+          "count": 1
+        },
+        {
+          "bode": "May",
+          "diego": "May",
+          "count": 1
+        },
+        {
+          "bode": "Sometime during 1953",
+          "diego": "Sometime during 1953",
+          "count": 1
+        },
+        {
+          "bode": "Spring",
+          "diego": "Spring selling seasons",
+          "count": 1
+        },
+        {
+          "bode": "Spring wheat harvest",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "The corning year",
+          "diego": "The corning year",
+          "count": 1
+        },
+        {
+          "bode": "The last two months of the fiscal year",
+          "diego": "The last two months of the fiscal year",
+          "count": 1
+        },
+        {
+          "bode": "The year will open",
+          "diego": "The year will open",
+          "count": 1
+        },
+        {
+          "bode": "This summer",
+          "diego": "This summer",
+          "count": 1
+        },
+        {
+          "bode": "This year",
+          "diego": "This year",
+          "count": 3
+        },
+        {
+          "bode": "This year (1920)",
+          "diego": "This year (1920)",
+          "count": 1
+        },
+        {
+          "bode": "Upon the completion of the road",
+          "diego": "Upon the completion of the road",
+          "count": 1
+        },
+        {
+          "bode": "When the bill is finally j signed",
+          "diego": "When the bill is finally j signed",
+          "count": 1
+        },
+        {
+          "bode": "When transportation and credits are corrected",
+          "diego": "When transportation and credits are corrected",
+          "count": 1
+        },
+        {
+          "bode": "a busy sea son",
+          "diego": "a busy sea son",
+          "count": 1
+        },
+        {
+          "bode": "a new season",
+          "diego": "a new season",
+          "count": 1
+        },
+        {
+          "bode": "a prolonged period",
+          "diego": "a prolonged period",
+          "count": 1
+        },
+        {
+          "bode": "a prosperous business season",
+          "diego": "business season",
+          "count": 1
+        },
+        {
+          "bode": "a week hence",
+          "diego": "a week hence",
+          "count": 1
+        },
+        {
+          "bode": "a wonderful year",
+          "diego": "a wonderful year",
+          "count": 1
+        },
+        {
+          "bode": "about the first of the year",
+          "diego": "about the first of the year",
+          "count": 1
+        },
+        {
+          "bode": "about three weeks earlier than usual this year",
+          "diego": "about three weeks earlier than usual this year",
+          "count": 1
+        },
+        {
+          "bode": "about to",
+          "diego": "about to",
+          "count": 1
+        },
+        {
+          "bode": "after January",
+          "diego": "after January",
+          "count": 1
+        },
+        {
+          "bode": "after peace is declared",
+          "diego": "For some time, also, after peace is declared",
+          "count": 1
+        },
+        {
+          "bode": "after the expiration of a few months",
+          "diego": "after the expiration of a few months",
+          "count": 1
+        },
+        {
+          "bode": "after the financing of the crops has been completed",
+          "diego": "after the financing of the crops has been completed",
+          "count": 1
+        },
+        {
+          "bode": "after the war",
+          "diego": "after the war",
+          "count": 2
+        },
+        {
+          "bode": "an indefinite period",
+          "diego": "an indefinite period",
+          "count": 1
+        },
+        {
+          "bode": "approaching Christmas",
+          "diego": "approaching Christmas",
+          "count": 1
+        },
+        {
+          "bode": "as costs increase",
+          "diego": "as costs increase",
+          "count": 1
+        },
+        {
+          "bode": "as long as the packers are allowed to engage in direct buying",
+          "diego": "as long as the packers are allowed to engage in direct buying",
+          "count": 1
+        },
+        {
+          "bode": "as the Spring advances",
+          "diego": "as the Spring advances",
+          "count": 1
+        },
+        {
+          "bode": "as the new stocks reach the local market",
+          "diego": "as the new stocks reach the local market",
+          "count": 1
+        },
+        {
+          "bode": "as the program progresses",
+          "diego": "as the program progresses",
+          "count": 1
+        },
+        {
+          "bode": "as the regular building season draws nearer",
+          "diego": "as the regular building season draws nearer",
+          "count": 1
+        },
+        {
+          "bode": "as tho purchasing power of the mark de cases",
+          "diego": "as tho purchasing power of the mark de cases",
+          "count": 1
+        },
+        {
+          "bode": "at any future time that can be foreseen",
+          "diego": "at any future time that can be foreseen",
+          "count": 1
+        },
+        {
+          "bode": "at least until Monday",
+          "diego": "at least until Monday",
+          "count": 1
+        },
+        {
+          "bode": "at mid-year",
+          "diego": "at mid-year",
+          "count": 1
+        },
+        {
+          "bode": "at the annual meeting",
+          "diego": "at the annual meeting of New Haven railroad directors",
+          "count": 1
+        },
+        {
+          "bode": "at the beginning of August",
+          "diego": "at the beginning of August",
+          "count": 1
+        },
+        {
+          "bode": "at the close of the next year",
+          "diego": "at the close of the next year",
+          "count": 1
+        },
+        {
+          "bode": "at the end ot the 1914 season",
+          "diego": "at the end ot the 1914 season",
+          "count": 1
+        },
+        {
+          "bode": "autumn",
+          "diego": "autumn",
+          "count": 1
+        },
+        {
+          "bode": "befere long",
+          "diego": "befere long",
+          "count": 1
+        },
+        {
+          "bode": "before fali",
+          "diego": "before fali",
+          "count": 1
+        },
+        {
+          "bode": "before midyear",
+          "diego": "before midyear",
+          "count": 1
+        },
+        {
+          "bode": "before next Winter",
+          "diego": "before next Winter",
+          "count": 1
+        },
+        {
+          "bode": "before the November elections",
+          "diego": "before the November elections",
+          "count": 1
+        },
+        {
+          "bode": "before the end of 1946",
+          "diego": "before the end of 1946",
+          "count": 1
+        },
+        {
+          "bode": "before the end of the coal year",
+          "diego": "before the end of the coal year",
+          "count": 1
+        },
+        {
+          "bode": "before the end of the season",
+          "diego": "before the end of the season",
+          "count": 2
+        },
+        {
+          "bode": "before the year ends",
+          "diego": "before the year ends",
+          "count": 1
+        },
+        {
+          "bode": "between now and harvest i time",
+          "diego": "between now and harvest i time",
+          "count": 1
+        },
+        {
+          "bode": "by Dec. 31",
+          "diego": "by Dec. 31",
+          "count": 1
+        },
+        {
+          "bode": "by October 15",
+          "diego": "by October 15",
+          "count": 1
+        },
+        {
+          "bode": "by September 30",
+          "diego": "by September 30 rather than November 30",
+          "count": 1
+        },
+        {
+          "bode": "by spring",
+          "diego": "by spring",
+          "count": 2
+        },
+        {
+          "bode": "by the beginning of next year",
+          "diego": "by the beginning of next year",
+          "count": 1
+        },
+        {
+          "bode": "by the end of 1960",
+          "diego": "by the end of 1960",
+          "count": 1
+        },
+        {
+          "bode": "by the end of the marketing year",
+          "diego": "by the end of the marketing year",
+          "count": 1
+        },
+        {
+          "bode": "by the end of this fiscal year",
+          "diego": "by the end of this fiscal year",
+          "count": 1
+        },
+        {
+          "bode": "by the last of October or first of November",
+          "diego": "by the last of October or first of November",
+          "count": 1
+        },
+        {
+          "bode": "by the time demand from automobile centers ceases for the summer",
+          "diego": "by the time demand from automobile centers ceases for the summer",
+          "count": 1
+        },
+        {
+          "bode": "dur ing the coining months",
+          "diego": "dur ing the coining months",
+          "count": 1
+        },
+        {
+          "bode": "during 1927",
+          "diego": "during 1927",
+          "count": 1
+        },
+        {
+          "bode": "during 1936",
+          "diego": "during 1936",
+          "count": 1
+        },
+        {
+          "bode": "during 1939",
+          "diego": "during 1939",
+          "count": 1
+        },
+        {
+          "bode": "during 1941",
+          "diego": "during 1941",
+          "count": 1
+        },
+        {
+          "bode": "during 1942",
+          "diego": "during 1942",
+          "count": 1
+        },
+        {
+          "bode": "during 1945",
+          "diego": "during 1945",
+          "count": 1
+        },
+        {
+          "bode": "during 1947",
+          "diego": "during 1947",
+          "count": 1
+        },
+        {
+          "bode": "during 1948",
+          "diego": "during 1948",
+          "count": 2
+        },
+        {
+          "bode": "during the balance of the year",
+          "diego": "during the balance of the year",
+          "count": 1
+        },
+        {
+          "bode": "during the coming months",
+          "diego": "during the coming months",
+          "count": 1
+        },
+        {
+          "bode": "during the coming season",
+          "diego": "during the coming season",
+          "count": 1
+        },
+        {
+          "bode": "during the coming winter",
+          "diego": "at least during the coming winter",
+          "count": 1
+        },
+        {
+          "bode": "during the coming year",
+          "diego": "during the coming year",
+          "count": 1
+        },
+        {
+          "bode": "during the current fiscal year",
+          "diego": "during the current fiscal year",
+          "count": 1
+        },
+        {
+          "bode": "during the current year",
+          "diego": "during the current year",
+          "count": 1
+        },
+        {
+          "bode": "during the first four months of 1916",
+          "diego": "during the first four months of 1916",
+          "count": 1
+        },
+        {
+          "bode": "during the first half of the ensuing year",
+          "diego": "during the first half of the ensuing year",
+          "count": 1
+        },
+        {
+          "bode": "during the month",
+          "diego": "during the month",
+          "count": 1
+        },
+        {
+          "bode": "during the new year",
+          "diego": "during the new year",
+          "count": 1
+        },
+        {
+          "bode": "during the next 12 months",
+          "diego": "during the next 12 months",
+          "count": 1
+        },
+        {
+          "bode": "during the next fiscal year",
+          "diego": "during the next fiscal year and at the end of the present one",
+          "count": 1
+        },
+        {
+          "bode": "during the next three months",
+          "diego": "during the next three months",
+          "count": 1
+        },
+        {
+          "bode": "during the next year",
+          "diego": "during the next year",
+          "count": 1
+        },
+        {
+          "bode": "during the ooming year",
+          "diego": "during the ooming year",
+          "count": 1
+        },
+        {
+          "bode": "during the postwar period",
+          "diego": "during the postwar period",
+          "count": 1
+        },
+        {
+          "bode": "during the remaind er of the month",
+          "diego": "during the remaind er of the month",
+          "count": 1
+        },
+        {
+          "bode": "during the remainder of the first quarter",
+          "diego": "during the remainder of the first quarter",
+          "count": 1
+        },
+        {
+          "bode": "during the remainder of the winter",
+          "diego": "during the remainder of the winter",
+          "count": 1
+        },
+        {
+          "bode": "during the remainder of the year",
+          "diego": "during the remainder of the year",
+          "count": 1
+        },
+        {
+          "bode": "during the winter months",
+          "diego": "during the winter months",
+          "count": 1
+        },
+        {
+          "bode": "early",
+          "diego": "early",
+          "count": 2
+        },
+        {
+          "bode": "eventually",
+          "diego": "eventually",
+          "count": 1
+        },
+        {
+          "bode": "first half of next year",
+          "diego": "ths first half of next year",
+          "count": 1
+        },
+        {
+          "bode": "five years",
+          "diego": "five years",
+          "count": 1
+        },
+        {
+          "bode": "for 1901",
+          "diego": "for 1901",
+          "count": 1
+        },
+        {
+          "bode": "for 1927",
+          "diego": "for 1927",
+          "count": 1
+        },
+        {
+          "bode": "for 1955",
+          "diego": "for 1955",
+          "count": 1
+        },
+        {
+          "bode": "for December",
+          "diego": "for December",
+          "count": 1
+        },
+        {
+          "bode": "for February",
+          "diego": "February",
+          "count": 1
+        },
+        {
+          "bode": "for June",
+          "diego": "for June",
+          "count": 1
+        },
+        {
+          "bode": "for a few months",
+          "diego": "for a few months",
+          "count": 1
+        },
+        {
+          "bode": "for a month or two now",
+          "diego": "for a month or two now",
+          "count": 1
+        },
+        {
+          "bode": "for a time at least",
+          "diego": "for a time at least",
+          "count": 2
+        },
+        {
+          "bode": "for another quarter century",
+          "diego": "for another quarter century",
+          "count": 1
+        },
+        {
+          "bode": "for at least 30 days",
+          "diego": "for at least 30 days",
+          "count": 1
+        },
+        {
+          "bode": "for several months at least",
+          "diego": "for several months at least",
+          "count": 1
+        },
+        {
+          "bode": "for several years to come",
+          "diego": "for several years to come",
+          "count": 1
+        },
+        {
+          "bode": "for some months to come",
+          "diego": "for some months to come",
+          "count": 1
+        },
+        {
+          "bode": "for some months yet",
+          "diego": "for some months yet",
+          "count": 1
+        },
+        {
+          "bode": "for some time",
+          "diego": "for some time",
+          "count": 3
+        },
+        {
+          "bode": "for some time to come",
+          "diego": "for some time to come",
+          "count": 2
+        },
+        {
+          "bode": "for some weeks to come",
+          "diego": "for some weeks to come",
+          "count": 1
+        },
+        {
+          "bode": "for the 1927 fiscal year",
+          "diego": "for the 1927 fiscal year",
+          "count": 1
+        },
+        {
+          "bode": "for the coming year",
+          "diego": "for the coming year",
+          "count": 4
+        },
+        {
+          "bode": "for the early months of 1935",
+          "diego": "for the early months of 1935",
+          "count": 1
+        },
+        {
+          "bode": "for the entire year",
+          "diego": "for the entire year",
+          "count": 1
+        },
+        {
+          "bode": "for the fiscal year 1939",
+          "diego": "for the fiscal year 1939",
+          "count": 2
+        },
+        {
+          "bode": "for the fiscal year ending June 30 next",
+          "diego": "for the fiscal year ending June 30 next",
+          "count": 1
+        },
+        {
+          "bode": "for the full year",
+          "diego": "for the full year",
+          "count": 1
+        },
+        {
+          "bode": "for the future",
+          "diego": "for the future",
+          "count": 1
+        },
+        {
+          "bode": "for the holiday season",
+          "diego": "for the holiday season",
+          "count": 1
+        },
+        {
+          "bode": "for the month",
+          "diego": "for the month",
+          "count": 1
+        },
+        {
+          "bode": "for the next day or two",
+          "diego": "for the next day or two",
+          "count": 1
+        },
+        {
+          "bode": "for the next few weeks at least",
+          "diego": "for the next few weeks at least",
+          "count": 1
+        },
+        {
+          "bode": "for the next fiscal year",
+          "diego": "for the next fiscal year",
+          "count": 1
+        },
+        {
+          "bode": "for the next six months",
+          "diego": "for the next six months",
+          "count": 1
+        },
+        {
+          "bode": "for the next two years",
+          "diego": "for the next two years",
+          "count": 1
+        },
+        {
+          "bode": "for the next year or so",
+          "diego": "for the next year or so",
+          "count": 1
+        },
+        {
+          "bode": "for the winter",
+          "diego": "for the winter",
+          "count": 1
+        },
+        {
+          "bode": "for the year",
+          "diego": "for the year",
+          "count": 3
+        },
+        {
+          "bode": "from this time on",
+          "diego": "from this time on",
+          "count": 1
+        },
+        {
+          "bode": "from this time onward",
+          "diego": "from this time onward",
+          "count": 1
+        },
+        {
+          "bode": "from time to time",
+          "diego": "from time to time",
+          "count": 1
+        },
+        {
+          "bode": "from two to four months",
+          "diego": "from two to four months",
+          "count": 1
+        },
+        {
+          "bode": "gradually",
+          "diego": "gradually",
+          "count": 1
+        },
+        {
+          "bode": "immediate",
+          "diego": "immediate",
+          "count": 2
+        },
+        {
+          "bode": "immediate postwar period",
+          "diego": "during the imme diate postwar period",
+          "count": 1
+        },
+        {
+          "bode": "in 1047",
+          "diego": "in 1047",
+          "count": 1
+        },
+        {
+          "bode": "in 1904",
+          "diego": "in 1904",
+          "count": 1
+        },
+        {
+          "bode": "in 1906",
+          "diego": "in 1906",
+          "count": 1
+        },
+        {
+          "bode": "in 1910",
+          "diego": "in 1910",
+          "count": 1
+        },
+        {
+          "bode": "in 1913",
+          "diego": "in 1913",
+          "count": 1
+        },
+        {
+          "bode": "in 191E",
+          "diego": "in 191E",
+          "count": 1
+        },
+        {
+          "bode": "in 1924",
+          "diego": "in 1924",
+          "count": 1
+        },
+        {
+          "bode": "in 1927",
+          "diego": "in 1927",
+          "count": 3
+        },
+        {
+          "bode": "in 1927",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "in 1931",
+          "diego": "in 1931",
+          "count": 1
+        },
+        {
+          "bode": "in 1932",
+          "diego": "in 1932",
+          "count": 1
+        },
+        {
+          "bode": "in 1934",
+          "diego": "in 1934",
+          "count": 3
+        },
+        {
+          "bode": "in 1935",
+          "diego": "in 1935",
+          "count": 1
+        },
+        {
+          "bode": "in 1936",
+          "diego": "in 1936",
+          "count": 2
+        },
+        {
+          "bode": "in 1942",
+          "diego": "in 1942",
+          "count": 1
+        },
+        {
+          "bode": "in 1955",
+          "diego": "in 1955",
+          "count": 1
+        },
+        {
+          "bode": "in 1956",
+          "diego": "in 1956",
+          "count": 2
+        },
+        {
+          "bode": "in 1959",
+          "diego": "in 1959",
+          "count": 1
+        },
+        {
+          "bode": "in 1960",
+          "diego": "in 1960",
+          "count": 1
+        },
+        {
+          "bode": "in 1963",
+          "diego": "in 1963",
+          "count": 1
+        },
+        {
+          "bode": "in March or April",
+          "diego": "in March or April",
+          "count": 1
+        },
+        {
+          "bode": "in another six months",
+          "diego": "in another six months",
+          "count": 1
+        },
+        {
+          "bode": "in definitely",
+          "diego": "in definitely",
+          "count": 1
+        },
+        {
+          "bode": "in tbe current fiscal year",
+          "diego": "in tbe current fiscal year",
+          "count": 1
+        },
+        {
+          "bode": "in the 1946-47 year",
+          "diego": "in the 1946-47 year",
+          "count": 1
+        },
+        {
+          "bode": "in the coming Fall and Winter",
+          "diego": "in the coming Fall and Winter",
+          "count": 1
+        },
+        {
+          "bode": "in the coming two jears",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "in the coming year",
+          "diego": "in the coming year",
+          "count": 2
+        },
+        {
+          "bode": "in the current fiscal year",
+          "diego": "in the current fiscal year",
+          "count": 1
+        },
+        {
+          "bode": "in the ensuing year",
+          "diego": "in the ensuing year",
+          "count": 1
+        },
+        {
+          "bode": "in the fall",
+          "diego": "in the fall",
+          "count": 1
+        },
+        {
+          "bode": "in the future",
+          "diego": "in the future",
+          "count": 3
+        },
+        {
+          "bode": "in the immediate future",
+          "diego": "in the immediate future",
+          "count": 2
+        },
+        {
+          "bode": "in the long run",
+          "diego": "in the long run",
+          "count": 1
+        },
+        {
+          "bode": "in the months to come",
+          "diego": "in the months to come",
+          "count": 1
+        },
+        {
+          "bode": "in the near future",
+          "diego": "In the near future",
+          "count": 1
+        },
+        {
+          "bode": "in the near future",
+          "diego": "in the near future",
+          "count": 2
+        },
+        {
+          "bode": "in the new year",
+          "diego": "in the new year",
+          "count": 2
+        },
+        {
+          "bode": "in the next few months",
+          "diego": "in the next few months",
+          "count": 1
+        },
+        {
+          "bode": "in the next few weeks",
+          "diego": "in the next few weeks*",
+          "count": 1
+        },
+        {
+          "bode": "in the next few years",
+          "diego": "in the next few years",
+          "count": 1
+        },
+        {
+          "bode": "in the next one or two decades",
+          "diego": "in the next one or two decades",
+          "count": 1
+        },
+        {
+          "bode": "in the next three months",
+          "diego": "in the next three months",
+          "count": 1
+        },
+        {
+          "bode": "in the spring",
+          "diego": "in the spring",
+          "count": 1
+        },
+        {
+          "bode": "in the third five year plan of 1961-66",
+          "diego": "in the third five year plan of 1961-66",
+          "count": 1
+        },
+        {
+          "bode": "in time",
+          "diego": "in time",
+          "count": 1
+        },
+        {
+          "bode": "indefinitely",
+          "diego": "indefinitely",
+          "count": 1
+        },
+        {
+          "bode": "it wun't be long",
+          "diego": "it wun't be long",
+          "count": 1
+        },
+        {
+          "bode": "late this year",
+          "diego": "this year",
+          "count": 1
+        },
+        {
+          "bode": "later in 1939",
+          "diego": "later in 1939",
+          "count": 1
+        },
+        {
+          "bode": "later in the year",
+          "diego": "later in the year",
+          "count": 1
+        },
+        {
+          "bode": "later on",
+          "diego": "later on",
+          "count": 1
+        },
+        {
+          "bode": "near it hand",
+          "diego": "near it hand",
+          "count": 1
+        },
+        {
+          "bode": "next Monday",
+          "diego": "next Monday",
+          "count": 1
+        },
+        {
+          "bode": "next fall",
+          "diego": "next fall",
+          "count": 1
+        },
+        {
+          "bode": "next month",
+          "diego": "next month",
+          "count": 1
+        },
+        {
+          "bode": "next season's delivery",
+          "diego": "next season's delivery",
+          "count": 1
+        },
+        {
+          "bode": "next spring",
+          "diego": "next spring",
+          "count": 1
+        },
+        {
+          "bode": "next spring",
+          "diego": "next spring's",
+          "count": 1
+        },
+        {
+          "bode": "next summer",
+          "diego": "Next Summer",
+          "count": 1
+        },
+        {
+          "bode": "next week",
+          "diego": "next week",
+          "count": 2
+        },
+        {
+          "bode": "next winter",
+          "diego": "next winter",
+          "count": 1
+        },
+        {
+          "bode": "next year",
+          "diego": "for next year",
+          "count": 1
+        },
+        {
+          "bode": "next year",
+          "diego": "next year",
+          "count": 11
+        },
+        {
+          "bode": "next year's",
+          "diego": "the coming crop",
+          "count": 1
+        },
+        {
+          "bode": "not later than the early spring",
+          "diego": "not later than the early spring",
+          "count": 1
+        },
+        {
+          "bode": "not long",
+          "diego": "not long",
+          "count": 1
+        },
+        {
+          "bode": "not quickly",
+          "diego": "not quickly",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "1930",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "1959",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "I'pon the arrival of vat colors",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "THIS WEEK",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "a big year",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "another sugar campaign",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "around the comer",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "as soon as it is practicable",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "at a later date",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "at present",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "during conditions of a business boom",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "final",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "for several months",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "for some little tlimi to come",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "for the future",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "for the next few months",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "future",
+          "count": 2
+        },
+        {
+          "bode": "not_stated",
+          "diego": "impending",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "in '56",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "in a few davs",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "in the end",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "late sum mer and fall",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "next year",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "not_stated",
+          "count": 209
+        },
+        {
+          "bode": "not_stated",
+          "diego": "now",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "permanent",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "prompt",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "rapid",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "the current storm",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "the early coming of the Ford car",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "the futute",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "the ordinary revival of outdoor work",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "the present year",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "this Winter",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "this season",
+          "count": 1
+        },
+        {
+          "bode": "not_stated",
+          "diego": "this year",
+          "count": 3
+        },
+        {
+          "bode": "not_stated",
+          "diego": "within ihe next decade",
+          "count": 1
+        },
+        {
+          "bode": "now",
+          "diego": "now",
+          "count": 1
+        },
+        {
+          "bode": "on Dec. 2 next",
+          "diego": "on Dec. 2 next",
+          "count": 1
+        },
+        {
+          "bode": "on December 15 next",
+          "diego": "on December 15 next",
+          "count": 1
+        },
+        {
+          "bode": "on January 1 1912",
+          "diego": "the current calendar year",
+          "count": 1
+        },
+        {
+          "bode": "on the 1929 crop",
+          "diego": "on the 1929 crop",
+          "count": 1
+        },
+        {
+          "bode": "over the balance of the year",
+          "diego": "over the balance of the year",
+          "count": 1
+        },
+        {
+          "bode": "over the balance of this year",
+          "diego": "over the balance of this year",
+          "count": 1
+        },
+        {
+          "bode": "peace time",
+          "diego": "peace time",
+          "count": 1
+        },
+        {
+          "bode": "per year",
+          "diego": "per year",
+          "count": 1
+        },
+        {
+          "bode": "post‑war",
+          "diego": "post‑war",
+          "count": 1
+        },
+        {
+          "bode": "shortly",
+          "diego": "shortly",
+          "count": 1
+        },
+        {
+          "bode": "six years",
+          "diego": "six years",
+          "count": 1
+        },
+        {
+          "bode": "so long as present splendid trade conditions last",
+          "diego": "so long as present splendid trade conditions last",
+          "count": 1
+        },
+        {
+          "bode": "some months",
+          "diego": "some months",
+          "count": 1
+        },
+        {
+          "bode": "sometime during 1947",
+          "diego": "sometime during 1947",
+          "count": 1
+        },
+        {
+          "bode": "sometime during 1948",
+          "diego": "sometime during 1948",
+          "count": 1
+        },
+        {
+          "bode": "soon",
+          "diego": "soon",
+          "count": 9
+        },
+        {
+          "bode": "starting Thursday",
+          "diego": "starting Thursday",
+          "count": 1
+        },
+        {
+          "bode": "summer",
+          "diego": "summer",
+          "count": 1
+        },
+        {
+          "bode": "summer",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "temporary",
+          "diego": "only temporary",
+          "count": 1
+        },
+        {
+          "bode": "the -Spring, season",
+          "diego": "for the -Spring, season",
+          "count": 1
+        },
+        {
+          "bode": "the coming season",
+          "diego": "the coming season",
+          "count": 2
+        },
+        {
+          "bode": "the coming three and six months",
+          "diego": "the coming three and six months",
+          "count": 1
+        },
+        {
+          "bode": "the coming twelve months",
+          "diego": "the coming twelve months",
+          "count": 1
+        },
+        {
+          "bode": "the coming year",
+          "diego": "the coming year",
+          "count": 2
+        },
+        {
+          "bode": "the crop Beason of 1907",
+          "diego": "the crop Beason of 1907",
+          "count": 1
+        },
+        {
+          "bode": "the cunent week",
+          "diego": "for the cunent week",
+          "count": 1
+        },
+        {
+          "bode": "the current summer",
+          "diego": "for the current summer",
+          "count": 1
+        },
+        {
+          "bode": "the end of February",
+          "diego": "until the end of February",
+          "count": 1
+        },
+        {
+          "bode": "the ensuing year",
+          "diego": "into the ensuing year",
+          "count": 1
+        },
+        {
+          "bode": "the fall market",
+          "diego": "for the fall market",
+          "count": 1
+        },
+        {
+          "bode": "the fall months",
+          "diego": "the fall months",
+          "count": 1
+        },
+        {
+          "bode": "the fall season",
+          "diego": "for the fall season",
+          "count": 1
+        },
+        {
+          "bode": "the final weeks of 1931",
+          "diego": "for the final weeks of 1931",
+          "count": 1
+        },
+        {
+          "bode": "the first four months of 1916",
+          "diego": "during the first four months of 1916",
+          "count": 1
+        },
+        {
+          "bode": "the first half",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "the first half of 1903",
+          "diego": "the first half of 1903",
+          "count": 1
+        },
+        {
+          "bode": "the first months of the new ear",
+          "diego": "in the first months of the new ear",
+          "count": 1
+        },
+        {
+          "bode": "the first quarter of 1930",
+          "diego": "the first quarter of 1930",
+          "count": 2
+        },
+        {
+          "bode": "the first quarter of the year",
+          "diego": "the first quarter of the year",
+          "count": 1
+        },
+        {
+          "bode": "the first several months of 1928",
+          "diego": "For the first several months of 1928",
+          "count": 1
+        },
+        {
+          "bode": "the fiscal year ending two months hence",
+          "diego": "for the fiscal year ending two months hence",
+          "count": 1
+        },
+        {
+          "bode": "the forthcoming government report",
+          "diego": "the forthcoming government report",
+          "count": 1
+        },
+        {
+          "bode": "the later general trend",
+          "diego": "later",
+          "count": 1
+        },
+        {
+          "bode": "the latter half of 1926",
+          "diego": "the latter half of 1926",
+          "count": 1
+        },
+        {
+          "bode": "the new year",
+          "diego": "the new year",
+          "count": 1
+        },
+        {
+          "bode": "the next four yeai*",
+          "diego": "for the next four yeai*",
+          "count": 1
+        },
+        {
+          "bode": "the next six months",
+          "diego": "the next six months",
+          "count": 2
+        },
+        {
+          "bode": "the post-war period",
+          "diego": "Into the post-war period",
+          "count": 1
+        },
+        {
+          "bode": "the re maining half of the year",
+          "diego": "during the re maining half of the year",
+          "count": 1
+        },
+        {
+          "bode": "the remainder of the year",
+          "diego": "through cut the remainder of the year",
+          "count": 1
+        },
+        {
+          "bode": "the remaining eleven months of 1925",
+          "diego": "for the remaining eleven months of 1925",
+          "count": 1
+        },
+        {
+          "bode": "the rest of the year",
+          "diego": "the rest of the year",
+          "count": 1
+        },
+        {
+          "bode": "the return to normal business conditions",
+          "diego": "the return to normal business conditions",
+          "count": 1
+        },
+        {
+          "bode": "the second year of the war",
+          "diego": "on the country's entrance into the second year of the war",
+          "count": 1
+        },
+        {
+          "bode": "the six weeks preceding Christmas",
+          "diego": "during the six weeks preceding Christmas",
+          "count": 1
+        },
+        {
+          "bode": "the spring of 1002",
+          "diego": "the spring of 1002",
+          "count": 1
+        },
+        {
+          "bode": "the summer of 1903",
+          "diego": "the summer of 1903",
+          "count": 1
+        },
+        {
+          "bode": "the year of 1932",
+          "diego": "the year of 1932",
+          "count": 1
+        },
+        {
+          "bode": "this coming winter",
+          "diego": "this coming winter",
+          "count": 1
+        },
+        {
+          "bode": "this crop year",
+          "diego": "this crop year",
+          "count": 1
+        },
+        {
+          "bode": "this fall",
+          "diego": "this fall",
+          "count": 1
+        },
+        {
+          "bode": "this fall",
+          "diego": "until the Ruhr question is settled",
+          "count": 1
+        },
+        {
+          "bode": "this month",
+          "diego": "for this month",
+          "count": 1
+        },
+        {
+          "bode": "this month",
+          "diego": "this month",
+          "count": 3
+        },
+        {
+          "bode": "this season",
+          "diego": "this season",
+          "count": 2
+        },
+        {
+          "bode": "this spring",
+          "diego": "this spring",
+          "count": 1
+        },
+        {
+          "bode": "this summer",
+          "diego": "this summer",
+          "count": 1
+        },
+        {
+          "bode": "this week",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "this winter",
+          "diego": "this winter",
+          "count": 4
+        },
+        {
+          "bode": "this year",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "this year",
+          "diego": "this year",
+          "count": 18
+        },
+        {
+          "bode": "this year's",
+          "diego": "this year's",
+          "count": 1
+        },
+        {
+          "bode": "this ypLr",
+          "diego": "this ypLr",
+          "count": 1
+        },
+        {
+          "bode": "through 1946",
+          "diego": "through 1946",
+          "count": 1
+        },
+        {
+          "bode": "through out the wintei r",
+          "diego": "through out the wintei r",
+          "count": 1
+        },
+        {
+          "bode": "through the first quarter of 1930",
+          "diego": "through the first quarter of 1930",
+          "count": 1
+        },
+        {
+          "bode": "through the month of January and February",
+          "diego": "not_stated",
+          "count": 1
+        },
+        {
+          "bode": "through today’s trading",
+          "diego": "through today’s trading",
+          "count": 1
+        },
+        {
+          "bode": "throughout the remainder of the year",
+          "diego": "throughout the remainder of the year",
+          "count": 1
+        },
+        {
+          "bode": "throughout the remainder of the year and into 1964",
+          "diego": "throughout the remainder of the year and into 1964",
+          "count": 1
+        },
+        {
+          "bode": "throughout the year",
+          "diego": "throughout the year",
+          "count": 1
+        },
+        {
+          "bode": "toward the end of the spring",
+          "diego": "toward the end of the spring",
+          "count": 1
+        },
+        {
+          "bode": "two or three weeks",
+          "diego": "inside of two or three weeks",
+          "count": 1
+        },
+        {
+          "bode": "ultimately",
+          "diego": "ultimately",
+          "count": 1
+        },
+        {
+          "bode": "until Amer ica industries have readjusted them selves to peace production",
+          "diego": "until Amer ica industries have readjusted them selves to peace production",
+          "count": 1
+        },
+        {
+          "bode": "until better weather",
+          "diego": "until better weather",
+          "count": 1
+        },
+        {
+          "bode": "until next June",
+          "diego": "until next June",
+          "count": 1
+        },
+        {
+          "bode": "until the whole town is sewered",
+          "diego": "until the whole town is sewered",
+          "count": 1
+        },
+        {
+          "bode": "until there are signs of peace",
+          "diego": "until there are signs of peace",
+          "count": 1
+        },
+        {
+          "bode": "until they are all gone",
+          "diego": "until they are all gone",
+          "count": 1
+        },
+        {
+          "bode": "until wages are further decreased",
+          "diego": "until wages are further decreased",
+          "count": 1
+        },
+        {
+          "bode": "well into 1922",
+          "diego": "well into 1922",
+          "count": 1
+        },
+        {
+          "bode": "when demobilization starts",
+          "diego": "when demobilization starts",
+          "count": 1
+        },
+        {
+          "bode": "when heavy borrowing may be expected",
+          "diego": "when heavy borrowing may be expected",
+          "count": 1
+        },
+        {
+          "bode": "when it gets into power",
+          "diego": "when it gets into power",
+          "count": 1
+        },
+        {
+          "bode": "when the crop is harvested",
+          "diego": "when the crop is harvested",
+          "count": 1
+        },
+        {
+          "bode": "winter",
+          "diego": "winter",
+          "count": 1
+        },
+        {
+          "bode": "with in two weeks",
+          "diego": "with in two weeks",
+          "count": 1
+        },
+        {
+          "bode": "within a few weeks",
+          "diego": "within a few weeks",
+          "count": 1
+        },
+        {
+          "bode": "within a few years",
+          "diego": "within a few years",
+          "count": 3
+        },
+        {
+          "bode": "within a year or so",
+          "diego": "within a year or so",
+          "count": 1
+        },
+        {
+          "bode": "within five years",
+          "diego": "within five years",
+          "count": 1
+        },
+        {
+          "bode": "within ihe next decade",
+          "diego": "about to",
+          "count": 1
+        },
+        {
+          "bode": "within six months after they enter the Alaska service",
+          "diego": "within six months after they enter the Alaska service",
+          "count": 1
+        },
+        {
+          "bode": "within the current year",
+          "diego": "within the current year",
+          "count": 1
+        },
+        {
+          "bode": "within the next 10 days",
+          "diego": "within the next 10 days",
+          "count": 1
+        },
+        {
+          "bode": "within the next few months",
+          "diego": "within the next few months",
+          "count": 1
+        },
+        {
+          "bode": "within the next few weeks",
+          "diego": "within the next few weeks",
+          "count": 2
+        },
+        {
+          "bode": "within the next five days",
+          "diego": "within the next five days",
+          "count": 1
+        },
+        {
+          "bode": "within the next lew weeks",
+          "diego": "within the next lew weeks",
+          "count": 1
+        },
+        {
+          "bode": "within the next six months",
+          "diego": "within the next six months",
+          "count": 1
+        },
+        {
+          "bode": "within two or tfffee months",
+          "diego": "within two or tfffee months",
+          "count": 1
+        },
+        {
+          "bode": "within two weeks",
+          "diego": "within two weeks",
+          "count": 1
+        },
+        {
+          "bode": "year-end",
+          "diego": "year-end",
+          "count": 1
+        }
+      ],
+      "case_whitespace_agreed": 595,
+      "case_whitespace_agreement": 0.85,
+      "normalization_note": "Diagnostic only: Unicode whitespace folding and casefold; no semantic matching or label replacement."
+    },
+    {
+      "n": 700,
+      "agreed": 337,
+      "agreement": 0.48142857142857143,
+      "kappa": null,
+      "field": "human_speaker_name",
+      "eligibility": "both reviewers say yes",
+      "excluded_not_both_yes": 300,
+      "excluded_claim_ids": [
+        "loc_eb1986d3d9ff70229c12",
+        "loc_5a74366cc60c3b13852d",
+        "loc_0bfe9a3ca8298be3d55c",
+        "loc_66e20504f83b2ba8cd4a",
+        "loc_98d6e458bbcaa5b2e1c4",
+        "loc_898765e17629f8d132de",
+        "loc_0f6de7a6b0e188f04af2",
+        "loc_f2ebc498d509c2754c5e",
+        "loc_1e756d6097534973bca1",
+        "loc_566222e2e1b5b110ded8",
+        "loc_2e3da52a3877849544fb",
+        "loc_bddc1c7cb47c8d39356c",
+        "loc_dacf62ad1578269cfda7",
+        "loc_d5b2838c4e257cf61798",
+        "loc_313dd2ca55d3cb84cb11",
+        "loc_50f7c791a877b331a9ef",
+        "loc_703ab65e0d982229ee76",
+        "loc_b53a737313108d3ba995",
+        "loc_d10fe78e45e8aae15bde",
+        "loc_6aa1b6528100a5d8cc57",
+        "loc_60bba99be422d1867f32",
+        "loc_7bf253de9e86a195b2af",
+        "loc_8ab6568c234b8b188422",
+        "loc_6a701f30b5ebf2864b1d",
+        "loc_02c5288da62acb56a3d4",
+        "loc_466e975a560910d69e7b",
+        "loc_661858773250a2f49bf2",
+        "loc_18a4dfd6bc268a1174f4",
+        "loc_f99573282c42e12c6823",
+        "loc_b123180a05f0b11f512d",
+        "loc_3dd6ff9fc59109126876",
+        "loc_9573a3ab0a0fda57f4db",
+        "loc_5578cdbf0805a86e8cbf",
+        "loc_ee6bd06099730187a50b",
+        "loc_d014fc04dae4a798dd2e",
+        "loc_3b3cb21add866387c709",
+        "loc_071c9864890c67b57f78",
+        "loc_7ee773cc2cf14f3ce294",
+        "loc_8fa722d11a05db5d1c79",
+        "loc_ab037a6b88847bf8b2ab",
+        "loc_c88c442bacf7dc47ebc1",
+        "loc_13439fb893ea357a9fcb",
+        "loc_48a0a33baed1f663fad7",
+        "loc_84fe954296ca31464449",
+        "loc_d1d7a7cfa42402594c72",
+        "loc_eda62e5b5b4c508d1f52",
+        "loc_2973cdf52ce59fc167c8",
+        "loc_3dd58ee0c2fbadf8fe43",
+        "loc_b8bc014800d6d65ba63b",
+        "loc_9eddd99d584e1c0ad77c",
+        "loc_2c71bb3ae9ad60f12299",
+        "loc_35aa960331a459dce283",
+        "loc_b097599a826fdde41bcd",
+        "loc_ab26ddeca5617807d2ac",
+        "loc_638bbed9cb9aaa3aac4d",
+        "loc_218089755e1a2b66e2e8",
+        "loc_86f069abb7688c37bfec",
+        "loc_f969a30f340b01cd7895",
+        "loc_caab470625bed9b10bd2",
+        "loc_f3bcb86a049d75d8257f",
+        "loc_6582e54406842dca9401",
+        "loc_90ebacbaf9b6edd4a9ea",
+        "loc_28e6c18465ff954cbeda",
+        "loc_fbf9659178e8545e04df",
+        "loc_f26e39a1dc5b18944ab7",
+        "loc_b064fb23ec36228235f0",
+        "loc_1e2e20d74ba3d5935ea2",
+        "loc_93af19ad74509b65b315",
+        "loc_fb5141b81e58ee506c71",
+        "loc_5bebbafc4ababb784f6e",
+        "loc_cc17be7707b748aa0ee7",
+        "loc_ac80eaa64ccad3b880a1",
+        "loc_a6a905d3066c0567bc4c",
+        "loc_946292b41efab2220740",
+        "loc_9eef292958bfc09fbafd",
+        "loc_86827cd5e9ca89e1ad43",
+        "loc_c7b352fcdb8096d35b2a",
+        "loc_fa807877ae141737e428",
+        "loc_1101bd983e866d45d961",
+        "loc_9518f1379928b7cc5bf2",
+        "loc_e69ef4804d5842de7756",
+        "loc_8094cf5560e47ce915d2",
+        "loc_12d0f63446908ae9a7ab",
+        "loc_bf2c5acb7b32be0af255",
+        "loc_462da81fa814d0ba5a85",
+        "loc_c9a2cca2517f277950e8",
+        "loc_b0950a3ff43c312d20f4",
+        "loc_5eac8fed9c5d066eb2d8",
+        "loc_41af60bfffe9946fe19c",
+        "loc_6af3852ac7f565b54df7",
+        "loc_30bd7a4f6123b1f71f4f",
+        "loc_41db616b8307607472aa",
+        "loc_25288b686cfcbe908152",
+        "loc_9f32522df3d0767a9a46",
+        "loc_7ba9deaa02e733a849b8",
+        "loc_97c74dd8f4785943fe44",
+        "loc_9493ac534728b0068126",
+        "loc_981fba6118a041411a5a",
+        "loc_2c3b5ee3a3e56073e22f",
+        "loc_0778259f779679b063b6",
+        "loc_b65e569c5706e744245d",
+        "loc_414f02de562825c2dbe6",
+        "loc_40a06cb57c49318af40a",
+        "loc_b890cbede3e788c03805",
+        "loc_108d932355d8afbdfd71",
+        "loc_e2933e5b3ea685592f53",
+        "loc_f36990081de0e8c65d72",
+        "loc_1faa96c0da01b2c5158f",
+        "loc_c7833c809083d8dbee84",
+        "loc_b32465557512543187d1",
+        "loc_bdab033d34c386cd3fd4",
+        "loc_abde474f781bb4c1389b",
+        "loc_a4e3626d05d7ed78fbb4",
+        "loc_ce9d16187ae92484b302",
+        "loc_81557f318745fa5266e5",
+        "loc_efc8e2435ee6a1b65c4f",
+        "loc_a61c2cd68e166ebc026b",
+        "loc_213b8b4e8aae7567cbdf",
+        "loc_76d7a7b1ed5ed062894f",
+        "loc_01c1c89dec562676fe68",
+        "loc_139e8c50ef489d1579cf",
+        "loc_a91b74a8e9513606a845",
+        "loc_f1f520f6bdc5564b4957",
+        "loc_a48b8a7a5644dd6d28db",
+        "loc_0094f62cd67cb58c7c6c",
+        "loc_54a151ff9660dff8fb68",
+        "loc_9155a782e48d0c4a050f",
+        "loc_ec51f73345366c2c4884",
+        "loc_b82ccec2e8c222051ed8",
+        "loc_94c782d0efd34094507a",
+        "loc_53a980c8df1b9e5fa541",
+        "loc_6f1970252f8ed31e507e",
+        "loc_c692a97880898661ffdb",
+        "loc_5a3ea402209ab348f023",
+        "loc_8033d7b47cd67c7f7f7b",
+        "loc_e246d5da295ce87e6234",
+        "loc_9de245862812022a205f",
+        "loc_6c9a3f942b0cfec80415",
+        "loc_f9cc8b9c5e4b983b0276",
+        "loc_a870e479294c173ef60b",
+        "loc_6eb435f9a1f51722cbcf",
+        "loc_a4655f427f950a93202e",
+        "loc_9b8da3ff643d70c69aaf",
+        "loc_0384807772c2acd8adce",
+        "loc_c73c0439afb2b4a5d858",
+        "loc_5d7cc70a9696260ebb8b",
+        "loc_f54e7006f5131377a00a",
+        "loc_36822b203a87656a1c19",
+        "loc_a3d5367be4012418cc2b",
+        "loc_70619f618ba4d78c4ff8",
+        "loc_dc5a7ddfef30650c91b2",
+        "loc_a9461a36aa9c76478da7",
+        "loc_fd0c26c3fa7c037cb836",
+        "loc_e9eb8ec7524addaf57f8",
+        "loc_49f3e272defb16b5e20b",
+        "loc_8dba194cd389bfdf548e",
+        "loc_2ad47ba45fb6b9b0e8f7",
+        "loc_9ea3e4a9e732ef02f6a7",
+        "loc_3db851b4655f27c92356",
+        "loc_06d1698533e3e21d9458",
+        "loc_f8ca9e95039fdb4a32fb",
+        "loc_730c8e4ce21e545e621d",
+        "loc_fefdd8e04b5a33abfd26",
+        "loc_b4b6558a4613c0eedd56",
+        "loc_7c10fe1e9e72e7afac8e",
+        "loc_20fe03c914e7063c8e3c",
+        "loc_c32ea5c7e16f59617a6c",
+        "loc_2f30501f13c958c8bb03",
+        "loc_654caf407d38124f4f90",
+        "loc_ae15531c9ebaf634664c",
+        "loc_7e317dfc269e9ad11039",
+        "loc_314d875f9a7558d6ca6d",
+        "loc_45c7cc6276947a2412b5",
+        "loc_60ce2d7188a3c0281f3d",
+        "loc_89105b6fa0d3af9f91c5",
+        "loc_6ef76a85cbf83b3b05a1",
+        "loc_ea81e7da9ac81a5287b4",
+        "loc_ea0ddc146583dd9e0a65",
+        "loc_d323de2d8408bd75d418",
+        "loc_13bdb611c76fe0e73445",
+        "loc_ef97903b3b8f75cbe7d8",
+        "loc_05af7074b1860886cea5",
+        "loc_d7131864ae22ff4ec6f8",
+        "loc_196df7878934054bf778",
+        "loc_58283f86c83b5d3fd883",
+        "loc_5081fc6698e810de4cd8",
+        "loc_399ed3526d38503a31a4",
+        "loc_dc6a4819f5fede2368f9",
+        "loc_4266250be5963c657f53",
+        "loc_37e5fed723ab68777030",
+        "loc_a1e26520195a8147d216",
+        "loc_9c0de4e5652d203bb64a",
+        "loc_515d4935334b56441df4",
+        "loc_b71b90611682936309ac",
+        "loc_431cc75a6c3d4cbd02f2",
+        "loc_e616c0a1d80498085a63",
+        "loc_9d6fddc0fba42c4c34a0",
+        "loc_02739342b603ce78cc87",
+        "loc_b22e471cebbc9375691d",
+        "loc_f7dfef91717eae3b940c",
+        "loc_151f124f83b4080b1678",
+        "loc_b1d0cc3f5268dce06199",
+        "loc_58aae06969d05a8d74a7",
+        "loc_1fb587338b694e477cef",
+        "loc_5b74b1ac3f1345fcbe84",
+        "loc_3aac4c3053b8835ceb15",
+        "loc_d25d9e7728e6dc55e620",
+        "loc_5cae052e9743df6f4fa4",
+        "loc_cc2fa49d130229e88c95",
+        "loc_68d2f10bfc01bc866017",
+        "loc_adccd82396f82b5c7066",
+        "loc_d38fe34987c6879f40b9",
+        "loc_bb8a66bad19e68cdd478",
+        "loc_e83cd4ba8250e7f15658",
+        "loc_39c09a6e507325062a4d",
+        "loc_ff5a640fb6b0bf1b6775",
+        "loc_14e20e7b147466fd0135",
+        "loc_5931a2f25925483e3b3a",
+        "loc_0dace77988f4b3d010fe",
+        "loc_b95f513cd55ca0cf5abf",
+        "loc_47a9e79cd66b0790cb26",
+        "loc_4ec41347542e28f50503",
+        "loc_4c8c5b7f15371afec526",
+        "loc_9c2217346bc06649c4de",
+        "loc_ff7c492b91c575e8d950",
+        "loc_aca5ecfb42202d7aba70",
+        "loc_c53fad4dea1b7f7b38bf",
+        "loc_a283123c82cd3704cc47",
+        "loc_94406558debdbbfaf060",
+        "loc_8988b84a81493004499c",
+        "loc_32a041d56500cc974428",
+        "loc_dc2e199583440f1f2cf7",
+        "loc_d291667e30755b59f96f",
+        "loc_5f35d207ce1935fccdd6",
+        "loc_29e1879d336290b24cf1",
+        "loc_c5a69c66102511898f5a",
+        "loc_f4c34a24761420b0ecde",
+        "loc_08612d3703a7130630d5",
+        "loc_af50ba0d9ac2dab01395",
+        "loc_a9b2f6169ba622edd1c7",
+        "loc_f21f225d1e3e35733eac",
+        "loc_b0907ee337543347e69e",
+        "loc_73faab299c368bf198b4",
+        "loc_c89a628a0e794c7b4f5d",
+        "loc_4fde470ed497e1c2a57d",
+        "loc_2ad1c8298441a0445c4a",
+        "loc_cdadb46a966890f68200",
+        "loc_2ace85f75dbef413b7f9",
+        "loc_848fb03014dd3ca31c48",
+        "loc_5da7e29bb9af5005e417",
+        "loc_dc35aae25945667d1dab",
+        "loc_92d9c14ade4abdb47e15",
+        "loc_6022dab130b2b285326c",
+        "loc_87460c7d8ff6785e60fa",
+        "loc_420384a8e647257a7211",
+        "loc_5ce41c26f4f8fbb7629e",
+        "loc_cb6bd5da2ace168f0849",
+        "loc_470669b420588c84f5c8",
+        "loc_d19ecd2ba6da2eebdf80",
+        "loc_c8a04f6205c42fbc3b8c",
+        "loc_571a1883fb89b472b8de",
+        "loc_108d4733c97ac5a5ae99",
+        "loc_c6f5f97aaa3c79a371b0",
+        "loc_b146fe57f5193025b8dd",
+        "loc_27dba02e01a238bf48b4",
+        "loc_cee438b655a62da836bf",
+        "loc_9bd433637160326fa305",
+        "loc_5f4e02ba59907b50ea0f",
+        "loc_a2e812fdf0b45cbfa00c",
+        "loc_bcab275812be31b3871d",
+        "loc_23e453adce69efeb847a",
+        "loc_11f98f26ce1bea0d7167",
+        "loc_af56c02c39ab38100156",
+        "loc_0ab84d415e1b6205ed01",
+        "loc_bacf17476ebcce01612d",
+        "loc_abb4f6af097a4913091d",
+        "loc_3fb7acbc316da7197dda",
+        "loc_d693ae9f71f51b14909c",
+        "loc_14db9af74e10a83b2c63",
+        "loc_0f3493188de93e62c1e3",
+        "loc_549ed28f52f70b930353",
+        "loc_8d64978581e2db89f327",
+        "loc_06e4f97cd30a05d4d794",
+        "loc_e5d7117cb162f9f84ce9",
+        "loc_412c2807cd30cec02e1b",
+        "loc_c382c2f28107c45fb2ae",
+        "loc_7948d0497112c6bd051d",
+        "loc_af08095a7daa1ac1d861",
+        "loc_60252ddaa6767ee32081",
+        "loc_83dd5e6b972bc68da262",
+        "loc_053499d7225be8fb177e",
+        "loc_f2707e851fb7025018e3",
+        "loc_a175890f657ece11a0c8",
+        "loc_c0e35c133c8558dfd6b8",
+        "loc_b5a05bf1094a65f0f447",
+        "loc_9f8cde63a8fb610dbcfb",
+        "loc_854fa2ec5d1606f7e021",
+        "loc_cbc654193593a3bb8d4e",
+        "loc_dbd306b648bf3928f6f7",
+        "loc_ec02b6b1999548f54f25"
+      ],
+      "eligible_pages": 674,
+      "full_paired_pages": 952,
+      "disagreed": 363,
+      "kappa_note": "not calculated for free text",
+      "intervals": {
+        "agreement": {
+          "low": 0.444598327020202,
+          "high": 0.5190463351770289,
+          "valid_replicates": 2000
+        },
+        "kappa": {
+          "low": null,
+          "high": null,
+          "valid_replicates": 0
+        }
+      },
+      "confusion": [
+        {
+          "bode": "11. M. Conway",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "A. Barton Hepburn",
+          "diego": "A. Barton Hepburn",
+          "count": 1
+        },
+        {
+          "bode": "Adam W. Wagnalls",
+          "diego": "Adam W. Wagnalls",
+          "count": 1
+        },
+        {
+          "bode": "Alexander Hamilton Institute",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Alfred Coolidge",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Alfred H. Swayne",
+          "diego": "Alfred H. Swayne",
+          "count": 1
+        },
+        {
+          "bode": "American Iron and Steel Institution",
+          "diego": "American Iron and Steel Institution",
+          "count": 1
+        },
+        {
+          "bode": "An English shipping authority",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Analysts",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Andrew Carnegie",
+          "diego": "Mr. Carnegie",
+          "count": 1
+        },
+        {
+          "bode": "Andrew Parker",
+          "diego": "Andrew Parker",
+          "count": 1
+        },
+        {
+          "bode": "Aubrey Williams",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "B. E. Hepler",
+          "diego": "B. E. Hepler",
+          "count": 1
+        },
+        {
+          "bode": "B. H. Cram",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "B. M. Duncan",
+          "diego": "B. M. Duncan",
+          "count": 1
+        },
+        {
+          "bode": "Baby carnage dealers in Edgefield",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Baltimore Ohio",
+          "diego": "Baltimore & Ohio",
+          "count": 1
+        },
+        {
+          "bode": "Bankers all over the country",
+          "diego": "William R. Kuhns",
+          "count": 1
+        },
+        {
+          "bode": "Banking",
+          "diego": "Banking",
+          "count": 1
+        },
+        {
+          "bode": "Beverly R. Harris",
+          "diego": "Mr Harris",
+          "count": 2
+        },
+        {
+          "bode": "Both groups",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Brookmire Economic Service, Inc.",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Bureau of Agricultural Economics, Department of Agriculture",
+          "diego": "Bureau of Agricultural Economics, Department of Agriculture",
+          "count": 1
+        },
+        {
+          "bode": "Business Week",
+          "diego": "Business Week",
+          "count": 1
+        },
+        {
+          "bode": "C. J. Gockeler",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "C. M. White",
+          "diego": "Admiral Ben Moreell",
+          "count": 1
+        },
+        {
+          "bode": "Carpenter",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Carroll J. Clark",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Charles E. Mitchell",
+          "diego": "Charles E. Mitchell",
+          "count": 1
+        },
+        {
+          "bode": "Chemical and Metallurgical Engineering",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Close observers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Col L. P. Ayres",
+          "diego": "Col. L. P. Ayres",
+          "count": 1
+        },
+        {
+          "bode": "Commerce Department",
+          "diego": "Commerce Department",
+          "count": 2
+        },
+        {
+          "bode": "Commerce Department and Securities and Exchange Commission",
+          "diego": "Commerce Department",
+          "count": 1
+        },
+        {
+          "bode": "Commercial National Bank",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "Comptroller of the Currency Crlsslngfr",
+          "diego": "Comptroller Cressinger",
+          "count": 1
+        },
+        {
+          "bode": "Continental Illinois National Bank & Trust Co.",
+          "diego": "Continental Illinois National Bank & Trust Co.",
+          "count": 1
+        },
+        {
+          "bode": "Count Okuma",
+          "diego": "Count Okuma",
+          "count": 1
+        },
+        {
+          "bode": "Culpepper Exum",
+          "diego": "Culpepper Exum",
+          "count": 1
+        },
+        {
+          "bode": "Daniel G. Reid",
+          "diego": "Daniel G. Reid",
+          "count": 1
+        },
+        {
+          "bode": "Dave Garber",
+          "diego": "Dave Garber",
+          "count": 1
+        },
+        {
+          "bode": "David Sarnoff",
+          "diego": "David Sarnoff",
+          "count": 1
+        },
+        {
+          "bode": "Dealers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Dealers and jobbers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Department of Agriculture",
+          "diego": "Department of Agriculture",
+          "count": 1
+        },
+        {
+          "bode": "Department of Commerce experts",
+          "diego": "Department of Commerce experts",
+          "count": 1
+        },
+        {
+          "bode": "Department of Defense",
+          "diego": "Department of Defense",
+          "count": 1
+        },
+        {
+          "bode": "Don Hungerford",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Dr. David Friday",
+          "diego": "David Friday",
+          "count": 1
+        },
+        {
+          "bode": "Dun & Bradstreet, Inc.",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "E. H. McCracken",
+          "diego": "E. H. McCracken",
+          "count": 1
+        },
+        {
+          "bode": "Edward C. Stone",
+          "diego": "Edward C. Stone",
+          "count": 1
+        },
+        {
+          "bode": "Edward Chambers",
+          "diego": "Edward Chambers",
+          "count": 1
+        },
+        {
+          "bode": "Elbert H. Gary",
+          "diego": "Elbert H. Gary",
+          "count": 1
+        },
+        {
+          "bode": "Electrical World",
+          "diego": "Electrical World",
+          "count": 1
+        },
+        {
+          "bode": "Esmeralda Sewerage and Improvement company",
+          "diego": "Esmeralda Sewerage and Improvement company",
+          "count": 1
+        },
+        {
+          "bode": "Experts",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "F. W. Dodge Company",
+          "diego": "F. W. Dodge Company",
+          "count": 1
+        },
+        {
+          "bode": "Federal Reserve Bank of Richmond",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Federal Reserve Board",
+          "diego": "Federal Reserve Board",
+          "count": 1
+        },
+        {
+          "bode": "Federal Sugar Refining Co.",
+          "diego": "Federal Sugar Refining Company",
+          "count": 1
+        },
+        {
+          "bode": "Federal government",
+          "diego": "United States chamber of commerce",
+          "count": 2
+        },
+        {
+          "bode": "Fieldner of the Bureau of Mines",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Firestone Tire & Rubber Co.",
+          "diego": "Firestone Tire & Rubber Co.",
+          "count": 1
+        },
+        {
+          "bode": "Ford",
+          "diego": "Ford",
+          "count": 1
+        },
+        {
+          "bode": "Ford",
+          "diego": "Henry Ford",
+          "count": 1
+        },
+        {
+          "bode": "Ford officials",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Frances I. du Pont Co.",
+          "diego": "Frances I. du Pont Co.",
+          "count": 1
+        },
+        {
+          "bode": "Frank Greene",
+          "diego": "The Nation's Business",
+          "count": 1
+        },
+        {
+          "bode": "Frederick K. Rupprecht",
+          "diego": "Frederick K. Rupprecht",
+          "count": 1
+        },
+        {
+          "bode": "G. W. F. Swartzell",
+          "diego": "G. W. F. Swartzell",
+          "count": 1
+        },
+        {
+          "bode": "Gabriel S. Hauge",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "General Charlton",
+          "diego": "General Charlton",
+          "count": 1
+        },
+        {
+          "bode": "George B. Atkinson",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "George Dickson",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "George E. Roberts",
+          "diego": "E. Roberts",
+          "count": 1
+        },
+        {
+          "bode": "George Humphrey",
+          "diego": "George Humphrey",
+          "count": 1
+        },
+        {
+          "bode": "George M. Slocum",
+          "diego": "George M. Slocum",
+          "count": 1
+        },
+        {
+          "bode": "George O. Walson",
+          "diego": "George O. Walson",
+          "count": 1
+        },
+        {
+          "bode": "George Weems Williams",
+          "diego": "George Weems Williams",
+          "count": 1
+        },
+        {
+          "bode": "Great Britain",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Great Lakes regional advisory board",
+          "diego": "Great Lakes regional advisory board",
+          "count": 2
+        },
+        {
+          "bode": "Guaranty Survey",
+          "diego": "Guaranty Trust Company, of New York",
+          "count": 1
+        },
+        {
+          "bode": "H. C. Harris",
+          "diego": "H. C. Harris",
+          "count": 1
+        },
+        {
+          "bode": "H. G. Keeney",
+          "diego": "H. G. Keeney",
+          "count": 1
+        },
+        {
+          "bode": "H. Y. Tillman",
+          "diego": "H. Y. Tillman",
+          "count": 1
+        },
+        {
+          "bode": "Harold B. Wess",
+          "diego": "Harold B. Wess",
+          "count": 1
+        },
+        {
+          "bode": "Harold P. Pierce",
+          "diego": "Harold P. Pierce",
+          "count": 1
+        },
+        {
+          "bode": "Harriman",
+          "diego": "Harriman",
+          "count": 1
+        },
+        {
+          "bode": "Harry Hopkins",
+          "diego": "Harry Hopkins",
+          "count": 1
+        },
+        {
+          "bode": "Harvie Jordan",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Hathaway Watson, jr.",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Henry Cathcart",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "Henry Clews",
+          "diego": "Henry Clews",
+          "count": 1
+        },
+        {
+          "bode": "Henry Clews",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "Hightower",
+          "diego": "President Hightower",
+          "count": 1
+        },
+        {
+          "bode": "Industrial leaders",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Internal revenue bureau",
+          "diego": "Internal revenue bureau",
+          "count": 1
+        },
+        {
+          "bode": "Iron Age",
+          "diego": "Iron Age",
+          "count": 1
+        },
+        {
+          "bode": "J. H. Hanna",
+          "diego": "The Capitol Traction Company",
+          "count": 1
+        },
+        {
+          "bode": "J. W. Van Cleave",
+          "diego": "J. W. Van Cleave",
+          "count": 1
+        },
+        {
+          "bode": "James A. Patten",
+          "diego": "James A. Patten",
+          "count": 2
+        },
+        {
+          "bode": "James A. Patten",
+          "diego": "Patten",
+          "count": 1
+        },
+        {
+          "bode": "Japan",
+          "diego": "Agriculture Department",
+          "count": 1
+        },
+        {
+          "bode": "John A. McKeag",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "John Henry Small",
+          "diego": "John Henry Small",
+          "count": 1
+        },
+        {
+          "bode": "John W. Snyder",
+          "diego": "John W. Snyder",
+          "count": 1
+        },
+        {
+          "bode": "Joseph W. Frazer",
+          "diego": "Joseph W. Frazer",
+          "count": 1
+        },
+        {
+          "bode": "Joshua Evans",
+          "diego": "Joshua Evans",
+          "count": 1
+        },
+        {
+          "bode": "Julius Arnold",
+          "diego": "Julius Arnold",
+          "count": 1
+        },
+        {
+          "bode": "Julius Forstmann",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Julius H. Barnes",
+          "diego": "Julius H. Barnes",
+          "count": 1
+        },
+        {
+          "bode": "K. Howard",
+          "diego": "K. Howard",
+          "count": 1
+        },
+        {
+          "bode": "Kansas City Journal",
+          "diego": "Kansas City Journal",
+          "count": 1
+        },
+        {
+          "bode": "Kansas bankers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Karl R. Bopp",
+          "diego": "Karl R. Bopp",
+          "count": 1
+        },
+        {
+          "bode": "LPA",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "Leading cotton manufacturers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Leadirg exchange men",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Leo Herr",
+          "diego": "Leo Herr",
+          "count": 1
+        },
+        {
+          "bode": "Leslie D. Fairchild",
+          "diego": "Leslie D. Fairchild",
+          "count": 1
+        },
+        {
+          "bode": "Lewis L. Clarke",
+          "diego": "Lewis L. Clarke",
+          "count": 1
+        },
+        {
+          "bode": "Max Muller",
+          "diego": "Max Muller",
+          "count": 2
+        },
+        {
+          "bode": "Merchants in Christmas interviews",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Mesaba Range operators",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Milton Reynolds",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Moore and Hunt",
+          "diego": "Moore and Hunt",
+          "count": 1
+        },
+        {
+          "bode": "Morarji Desai",
+          "diego": "Morarji Desai",
+          "count": 1
+        },
+        {
+          "bode": "Most businessmen",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Motor car dealers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Mr Kennedy",
+          "diego": "Mr Kennedy",
+          "count": 1
+        },
+        {
+          "bode": "Mr Morgan",
+          "diego": "Mr. Morgan",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Alexander",
+          "diego": "James S. Alexander",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Babson",
+          "diego": "Roger W. Babson",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Barr",
+          "diego": "Thomas D. Barr",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Boggs",
+          "diego": "Mr. Boggs",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Calhoun",
+          "diego": "W. J. Calhoun",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Daniel",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Mr. De La Roza",
+          "diego": "Mr. De La Roza",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Field",
+          "diego": "Marshall Field",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Gary",
+          "diego": "Elbert H. Gary",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Harrold",
+          "diego": "Thomas Harrold",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Houston",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Johnston",
+          "diego": "Mr. Johnston",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Keathley",
+          "diego": "Mr. Keathley",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Newlands",
+          "diego": "Mr. Newlands",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Nourse",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Poole",
+          "diego": "Mr. Poole",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Powles",
+          "diego": "Mr. Powles",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Raskob",
+          "diego": "Mr. Raskob",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Ridgway",
+          "diego": "J. R. Ridgway",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Sarbu",
+          "diego": "Mr. Sarbu",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Schultz",
+          "diego": "Mr. Schultz",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Smith",
+          "diego": "Mr Smith",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Smuck",
+          "diego": "Mr. Smuck",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Talbott",
+          "diego": "Philip M. Talbott",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Warner",
+          "diego": "Mr. Warner",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Waynor",
+          "diego": "Mr. Waynor",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Weir",
+          "diego": "Ernest T. Weir",
+          "count": 1
+        },
+        {
+          "bode": "Mr. White",
+          "diego": "Horace White",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Wise",
+          "diego": "Emil Wise",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Wu",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Mr. Zimmermann",
+          "diego": "John E. Zimmermann",
+          "count": 1
+        },
+        {
+          "bode": "Officials",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Opinion abroad",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Other reports",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Patrick H. Joyce",
+          "diego": "Patrick H. Joyce",
+          "count": 1
+        },
+        {
+          "bode": "Petroleum Industry War Council committee on petroleum economics",
+          "diego": "The Petroleum Industry War Council",
+          "count": 1
+        },
+        {
+          "bode": "Philadelphia Press",
+          "diego": "Philadelphia Press",
+          "count": 1
+        },
+        {
+          "bode": "Philip Elting",
+          "diego": "Philip Elting",
+          "count": 1
+        },
+        {
+          "bode": "Poor's Industry & Investment Surveys",
+          "diego": "Poor’s Industry and Investment Surveys",
+          "count": 1
+        },
+        {
+          "bode": "Potato shippers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "President Baldwin",
+          "diego": "President Baldwin",
+          "count": 1
+        },
+        {
+          "bode": "President Hill",
+          "diego": "President Hill of the American Tobacco Co.",
+          "count": 1
+        },
+        {
+          "bode": "President Roosevelt",
+          "diego": "President Roosevelt",
+          "count": 1
+        },
+        {
+          "bode": "Prof. David Friday",
+          "diego": "David Friday",
+          "count": 1
+        },
+        {
+          "bode": "Professor Irving Fisher",
+          "diego": "Professor Irving Fisher",
+          "count": 1
+        },
+        {
+          "bode": "Professor Joseph P. Harris",
+          "diego": "Professor Joseph P. Harris",
+          "count": 1
+        },
+        {
+          "bode": "Quincy Federal",
+          "diego": "Quincy Federal",
+          "count": 1
+        },
+        {
+          "bode": "R. G. Connelly",
+          "diego": "R. G. Connelly",
+          "count": 1
+        },
+        {
+          "bode": "R. G. Dun & Co.",
+          "diego": "R. G. Dun & Co.",
+          "count": 1
+        },
+        {
+          "bode": "R. G. Dun & Co.",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "R. G. Dun and Company",
+          "diego": "R. G. Dun",
+          "count": 1
+        },
+        {
+          "bode": "R. G. Dun's Monthly Review",
+          "diego": "R. G. Dun’s Monthly Review",
+          "count": 1
+        },
+        {
+          "bode": "R. H. Ballard",
+          "diego": "R. H. Ballard",
+          "count": 1
+        },
+        {
+          "bode": "Railroad men",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Railroad officials and employees",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Robert V. Fleming",
+          "diego": "Robert V. Fleming",
+          "count": 1
+        },
+        {
+          "bode": "Roger Babson",
+          "diego": "unclear",
+          "count": 2
+        },
+        {
+          "bode": "Roger W. Babson",
+          "diego": "Roger W. Babson",
+          "count": 3
+        },
+        {
+          "bode": "Roger W. Babson",
+          "diego": "unattributed",
+          "count": 3
+        },
+        {
+          "bode": "Roger W. Babson",
+          "diego": "unclear",
+          "count": 12
+        },
+        {
+          "bode": "Seattle Fur Ex change",
+          "diego": "Seattle Fur Exchange",
+          "count": 1
+        },
+        {
+          "bode": "Secretary Lamont",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Secretary Morgenthau",
+          "diego": "Secretary Morgenthau",
+          "count": 1
+        },
+        {
+          "bode": "Secretary Shute",
+          "diego": "Secretary Shute of the State Horticultural Society",
+          "count": 1
+        },
+        {
+          "bode": "Secretary Whiting",
+          "diego": "Secretary Whiting of the Department of Commerce",
+          "count": 1
+        },
+        {
+          "bode": "Secretary of Commerce Hopkins",
+          "diego": "Secretary Hopkins",
+          "count": 1
+        },
+        {
+          "bode": "Secretary of Commerce Roper",
+          "diego": "Secretary of Commerce Roper",
+          "count": 1
+        },
+        {
+          "bode": "Senator Byrd",
+          "diego": "Senator Byrd",
+          "count": 1
+        },
+        {
+          "bode": "Senator Harrison",
+          "diego": "Senator Harrison",
+          "count": 1
+        },
+        {
+          "bode": "Sir Arthur Balfour",
+          "diego": "Sir Arthur Balfour",
+          "count": 1
+        },
+        {
+          "bode": "Sir Eric Geddes",
+          "diego": "Sir Eric Geddes",
+          "count": 1
+        },
+        {
+          "bode": "Sol Wexler",
+          "diego": "Sol Wexler",
+          "count": 1
+        },
+        {
+          "bode": "Some copper producers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Some experts",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Speakers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Steel heads",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Steel makers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Stone",
+          "diego": "Chairman Stone of the Farm Board",
+          "count": 1
+        },
+        {
+          "bode": "Sylvester Weaver",
+          "diego": "Sylvester Weaver",
+          "count": 1
+        },
+        {
+          "bode": "The Agriculture Department",
+          "diego": "Agriculture Department",
+          "count": 1
+        },
+        {
+          "bode": "The Boise Statesman",
+          "diego": "The Boise Statesman",
+          "count": 1
+        },
+        {
+          "bode": "The Commerce Department",
+          "diego": "Commerce Department",
+          "count": 1
+        },
+        {
+          "bode": "The Government",
+          "diego": "The Government",
+          "count": 1
+        },
+        {
+          "bode": "The Iron Trade Review",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "The Journal",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "The National Bank of Commerce",
+          "diego": "National Bank of Commerce",
+          "count": 1
+        },
+        {
+          "bode": "The Oil Gas Journal",
+          "diego": "The Oil & Gas Journal",
+          "count": 1
+        },
+        {
+          "bode": "The Paige-Detroit Motor Car Company",
+          "diego": "The Paige-Detroit Motor Car Company",
+          "count": 1
+        },
+        {
+          "bode": "The President",
+          "diego": "President Hoover",
+          "count": 1
+        },
+        {
+          "bode": "The Spectator",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "The Treasury",
+          "diego": "The Treasury",
+          "count": 1
+        },
+        {
+          "bode": "The best authorities",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "The commercial reporting agencies",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "The commissioners",
+          "diego": "the commissioners",
+          "count": 1
+        },
+        {
+          "bode": "The dude ranches",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "The head of a magazine to the steel industry",
+          "diego": "John H. Van Deventer",
+          "count": 1
+        },
+        {
+          "bode": "The leather trust",
+          "diego": "the leather trust",
+          "count": 1
+        },
+        {
+          "bode": "The officials of this company",
+          "diego": "The L. T. Frisbie Co.",
+          "count": 1
+        },
+        {
+          "bode": "The oil men",
+          "diego": "the Petroleum Council",
+          "count": 1
+        },
+        {
+          "bode": "Topeka motor car dealers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Trade authorities",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "U. S. Bureau of Agricultural Economics",
+          "diego": "U. S. Bureau of Agricultural Economics",
+          "count": 1
+        },
+        {
+          "bode": "U. S. Department of Agriculture",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "United States Bureau of Agriculture Economics",
+          "diego": "United States Bureau of Agricultural Economics",
+          "count": 1
+        },
+        {
+          "bode": "W. G. McAdoo",
+          "diego": "W. G. McAdoo",
+          "count": 1
+        },
+        {
+          "bode": "W. L. Gorgas",
+          "diego": "W. L. Gorgas",
+          "count": 1
+        },
+        {
+          "bode": "W. S. Blakeney",
+          "diego": "W. S. Blakeney",
+          "count": 1
+        },
+        {
+          "bode": "W. V. O'oCnnor",
+          "diego": "secretary of the First Savings bank",
+          "count": 1
+        },
+        {
+          "bode": "Wail Street",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "Washington bankers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "William Butterworth",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "William F. Schnitzler",
+          "diego": "William F. Schnitzler",
+          "count": 1
+        },
+        {
+          "bode": "William Jones",
+          "diego": "William Jones",
+          "count": 1
+        },
+        {
+          "bode": "Wm. Green",
+          "diego": "Wm. Green",
+          "count": 1
+        },
+        {
+          "bode": "World's Work",
+          "diego": "The World's Work",
+          "count": 1
+        },
+        {
+          "bode": "a New York banking firm",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "a collector for a farm supply firm",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "a committee of the Baltimore Association of Commerce",
+          "diego": "Baltimore Association of Commerce",
+          "count": 1
+        },
+        {
+          "bode": "a manufacturer of motortrucks",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "bankers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "banking circles",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "business leaders",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "clothiers here",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "consumers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "consumers surveyed by the Federal Reserve Board",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "economic experts",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "experts in the mercantile agencies",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "farmers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "field agents for a Baltimore banking house",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "government officials",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "local trad ers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "lor< DAbemon",
+          "diego": "Lord D’Abernon",
+          "count": 1
+        },
+        {
+          "bode": "many",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "many growers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "more than one broker",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "most men in tht government",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "most of the banks",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "officials of the company",
+          "diego": "Phoenix Hosiery Co.",
+          "count": 1
+        },
+        {
+          "bode": "president of the Relchsbank",
+          "diego": "Rudolph Havenstein",
+          "count": 1
+        },
+        {
+          "bode": "recent reports",
+          "diego": "unattributed",
+          "count": 1
+        },
+        {
+          "bode": "several of the wise ones on the street",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "some institutions",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "some leading authorities",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "steel manufacturers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "steel manufacturers at the meeting of the American Iron and Steel Institute",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "th business Weekly",
+          "diego": "the business Weekly",
+          "count": 1
+        },
+        {
+          "bode": "the Auditor",
+          "diego": "the Auditor",
+          "count": 1
+        },
+        {
+          "bode": "the Buick Company",
+          "diego": "Buick Company",
+          "count": 1
+        },
+        {
+          "bode": "the Commission ers",
+          "diego": "the Commissioners",
+          "count": 1
+        },
+        {
+          "bode": "the Commonwealth treasurer",
+          "diego": "Commonwealth treasurer",
+          "count": 1
+        },
+        {
+          "bode": "the Inventor",
+          "diego": "Thomas A. Edison",
+          "count": 1
+        },
+        {
+          "bode": "the Minister",
+          "diego": "Dr. Schiffer",
+          "count": 1
+        },
+        {
+          "bode": "the President’s economic advisers",
+          "diego": "the President’s economic advisers",
+          "count": 1
+        },
+        {
+          "bode": "the Richmond bank",
+          "diego": "Federal Reserve Bank of Richmond",
+          "count": 1
+        },
+        {
+          "bode": "the Street",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "the committee",
+          "diego": "the New York committee",
+          "count": 1
+        },
+        {
+          "bode": "the committee",
+          "diego": "the committee",
+          "count": 1
+        },
+        {
+          "bode": "the committee on municipal affairs",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "the consensus",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "the dealers",
+          "diego": "R. G. Dun & Co.",
+          "count": 1
+        },
+        {
+          "bode": "the experts",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "the general opinion",
+          "diego": "unclear",
+          "count": 2
+        },
+        {
+          "bode": "the institute",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "the mill men",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "the seers",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "the stock market",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "the trade",
+          "diego": "unclear",
+          "count": 2
+        },
+        {
+          "bode": "trade reports",
+          "diego": "unclear",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "A. Harris",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "A. L. Tisch",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Alaska Steamship Company",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Babson",
+          "count": 2
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Charles F. Willis",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Colorado Springs Telegraph",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Commerce Department’s Office of Business Economics",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "David Lawrence",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Edwin S. Cunningham",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Federal Reserve Bank",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Federal Reserve Board",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Fitch Publishing Co.",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Frank C. Menke",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "G. J. Miller",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Governor Wright",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Grimes",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Harold Ickes",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Harris Winthrop & Co.",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Harry Hopkins",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Henry Clews",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Holland",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Hornblower & Weeks",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "I. A. Fleming",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Iron Age",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "J. A. Anderson",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "James J. Davis",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Joseph Kraft",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Julia Maines",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Kansas City Federal Reserve Bank",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "MacDonald Witten",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Merryle Stanley Rukeyser",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Michigan City News",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Minneapolis Journal",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Ogden Armour",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Old National Bank of Spokane",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Packard Motor Car Company",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "President Roosevelt",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "R. G. Dun & Co.",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Roger W. Babson",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Samuel Benner",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Senators Dirksen and Byrd",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Standard Statistics Co.",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Steel",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "The Spectator",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "The Treasury",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "Wall Street Journal",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "the county auditor",
+          "count": 1
+        },
+        {
+          "bode": "unattributed",
+          "diego": "unattributed",
+          "count": 179
+        },
+        {
+          "bode": "unattributed",
+          "diego": "unclear",
+          "count": 96
+        },
+        {
+          "bode": "unclear",
+          "diego": "Frank Beyschlag",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "High administration officials",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "Krakauer, Zork & Moye",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "Milton L. Elsberg",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "Mr. Carnegie",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "Nash",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "Paul Johnson",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "R. B. Bennett",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "Rudolph Speth",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "The United Business Service",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "Walter O'Hara",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "president of the American Bankers’ Association",
+          "count": 1
+        },
+        {
+          "bode": "unclear",
+          "diego": "unattributed",
+          "count": 4
+        },
+        {
+          "bode": "unclear",
+          "diego": "unclear",
+          "count": 36
+        },
+        {
+          "bode": "various interested persons",
+          "diego": "unclear",
+          "count": 1
+        }
+      ],
+      "case_whitespace_agreed": 339,
+      "case_whitespace_agreement": 0.48428571428571426,
+      "normalization_note": "Diagnostic only: Unicode whitespace folding and casefold; no semantic matching or label replacement."
+    }
+  ],
+  "local_ocr_pages": 1,
+  "local_ocr_claims": 1,
+  "missing_ocr_pages": 951,
+  "split": {
+    "created_date": "2026-11-24",
+    "timing": "after human-label comparison, before model experiments",
+    "rule": "Sort source pages by SHA256(seed + NUL + page_id); first floor(20% of pages) development, remainder evaluation",
+    "seed": 20261124,
+    "development_pages": 190,
+    "evaluation_pages": 762,
+    "development_claims": 200,
+    "evaluation_claims": 800
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20261124,
+    "unit": "whole source page",
+    "interval": "95% percentile, linearly interpolated",
+    "frame": "all paired source pages; conditional field eligibility recomputed within each resample",
+    "scope": "approximate uncertainty for paired sampled candidates; no finite-population correction"
+  },
+  "input_hashes": {
+    "sample": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/loc/review1000_20261113/sample_manifest.jsonl",
+      "sha256": "95163b893c578c3c78beeb1e780cb13d3f3b8bea26365d1a40650f0c644bbadd"
+    },
+    "sampling": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/loc/review1000_20261113/sampling.json",
+      "sha256": "007e72f5d40ba50fabed0055c453e2f08c6279872d72a63b61edea2d1c85c0ca"
+    },
+    "confirmation": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/loc/review1000_20261113/review_status_confirmation_20261124.json",
+      "sha256": "ad0aa18335407f8b0ffc738457e118fb38ad7e3e42ee7fbd1ec9dcfe2a4dd9df"
+    },
+    "bode": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/loc/review1000_20261113/reviews/bode_20261117/responses.jsonl",
+      "sha256": "1e54e9d1b7e8517c75680683f3112c1de52decb205719fbb781e417c2227eb72"
+    },
+    "diego": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/loc/review1000_20261113/reviews/diego_draft_20261124/responses.jsonl",
+      "sha256": "f50ef4d7ada6e0cbfe726aba20fde150ec1dd8e4658390270fcdd0414286570b"
+    },
+    "monthly_claims": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/claims/claims_monthly.jsonl",
+      "sha256": "3f2446c78f8bbf9c171661a71e48c0665a4ef6028eddadc3ff7cbc89116d0646"
+    },
+    "bode_report": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/loc/review1000_20261113/reviews/bode_20261117/import_report.json",
+      "sha256": "b732e79068b2bcaabc82bfbe710ec28fc7a94e971b0e37bad0b816ccc7dee387"
+    },
+    "bode_workbook": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/validation/loc_review/received/bode_20261117/LOC_review_Bode_1000_completed.xlsx",
+      "sha256": "5539f387d09ce9affdee810194a505c09dfb3b0b15a03d3fdcbe1e4b27fb268e"
+    },
+    "diego_report": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/scored/loc/review1000_20261113/reviews/diego_draft_20261124/import_report.json",
+      "sha256": "8e0e496e8f6568eaab5dc52ed0953ecbc185d77bf4d9cbbb28e2158ba4271072"
+    },
+    "diego_workbook": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/validation/loc_review/received/diego_draft_20261124/LOC_review_all_1000_draft_2026-11-17.xlsx",
+      "sha256": "e9df932c338b944a823797c6db0f1632c97a8d79d4dc0ed602d1c5b1b5712351"
+    },
+    "available_ocr_shard": {
+      "path": "/Users/bodebosell/Documents/GitHub/Bode_Econ/data/loc/partial/pages_monthly.shard1of153.jsonl",
+      "sha256": "306507235d28e817330daa441e980a1c5812ad0275356ee9bfd8cc4d7218e926"
+    }
+  },
+  "code_sha256": "b71c99d3b4c8244bbd93128e3e25b93658bb756f216608db7a8259c27c486e8e",
+  "limitations": [
+    "Agreement is not adjudicated correctness; no automatic resolution or majority vote.",
+    "Original response review_stage values are historical; confirmation determines effective definitive status.",
+    "User identifies the two intended independent reviewers; workbooks and receipt alone do not audit blinding or source inspection.",
+    "Interpretation metrics condition on both reviewers saying yes; excluded cases are explicitly listed.",
+    "Free-text equality is strict; case/whitespace folding is diagnostic, not semantic agreement.",
+    "Recall/recovery cannot be estimated from extractor-selected candidate claims.",
+    "Missing local source OCR must be obtained before full-sample source-grounded model tests.",
+    "No model experiments or ProQuest analyses were run."
+  ],
+  "output_hashes": {
+    "compiled_reviews.jsonl": "11fd14c077589ae64eec59619abe3d76b41713fea0137b92cbd9aea987d11362",
+    "compiled_reviews.csv": "c1acf2df24ca8e4b6c8d41a28f4e20b48ab5861bcae173e337333ba7f40cbfea",
+    "adjudication_queue.jsonl": "710e0bdc63896604c41028984e77cee1adef34a3141480824e27710af151644e",
+    "adjudication_queue.csv": "75ecf6224dcc9dfbc6c0850c73de586980a04bec96a2bb23df5910f89703122e",
+    "source_coverage.csv": "24c59639dede6017903b198225570b3b0363b03417e0d478737cedcf26e4d2ed",
+    "shared_labels_not_gold.jsonl": "8dc7ff565656089fa460d9650f64f3dc0d713ca069072086dfd023271d087c1e",
+    "model_inputs.jsonl": "b2200f5f81466b4a0ba6b59162644bd72b9686e4ba9945528d2a9550ae6afe51",
+    "model_inputs_development.jsonl": "1d6f3fcf4e80546e7bdaff1a2fd4cd31ce24251deb0012382292992034ae51a7",
+    "model_inputs_evaluation.jsonl": "50d43b5e7e1f20a13b14f744b3e75f5ea991c9a8638131ffdf88183e40abcd26",
+    "split_manifest.csv": "51d8466869cec4bb211c2c42e75b3ca8346c4b70189d538f3c0f3579c8d8ebb9"
+  }
+}

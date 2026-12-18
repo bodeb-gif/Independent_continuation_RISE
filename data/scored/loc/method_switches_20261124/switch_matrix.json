@@ -1,0 +1,423 @@
+{
+  "date": "2026-11-24",
+  "status": "implemented preparation/result/local-baseline switches; no provider executions",
+  "configurations": [
+    {
+      "configuration_id": "sol_6_1__core_1_pass",
+      "role": "primary",
+      "model_key": "sol_6_1",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "sol_6_1__core_2_pass",
+      "role": "primary",
+      "model_key": "sol_6_1",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 2,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "opus_5_5__core_1_pass",
+      "role": "primary",
+      "model_key": "opus_5_5",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "opus_5_5__core_2_pass",
+      "role": "primary",
+      "model_key": "opus_5_5",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 2,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "deepseek_4_1_flash__core_1_pass",
+      "role": "primary",
+      "model_key": "deepseek_4_1_flash",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "deepseek_4_1_flash__core_2_pass",
+      "role": "primary",
+      "model_key": "deepseek_4_1_flash",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 2,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "qwen_3_5_4b__core_1_pass",
+      "role": "primary",
+      "model_key": "qwen_3_5_4b",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "qwen_3_5_4b__core_2_pass",
+      "role": "primary",
+      "model_key": "qwen_3_5_4b",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 2,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__core_1_pass",
+      "role": "primary",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__core_2_pass",
+      "role": "primary",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 2,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      }
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__window",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "window",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      },
+      "extra_input_requirements": null,
+      "second_model": null,
+      "ensemble_models": null
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__evidence",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "field_spans",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "flag",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      },
+      "extra_input_requirements": null,
+      "second_model": null,
+      "ensemble_models": null
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__article",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "article",
+        "evidence": "field_spans",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "flag",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      },
+      "extra_input_requirements": "article span manifest",
+      "second_model": null,
+      "ensemble_models": null
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__decomposed",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "decomposed",
+        "passes": 2,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      },
+      "extra_input_requirements": null,
+      "second_model": null,
+      "ensemble_models": null
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__few_shot",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 3,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      },
+      "extra_input_requirements": "matched adjudicated development references",
+      "second_model": null,
+      "ensemble_models": null
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__cascade",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 2,
+        "review": "verify",
+        "routing": "flagged",
+        "guard": "flag",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      },
+      "extra_input_requirements": null,
+      "second_model": "sol_6_1",
+      "ensemble_models": null
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__scan",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "field_spans",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "flag",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": true,
+        "ensemble": "off"
+      },
+      "extra_input_requirements": "page-bound image manifest",
+      "second_model": null,
+      "ensemble_models": null
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__ensemble",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "minimal",
+        "labeling": "joint",
+        "passes": 3,
+        "review": "verify",
+        "routing": "always",
+        "guard": "off",
+        "abstain": "off",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "three_mixed"
+      },
+      "extra_input_requirements": null,
+      "second_model": null,
+      "ensemble_models": [
+        "sol_6_1",
+        "deepseek_4_1_flash",
+        "qwen_3_5_9b"
+      ]
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__selective",
+      "role": "development",
+      "model_key": "qwen_3_5_9b",
+      "switches": {
+        "context": "full",
+        "evidence": "field_spans",
+        "labeling": "joint",
+        "passes": 1,
+        "review": "verify",
+        "routing": "always",
+        "guard": "flag",
+        "abstain": "flagged",
+        "few_shot": 0,
+        "window_radius": 1200,
+        "locator_failure": "full",
+        "scan_assisted": false,
+        "ensemble": "off"
+      },
+      "extra_input_requirements": null,
+      "second_model": null,
+      "ensemble_models": null
+    }
+  ],
+  "local_baselines": [
+    "regex",
+    "majority",
+    "tfidf"
+  ],
+  "native_compute_control": "Remains a provider-adapter profile to calibrate and freeze, not an executed cost-matched comparison."
+}

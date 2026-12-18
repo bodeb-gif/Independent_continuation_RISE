@@ -1,0 +1,15 @@
+Check the supplied draft against the same candidate and source used in pass one.
+The draft is a proposed model answer, not authority. It may be correct; retain
+supported labels and change only those the source/rubric warrants changing.
+
+Check future versus present/past meaning, actual economic target, committed
+prediction versus hypothetical or event announcement, advertising, complete
+quote support, article-specific attribution, geographic evidence, time wording,
+topic and direction. A correct general label does not establish source support.
+Missing context is a reason for uncertainty, not an invitation to invent facts.
+
+Return the final complete object under the same schema, with source evidence
+and a brief ambiguity_note where necessary. Do not merely describe suggested
+changes, assume more changes mean a better review, or claim independent reading
+of an answer you have seen. Do not search for extra forecasts: this condition
+verifies the supplied candidate only.

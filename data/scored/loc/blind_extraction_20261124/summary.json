@@ -1,0 +1,389 @@
+{
+  "source_path": "data/loc/partial/pages_monthly.shard1of153.jsonl",
+  "source_sha256": "306507235d28e817330daa441e980a1c5812ad0275356ee9bfd8cc4d7218e926",
+  "population": "Available LOC monthly OCR shard and six-page exploratory model pilot",
+  "selected_llm_page_ids": [
+    "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+    "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+    "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml",
+    "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+    "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+    "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml"
+  ],
+  "regex_on_model_pilot_pages": {
+    "pages": 6,
+    "candidates": 19,
+    "zero_output_pages": 0
+  },
+  "runs": {
+    "regex": {
+      "frame_pages": 103,
+      "selected_pages": 103,
+      "page_outputs_sha256": "3e6d779881485f019304081248fc6cee74c52aa594f059938aaa48c99142f3a6",
+      "stages": {
+        "regex": {
+          "pages": 103,
+          "attempted_calls": 0,
+          "statuses": {
+            "ok": 103
+          },
+          "pages_with_zero_candidates": 11,
+          "pages_with_supported_candidates": 92,
+          "candidates": 373,
+          "source_statuses": {
+            "verbatim": 373
+          },
+          "decisions": {},
+          "prompt_tokens": 0,
+          "output_tokens": 0,
+          "elapsed_seconds": 0
+        }
+      },
+      "span_overlap_diagnostics": {},
+      "normalized_anchors_among_strictly_unlocated": {},
+      "failed_and_blocked_stages": []
+    },
+    "qwen_4b": {
+      "frame_pages": 103,
+      "selected_pages": 6,
+      "page_outputs_sha256": "167851b0ce132a9f564a3833664c30f57bcf7052331eae47a5541f55c3b4d913",
+      "stages": {
+        "one_pass": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 6
+          },
+          "pages_with_zero_candidates": 0,
+          "pages_with_supported_candidates": 3,
+          "candidates": 27,
+          "source_statuses": {
+            "unlocated": 17,
+            "whitespace_variant": 10
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "markdown_json_fence": 6
+          },
+          "prompt_tokens": 43167,
+          "output_tokens": 3050,
+          "elapsed_seconds": 268.3616
+        },
+        "verify": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 6
+          },
+          "pages_with_zero_candidates": 1,
+          "pages_with_supported_candidates": 2,
+          "candidates": 14,
+          "source_statuses": {
+            "unlocated": 11,
+            "whitespace_variant": 3
+          },
+          "decisions": {
+            "keep": 14,
+            "reject": 13
+          },
+          "output_envelopes": {
+            "plain": 6
+          },
+          "prompt_tokens": 46811,
+          "output_tokens": 607,
+          "elapsed_seconds": 38.799699999999994
+        },
+        "independent": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 6
+          },
+          "pages_with_zero_candidates": 1,
+          "pages_with_supported_candidates": 4,
+          "candidates": 23,
+          "source_statuses": {
+            "unlocated": 18,
+            "whitespace_variant": 5
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "markdown_json_fence": 5,
+            "plain": 1
+          },
+          "prompt_tokens": 43167,
+          "output_tokens": 2197,
+          "elapsed_seconds": 75.46360000000001
+        },
+        "recover": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 5,
+            "invalid_output": 1
+          },
+          "pages_with_zero_candidates": 5,
+          "pages_with_supported_candidates": 0,
+          "candidates": 0,
+          "source_statuses": {},
+          "decisions": {},
+          "output_envelopes": {
+            "markdown_json_fence": 6
+          },
+          "prompt_tokens": 46361,
+          "output_tokens": 740,
+          "elapsed_seconds": 45.773399999999995
+        },
+        "verify_recovery": {
+          "pages": 6,
+          "attempted_calls": 5,
+          "statuses": {
+            "ok": 5,
+            "blocked_by_parent": 1
+          },
+          "pages_with_zero_candidates": 0,
+          "pages_with_supported_candidates": 2,
+          "candidates": 14,
+          "source_statuses": {
+            "unlocated": 11,
+            "whitespace_variant": 3
+          },
+          "decisions": {
+            "keep": 14
+          },
+          "output_envelopes": {
+            "plain": 5
+          },
+          "prompt_tokens": 34426,
+          "output_tokens": 324,
+          "elapsed_seconds": 21.6474
+        }
+      },
+      "span_overlap_diagnostics": {
+        "independent_strict_anchor_no_first_pass_overlap": 2,
+        "recover_strict_anchor_no_first_pass_overlap": 0
+      },
+      "normalized_anchors_among_strictly_unlocated": {
+        "one_pass": {
+          "unique": 5,
+          "unlocated": 12
+        },
+        "verify": {
+          "unique": 4,
+          "unlocated": 7
+        },
+        "verify_recovery": {
+          "unique": 4,
+          "unlocated": 7
+        },
+        "independent": {
+          "unique": 12,
+          "unlocated": 6
+        }
+      },
+      "failed_and_blocked_stages": [
+        {
+          "page_id": "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+          "stage": "recover",
+          "status": "invalid_output",
+          "error": "unexpected claim fields"
+        },
+        {
+          "page_id": "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+          "stage": "verify_recovery",
+          "status": "blocked_by_parent"
+        }
+      ]
+    },
+    "qwen_9b": {
+      "frame_pages": 103,
+      "selected_pages": 6,
+      "page_outputs_sha256": "8b29a02e8e7a5a4dc0ee90358c2ae8b662f5f29f2cb4ac9a2f4936b9bbc9161c",
+      "stages": {
+        "one_pass": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 6
+          },
+          "pages_with_zero_candidates": 2,
+          "pages_with_supported_candidates": 3,
+          "candidates": 29,
+          "source_statuses": {
+            "unlocated": 22,
+            "whitespace_variant": 7
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "plain": 6
+          },
+          "prompt_tokens": 43167,
+          "output_tokens": 3855,
+          "elapsed_seconds": 612.4878
+        },
+        "verify": {
+          "pages": 6,
+          "attempted_calls": 4,
+          "statuses": {
+            "no_candidates_to_verify": 2,
+            "ok": 4
+          },
+          "pages_with_zero_candidates": 4,
+          "pages_with_supported_candidates": 2,
+          "candidates": 19,
+          "source_statuses": {
+            "unlocated": 13,
+            "whitespace_variant": 6
+          },
+          "decisions": {
+            "keep": 19,
+            "reject": 10
+          },
+          "output_envelopes": {
+            "plain": 4
+          },
+          "prompt_tokens": 37197,
+          "output_tokens": 636,
+          "elapsed_seconds": 81.7152
+        },
+        "independent": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 4,
+            "incomplete_generation": 1,
+            "invalid_output": 1
+          },
+          "pages_with_zero_candidates": 1,
+          "pages_with_supported_candidates": 3,
+          "candidates": 47,
+          "source_statuses": {
+            "unlocated": 35,
+            "whitespace_variant": 12
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "plain": 5
+          },
+          "prompt_tokens": 43167,
+          "output_tokens": 7337,
+          "elapsed_seconds": 539.0231
+        },
+        "recover": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 4,
+            "invalid_output": 2
+          },
+          "pages_with_zero_candidates": 3,
+          "pages_with_supported_candidates": 1,
+          "candidates": 16,
+          "source_statuses": {
+            "unlocated": 12,
+            "whitespace_variant": 4
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "plain": 6
+          },
+          "prompt_tokens": 46945,
+          "output_tokens": 3436,
+          "elapsed_seconds": 294.9953
+        },
+        "verify_recovery": {
+          "pages": 6,
+          "attempted_calls": 3,
+          "statuses": {
+            "no_candidates_to_verify": 1,
+            "ok": 3,
+            "blocked_by_parent": 2
+          },
+          "pages_with_zero_candidates": 2,
+          "pages_with_supported_candidates": 2,
+          "candidates": 27,
+          "source_statuses": {
+            "unlocated": 20,
+            "whitespace_variant": 7
+          },
+          "decisions": {
+            "keep": 27,
+            "reject": 6
+          },
+          "output_envelopes": {
+            "plain": 3
+          },
+          "prompt_tokens": 29799,
+          "output_tokens": 704,
+          "elapsed_seconds": 80.3965
+        }
+      },
+      "span_overlap_diagnostics": {
+        "independent_strict_anchor_no_first_pass_overlap": 11,
+        "recover_strict_anchor_no_first_pass_overlap": 4
+      },
+      "normalized_anchors_among_strictly_unlocated": {
+        "one_pass": {
+          "unlocated": 12,
+          "unique": 10
+        },
+        "verify": {
+          "unlocated": 8,
+          "unique": 5
+        },
+        "independent": {
+          "unique": 23,
+          "unlocated": 12
+        },
+        "verify_recovery": {
+          "unlocated": 8,
+          "unique": 12
+        },
+        "recover": {
+          "unique": 8,
+          "unlocated": 4
+        }
+      },
+      "failed_and_blocked_stages": [
+        {
+          "page_id": "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+          "stage": "independent",
+          "status": "incomplete_generation"
+        },
+        {
+          "page_id": "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+          "stage": "recover",
+          "status": "invalid_output",
+          "error": "unexpected claim fields"
+        },
+        {
+          "page_id": "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+          "stage": "verify_recovery",
+          "status": "blocked_by_parent"
+        },
+        {
+          "page_id": "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+          "stage": "independent",
+          "status": "invalid_output",
+          "error": "Expecting ',' delimiter: line 20 column 209 (char 1605)"
+        },
+        {
+          "page_id": "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+          "stage": "recover",
+          "status": "invalid_output",
+          "error": "unexpected claim fields"
+        },
+        {
+          "page_id": "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+          "stage": "verify_recovery",
+          "status": "blocked_by_parent"
+        }
+      ]
+    }
+  },
+  "claims_path": "data/scored/loc/blind_extraction_20261124/claims.jsonl",
+  "claims_sha256": "db8cf12b12cc78fbfa9bdf166390a44c03b15bf7d73c6102d6b059267979f211",
+  "claim_rows": 589,
+  "normalization_rule": "Exploratory full-span lookup for strictly unlocated quotes using casefolded alphanumeric characters, requiring at least 12 characters. Raw quotes and strict source status are preserved.",
+  "interpretation": "Counts describe emitted candidates and mechanically located OCR spans. Accuracy and recall require independent human reference data."
+}

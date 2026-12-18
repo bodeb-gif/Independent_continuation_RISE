@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-24",
+  "source": "explicit user instruction in this conversation",
+  "user_statement": "no Diego's is definitive. Ok now compile them, compare them, so we can get ready for methods testing",
+  "reviewer_status": {
+    "Bode": "definitive",
+    "Diego": "definitive"
+  },
+  "workbook_sha256": {
+    "Bode": "5539f387d09ce9affdee810194a505c09dfb3b0b15a03d3fdcbe1e4b27fb268e",
+    "Diego": "e9df932c338b944a823797c6db0f1632c97a8d79d4dc0ed602d1c5b1b5712351"
+  },
+  "preservation": "Original filenames, workbook bytes, responses and historical import reports unchanged. This confirmation supersedes the filename-based draft inference."
+}

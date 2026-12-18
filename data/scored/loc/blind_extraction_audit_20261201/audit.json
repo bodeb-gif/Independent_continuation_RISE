@@ -1,0 +1,2163 @@
+{
+  "format_version": 1,
+  "source_path": "data/loc/partial/pages_monthly.shard1of153.jsonl",
+  "source_sha256": "306507235d28e817330daa441e980a1c5812ad0275356ee9bfd8cc4d7218e926",
+  "source_pages": 103,
+  "audit_code_sha256": {
+    "loc_blind_audit.py": "002f9523b192dc957ba7dbc25759a08e72212139927d36e8cfcffc406dddb310",
+    "loc_blind_extract.py": "6da5fe53f7f5f9d92c9f0319685004fbe6314bb53cd41a2c9bc4f1b695a03246"
+  },
+  "runs": {
+    "regex": {
+      "directory": "data/scored/loc/blind_extraction_20261124/regex",
+      "files_sha256": {
+        "manifest.json": "0bc49069f6036864ba4dd2f25dbbc0872b9052f4eb683f159edd3058846c35cf",
+        "page_frame.jsonl": "ed055e8804f9aae29ac66b36715894d27307a852c910c8bbba6f021fc789d223",
+        "page_outputs.jsonl": "3e6d779881485f019304081248fc6cee74c52aa594f059938aaa48c99142f3a6",
+        "run_code.py": "07ca00fd3f3716094f923c05ccc89f6fb4c16933956dc9440ad2e3d08ced76f8"
+      },
+      "selected_pages": 103,
+      "stage_totals": {
+        "regex": {
+          "pages": 103,
+          "attempted_calls": 0,
+          "statuses": {
+            "ok": 103
+          },
+          "pages_with_zero_candidates": 11,
+          "pages_with_supported_candidates": 92,
+          "candidates": 373,
+          "source_statuses": {
+            "verbatim": 373
+          },
+          "decisions": {},
+          "prompt_tokens": 0,
+          "output_tokens": 0,
+          "elapsed_seconds": 0
+        }
+      },
+      "paired_to_first_extraction": {},
+      "verifier_decision_by_original_anchor": {},
+      "strict_span_diagnostics": {},
+      "pages": {
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 8,
+              "quotes_with_unique_ocr_span": 8
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/ohi/batch_ohi_gann_ver01/data/sn83035565/00296027030/1918011001/0437.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/idhi/batch_idhi_jerusalem_ver01/data/sn89055082/0041421129A/1901042601/0019.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/deu/batch_deu_greenville_ver01/data/sn85042354/00383342958/1917022701/1174.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/scu/batch_scu_dragonfruit_ver01/data/sn87065702/00516991148/1921120101/0757.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_1stella_ver01/data/sn83045462/00280602863/1941052101/0071.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 7,
+              "quotes_with_unique_ocr_span": 7
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_nichols_ver02/data/sn84026749/00222254085/1924032601/0881.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 5,
+              "quotes_with_unique_ocr_span": 5
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_nichols_ver02/data/sn84026749/00222254139/1924092501/0027.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_huie_ver01/data/sn85038485/00340584028/1911100401/0562.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_flagg_ver01/data/sn85038485/00340583814/1908040801/0563.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_frontier_ver01/data/sn83045433/0023728883A/1915102401/0077.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_fields_ver02/data/sn83045462/0028065937A/1926020601/0618.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/ohi/batch_ohi_hagrid_ver01/data/sn85034418/00516993984/1923092001/0687.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_continental_ver02/data/sn83045433/00294558123/1914012101/0336.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/ohi/batch_ohi_kaffirlily_ver01/data/sn82007637/00340580369/1949040801/0149.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_perry_ver01/data/sn83045462/00280600374/1931032201/0438.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 19,
+              "quotes_with_unique_ocr_span": 19
+            }
+          }
+        },
+        "/service/ndnp/txdn/batch_txdn_crane_ver01/data/sn86089568/00517176710/1938082101/0553.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 7,
+              "quotes_with_unique_ocr_span": 7
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_jamaica_ver02/data/sn83030214/00175042155/1903062101/0403.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 8,
+              "quotes_with_unique_ocr_span": 8
+            }
+          }
+        },
+        "/service/ndnp/curiv/batch_curiv_quailbush_ver02/data/sn92070146/00414188758/1934010401/0907.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/nbu/batch_nbu_azureaster_ver01/data/sn99021999/00279551138/1916083101/0039.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/me/batch_me_jemptland_ver01/data/sn83016025/print/1902080201/0309.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 5,
+              "quotes_with_unique_ocr_span": 5
+            }
+          }
+        },
+        "/service/ndnp/mthi/batch_mthi_ivy_ver01/data/sn83004278/00340582081/1962041801/0246.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/okhi/batch_okhi_icecream_ver01/data/sn93050700/00295864771/1900012601/0304.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/in/batch_in_goldman_ver01/data/sn82015313/00383349151/1929022101/0066.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 6,
+              "quotes_with_unique_ocr_span": 6
+            }
+          }
+        },
+        "/service/ndnp/fu/batch_fu_cicerone_ver01/data/sn83016244/00271761296/1937062801/0605.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 5,
+              "quotes_with_unique_ocr_span": 5
+            }
+          }
+        },
+        "/service/ndnp/scu/batch_scu_grapes_ver02/data/sn82004649/00517016421/1921071401/0470.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_hawaiian_ver01/data/sn84026749/00294557684/1912032401/0826.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/njr/batch_njr_anthony_ver01/data/sn84020504/00332897159/1907110701/0441.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/txdn/batch_txdn_greenland_ver01/data/sn88084272/00294553447/1919111501/0810.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/ct/batch_ct_carpsurprise_ver01/data/sn85009852/00517174853/1953112401/0638.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/me/batch_me_damariscotta_ver02/data/sn78000873/00279524962/1913022001/0069.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_salome_ver01/data/sn83045462/00280607940/1959011401/1059.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/wa/batch_wa_junco_ver01/data/sn88085187/00200291682/1940071001/0583.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 5,
+              "quotes_with_unique_ocr_span": 5
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_chihuahua_ver02/data/sn84026749/00280764863/1922050801/0029.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/okhi/batch_okhi_foss_ver01/data/sn85042303/00200296771/1915043001/0922.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_1vuillard_ver01/data/sn83045462/00280604574/1945082901/0690.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/ncu/batch_ncu_iris_ver01/data/sn78002169/00279558923/1946101101/0525.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/scu/batch_scu_gnomiemoore_ver01/data/sn86063756/00294558834/1911050401/0087.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/gu/batch_gu_cthulhu_ver03/data/sn82015425/00529040374/1936031301/0495.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/mthi/batch_mthi_fox_ver01/data/sn85053327/00295860091/1902031501/0176.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_capra_ver01/data/sn83045462/00280608063/1960103101/1551.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_papa_ver02/data/sn84026749/100492027/1903112701/0443.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_morton_ver01/data/sn83045462/00280659940/1929092701/0606.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 5,
+              "quotes_with_unique_ocr_span": 5
+            }
+          }
+        },
+        "/service/ndnp/wa/batch_wa_hemlock_ver02/data/sn87093407/00211107509/1910112901/0679.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_bravo_ver03/data/sn84026749/100492234/1905092601/0590.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_irving_ver01/data/sn83045462/00280659770/1927072601/0590.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/uuml/batch_uuml_julich_ver01/data/sn85058396/print/1918062601/1113.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_keppard_ver01/data/sn83045462/00280659630/1928081501/0323.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/fu/batch_fu_lantana_ver01/data/sn98026438/00541310125/1948010201/0602.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 11,
+              "quotes_with_unique_ocr_span": 11
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_denmark_ver02/data/sn83030214/00175039612/1910012401/0517.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 8,
+              "quotes_with_unique_ocr_span": 8
+            }
+          }
+        },
+        "/service/ndnp/mimtptc/batch_mimtptc_gwinn_ver01/data/sn88063294/00340588642/1944011001/0634.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_iceland_ver02/data/sn83030214/00175041230/1905030901/0172.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 5,
+              "quotes_with_unique_ocr_span": 5
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_hurston_ver01/data/sn84020645/00517018089/1925080201/0503.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 11,
+              "quotes_with_unique_ocr_span": 11
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_erwitt_ver01/data/sn82016181/00529045566/1923043003/1053.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/az/batch_az_bentonite_ver02/data/sn89070012/00517019586/1932021901/0412.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/wvu/batch_wvu_jolie_ver02/data/sn85059663/00542868090/1925022101/0497.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/mdu/batch_mdu_jackinthepulpit_ver01/data/sn83016209/00383342223/1956011201/0019.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/mthi/batch_mthi_kelseya_ver02/data/sn84036008/00212476559/1903011301/0031.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295878903/1906020301/0026.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/scu/batch_scu_jicama_ver01/data/sn93067846/00516991379/1927010501/0275.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/fu/batch_fu_cedarkey_ver01/data/sn87062268/00271762161/1921021201/0369.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 6,
+              "quotes_with_unique_ocr_span": 6
+            }
+          }
+        },
+        "/service/ndnp/nbu/batch_nbu_jackinthepulpit_ver01/data/2017270205/00279527847/1900062801/0079.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 7,
+              "quotes_with_unique_ocr_span": 7
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_genoveva_ver01/data/sn83045462/00280607320/1954101801/0586.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/nn/batch_nn_ehrlich_ver02/data/sn83030272/00206539963/1913080301/0708.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 24,
+              "quotes_with_unique_ocr_span": 24
+            }
+          }
+        },
+        "/service/ndnp/mthi/batch_mthi_indigobunting_ver02/data/sn84036256/00295861162/1920040201/0305.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_ikenberry_ver01/data/sn84020645/00517018144/1926072701/0430.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/oru/batch_oru_emily_ver01/data/sn97071110/00295868910/1910063001/0607.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/nn/batch_nn_ehrlich_ver02/data/sn83030272/00206537188/1912091101/0569.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 19,
+              "quotes_with_unique_ocr_span": 19
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_1lichtenstein_ver02/data/sn83045462/00280601688/1938011201/0077.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/ak/batch_ak_bowheadwhale_ver01/data/sn83045499/00514159567/1930032801/0604.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/vi/batch_vi_ultramarine_ver01/data/sn83045389/00296020242/1917070101/0097.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 7,
+              "quotes_with_unique_ocr_span": 7
+            }
+          }
+        },
+        "/service/ndnp/az/batch_az_groomcreek_ver04/data/sn96060774/0041421826A/1932080601/0063.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 5,
+              "quotes_with_unique_ocr_span": 5
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_uniform_ver02/data/sn84026749/100492799/1908102601/0064.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_parsifal_ver01/data/sn83045462/00280608634/1957103001/1252.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/ct/batch_ct_cedar_ver01/data/sn84020358/00271744432/1904041201/0777.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/pst/batch_pst_geary_ver01/data/sn83045211/00237287812/1918121101/0957.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/ak/batch_ak_herring_ver01/data/sn83045499/00393342390/1939112701/0597.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/khi/batch_khi_goodnow_ver01/data/sn83040052/00212473741/1901091301/0149.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/gu/batch_gu_draco_ver01/data/sn89053204/0039334359A/1920091901/0520.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/ct/batch_ct_butternut_ver01/data/sn84020358/00415668211/1900110801/0953.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/vi/batch_vi_moser_ver01/data/sn85025371/0054286736A/1942043001/1125.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/mb/batch_mb_allspice_ver01/data/sn83020847/00517170926/1933011901/0041.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 5,
+              "quotes_with_unique_ocr_span": 5
+            }
+          }
+        },
+        "/service/ndnp/in/batch_in_danvoorhees_ver01/data/sn87055779/00296021398/1919050401/0087.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 6,
+              "quotes_with_unique_ocr_span": 6
+            }
+          }
+        },
+        "/service/ndnp/ncu/batch_ncu_lagarde_ver02/data/sn92073203/00332893038/1939030901/0082.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/mb/batch_mb_basil_ver01/data/sn83020847/0051717094A/1935022101/0111.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 8,
+              "quotes_with_unique_ocr_span": 8
+            }
+          }
+        },
+        "/service/ndnp/wa/batch_wa_green_ver01/data/sn86072041/00237286480/1909032401/0541.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_1duchamp_ver01/data/sn83045462/00280601275/1933082801/0206.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/sdhi/batch_sdhi_honeydew_ver01/data/sn99068086/00332899995/1907062001/0312.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/ndhi/batch_ndhi_frontier_ver01/data/sn89074405/00295863250/1916030801/0558.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 9,
+              "quotes_with_unique_ocr_span": 9
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_capa_ver01/data/sn82016181/00516999548/1936100801/1336.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/arhi/batch_arhi_galena_ver01/data/sn88051124/00516990211/1909080601/0603.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        },
+        "/service/ndnp/az/batch_az_ironsprings_ver01/data/sn84020064/00414217746/1928010501/0039.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_ingram_ver01/data/sn84020645/00513684198/1906072501/0340.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_davis_ver01/data/sn85038485/00340583553/1904102301/0578.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 10,
+              "quotes_with_unique_ocr_span": 10
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_brookland_ver01/data/sn84026749/00205696386/1930092901/0483.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/oru/batch_oru_killdeer_ver01/data/sn88086023/00202194606/1907010801/0953.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/iahi/batch_iahi_feebas_ver01/data/sn87058308/00340584156/1914062501/0118.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_2jones_ver02/data/sn83045462/00280606285/1950040201/0074.xml": {
+          "regex": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        }
+      }
+    },
+    "qwen_4b": {
+      "directory": "data/scored/loc/blind_extraction_20261124/qwen_4b",
+      "files_sha256": {
+        "manifest.json": "70f981572cc25e0f28f7f048d339bd261f1244537e3081cb9c94758d77893186",
+        "page_frame.jsonl": "b740a3d4b2469a77a849e238bb2325a7e8217b5d693c43a697c50550304f562f",
+        "page_outputs.jsonl": "167851b0ce132a9f564a3833664c30f57bcf7052331eae47a5541f55c3b4d913",
+        "run_code.py": "046776d4fb2f9791ce98bca15a76d68755f2d34d3911a2804a6a05f90301337b"
+      },
+      "selected_pages": 6,
+      "stage_totals": {
+        "one_pass": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 6
+          },
+          "pages_with_zero_candidates": 0,
+          "pages_with_supported_candidates": 3,
+          "candidates": 27,
+          "source_statuses": {
+            "unlocated": 17,
+            "whitespace_variant": 10
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "markdown_json_fence": 6
+          },
+          "prompt_tokens": 43167,
+          "output_tokens": 3050,
+          "elapsed_seconds": 268.3616
+        },
+        "verify": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 6
+          },
+          "pages_with_zero_candidates": 1,
+          "pages_with_supported_candidates": 2,
+          "candidates": 14,
+          "source_statuses": {
+            "unlocated": 11,
+            "whitespace_variant": 3
+          },
+          "decisions": {
+            "keep": 14,
+            "reject": 13
+          },
+          "output_envelopes": {
+            "plain": 6
+          },
+          "prompt_tokens": 46811,
+          "output_tokens": 607,
+          "elapsed_seconds": 38.799699999999994
+        },
+        "independent": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 6
+          },
+          "pages_with_zero_candidates": 1,
+          "pages_with_supported_candidates": 4,
+          "candidates": 23,
+          "source_statuses": {
+            "unlocated": 18,
+            "whitespace_variant": 5
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "markdown_json_fence": 5,
+            "plain": 1
+          },
+          "prompt_tokens": 43167,
+          "output_tokens": 2197,
+          "elapsed_seconds": 75.46360000000001
+        },
+        "recover": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 5,
+            "invalid_output": 1
+          },
+          "pages_with_zero_candidates": 5,
+          "pages_with_supported_candidates": 0,
+          "candidates": 0,
+          "source_statuses": {},
+          "decisions": {},
+          "output_envelopes": {
+            "markdown_json_fence": 6
+          },
+          "prompt_tokens": 46361,
+          "output_tokens": 740,
+          "elapsed_seconds": 45.773399999999995
+        },
+        "verify_recovery": {
+          "pages": 6,
+          "attempted_calls": 5,
+          "statuses": {
+            "ok": 5,
+            "blocked_by_parent": 1
+          },
+          "pages_with_zero_candidates": 0,
+          "pages_with_supported_candidates": 2,
+          "candidates": 14,
+          "source_statuses": {
+            "unlocated": 11,
+            "whitespace_variant": 3
+          },
+          "decisions": {
+            "keep": 14
+          },
+          "output_envelopes": {
+            "plain": 5
+          },
+          "prompt_tokens": 34426,
+          "output_tokens": 324,
+          "elapsed_seconds": 21.6474
+        }
+      },
+      "paired_to_first_extraction": {
+        "verify": {
+          "shared_scheduled_pages": 6,
+          "availability": {
+            "both": 6,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 0
+          },
+          "paired_page_ids": [
+            "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+            "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+            "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+            "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+            "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+            "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+          ],
+          "left_totals_on_paired_pages": {
+            "candidates": 27,
+            "quotes_with_unique_ocr_span": 10
+          },
+          "right_totals_on_paired_pages": {
+            "candidates": 14,
+            "quotes_with_unique_ocr_span": 3
+          },
+          "right_minus_left_on_paired_pages": {
+            "candidates": -13,
+            "quotes_with_unique_ocr_span": -7
+          }
+        },
+        "independent": {
+          "shared_scheduled_pages": 6,
+          "availability": {
+            "both": 6,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 0
+          },
+          "paired_page_ids": [
+            "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+            "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+            "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+            "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+            "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+            "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+          ],
+          "left_totals_on_paired_pages": {
+            "candidates": 27,
+            "quotes_with_unique_ocr_span": 10
+          },
+          "right_totals_on_paired_pages": {
+            "candidates": 23,
+            "quotes_with_unique_ocr_span": 5
+          },
+          "right_minus_left_on_paired_pages": {
+            "candidates": -4,
+            "quotes_with_unique_ocr_span": -5
+          }
+        },
+        "verify_recovery": {
+          "shared_scheduled_pages": 6,
+          "availability": {
+            "both": 5,
+            "left_only": 1,
+            "right_only": 0,
+            "neither": 0
+          },
+          "paired_page_ids": [
+            "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+            "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+            "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+            "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+            "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+          ],
+          "left_totals_on_paired_pages": {
+            "candidates": 14,
+            "quotes_with_unique_ocr_span": 3
+          },
+          "right_totals_on_paired_pages": {
+            "candidates": 14,
+            "quotes_with_unique_ocr_span": 3
+          },
+          "right_minus_left_on_paired_pages": {
+            "candidates": 0,
+            "quotes_with_unique_ocr_span": 0
+          }
+        },
+        "first_plus_recovery": {
+          "shared_scheduled_pages": 6,
+          "availability": {
+            "both": 5,
+            "left_only": 1,
+            "right_only": 0,
+            "neither": 0
+          },
+          "paired_page_ids": [
+            "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+            "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+            "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+            "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+            "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+          ],
+          "left_totals_on_paired_pages": {
+            "candidates": 14,
+            "quotes_with_unique_ocr_span": 3
+          },
+          "right_totals_on_paired_pages": {
+            "candidates": 14,
+            "quotes_with_unique_ocr_span": 3
+          },
+          "right_minus_left_on_paired_pages": {
+            "candidates": 0,
+            "quotes_with_unique_ocr_span": 0
+          }
+        }
+      },
+      "verifier_decision_by_original_anchor": {
+        "verify": {
+          "keep/unlocated": 11,
+          "keep/whitespace_variant": 3,
+          "reject/unlocated": 6,
+          "reject/whitespace_variant": 7
+        },
+        "verify_recovery": {
+          "keep/unlocated": 11,
+          "keep/whitespace_variant": 3
+        }
+      },
+      "strict_span_diagnostics": {
+        "independent": {
+          "paired_pages": 6,
+          "quotes_without_first_pass_span_overlap": 2
+        },
+        "recover": {
+          "paired_pages": 5,
+          "quotes_without_first_pass_span_overlap": 0
+        }
+      },
+      "pages": {
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify_recovery": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 7,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 7,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 9,
+              "quotes_with_unique_ocr_span": 1
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify_recovery": {
+            "status": "ok",
+            "counts": {
+              "candidates": 7,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify_recovery": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 1
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 1
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 4,
+              "quotes_with_unique_ocr_span": 1
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify_recovery": {
+            "status": "ok",
+            "counts": {
+              "candidates": 3,
+              "quotes_with_unique_ocr_span": 1
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 13,
+              "quotes_with_unique_ocr_span": 7
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 8,
+              "quotes_with_unique_ocr_span": 2
+            }
+          },
+          "recover": {
+            "status": "invalid_output",
+            "counts": null,
+            "error": "unexpected claim fields",
+            "schema_recheck": "claim 1: unexpected fields claim_id"
+          },
+          "verify_recovery": {
+            "status": "blocked_by_parent",
+            "counts": null
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 1,
+              "quotes_with_unique_ocr_span": 1
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify_recovery": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 2
+            }
+          }
+        }
+      }
+    },
+    "qwen_9b": {
+      "directory": "data/scored/loc/blind_extraction_20261124/qwen_9b",
+      "files_sha256": {
+        "manifest.json": "c0edda81542202713f411985f11617f29a1b7dd8acf9cbdb547670ac87e548ab",
+        "page_frame.jsonl": "b740a3d4b2469a77a849e238bb2325a7e8217b5d693c43a697c50550304f562f",
+        "page_outputs.jsonl": "8b29a02e8e7a5a4dc0ee90358c2ae8b662f5f29f2cb4ac9a2f4936b9bbc9161c",
+        "run_code.py": "046776d4fb2f9791ce98bca15a76d68755f2d34d3911a2804a6a05f90301337b"
+      },
+      "selected_pages": 6,
+      "stage_totals": {
+        "one_pass": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 6
+          },
+          "pages_with_zero_candidates": 2,
+          "pages_with_supported_candidates": 3,
+          "candidates": 29,
+          "source_statuses": {
+            "unlocated": 22,
+            "whitespace_variant": 7
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "plain": 6
+          },
+          "prompt_tokens": 43167,
+          "output_tokens": 3855,
+          "elapsed_seconds": 612.4878
+        },
+        "verify": {
+          "pages": 6,
+          "attempted_calls": 4,
+          "statuses": {
+            "no_candidates_to_verify": 2,
+            "ok": 4
+          },
+          "pages_with_zero_candidates": 4,
+          "pages_with_supported_candidates": 2,
+          "candidates": 19,
+          "source_statuses": {
+            "unlocated": 13,
+            "whitespace_variant": 6
+          },
+          "decisions": {
+            "keep": 19,
+            "reject": 10
+          },
+          "output_envelopes": {
+            "plain": 4
+          },
+          "prompt_tokens": 37197,
+          "output_tokens": 636,
+          "elapsed_seconds": 81.7152
+        },
+        "independent": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 4,
+            "incomplete_generation": 1,
+            "invalid_output": 1
+          },
+          "pages_with_zero_candidates": 1,
+          "pages_with_supported_candidates": 3,
+          "candidates": 47,
+          "source_statuses": {
+            "unlocated": 35,
+            "whitespace_variant": 12
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "plain": 5
+          },
+          "prompt_tokens": 43167,
+          "output_tokens": 7337,
+          "elapsed_seconds": 539.0231
+        },
+        "recover": {
+          "pages": 6,
+          "attempted_calls": 6,
+          "statuses": {
+            "ok": 4,
+            "invalid_output": 2
+          },
+          "pages_with_zero_candidates": 3,
+          "pages_with_supported_candidates": 1,
+          "candidates": 16,
+          "source_statuses": {
+            "unlocated": 12,
+            "whitespace_variant": 4
+          },
+          "decisions": {},
+          "output_envelopes": {
+            "plain": 6
+          },
+          "prompt_tokens": 46945,
+          "output_tokens": 3436,
+          "elapsed_seconds": 294.9953
+        },
+        "verify_recovery": {
+          "pages": 6,
+          "attempted_calls": 3,
+          "statuses": {
+            "no_candidates_to_verify": 1,
+            "ok": 3,
+            "blocked_by_parent": 2
+          },
+          "pages_with_zero_candidates": 2,
+          "pages_with_supported_candidates": 2,
+          "candidates": 27,
+          "source_statuses": {
+            "unlocated": 20,
+            "whitespace_variant": 7
+          },
+          "decisions": {
+            "keep": 27,
+            "reject": 6
+          },
+          "output_envelopes": {
+            "plain": 3
+          },
+          "prompt_tokens": 29799,
+          "output_tokens": 704,
+          "elapsed_seconds": 80.3965
+        }
+      },
+      "paired_to_first_extraction": {
+        "verify": {
+          "shared_scheduled_pages": 6,
+          "availability": {
+            "both": 6,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 0
+          },
+          "paired_page_ids": [
+            "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+            "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+            "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+            "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+            "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+            "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+          ],
+          "left_totals_on_paired_pages": {
+            "candidates": 29,
+            "quotes_with_unique_ocr_span": 7
+          },
+          "right_totals_on_paired_pages": {
+            "candidates": 19,
+            "quotes_with_unique_ocr_span": 6
+          },
+          "right_minus_left_on_paired_pages": {
+            "candidates": -10,
+            "quotes_with_unique_ocr_span": -1
+          }
+        },
+        "independent": {
+          "shared_scheduled_pages": 6,
+          "availability": {
+            "both": 4,
+            "left_only": 2,
+            "right_only": 0,
+            "neither": 0
+          },
+          "paired_page_ids": [
+            "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+            "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+            "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+            "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+          ],
+          "left_totals_on_paired_pages": {
+            "candidates": 17,
+            "quotes_with_unique_ocr_span": 3
+          },
+          "right_totals_on_paired_pages": {
+            "candidates": 47,
+            "quotes_with_unique_ocr_span": 12
+          },
+          "right_minus_left_on_paired_pages": {
+            "candidates": 30,
+            "quotes_with_unique_ocr_span": 9
+          }
+        },
+        "verify_recovery": {
+          "shared_scheduled_pages": 6,
+          "availability": {
+            "both": 4,
+            "left_only": 2,
+            "right_only": 0,
+            "neither": 0
+          },
+          "paired_page_ids": [
+            "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+            "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+            "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+            "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+          ],
+          "left_totals_on_paired_pages": {
+            "candidates": 17,
+            "quotes_with_unique_ocr_span": 3
+          },
+          "right_totals_on_paired_pages": {
+            "candidates": 27,
+            "quotes_with_unique_ocr_span": 7
+          },
+          "right_minus_left_on_paired_pages": {
+            "candidates": 10,
+            "quotes_with_unique_ocr_span": 4
+          }
+        },
+        "first_plus_recovery": {
+          "shared_scheduled_pages": 6,
+          "availability": {
+            "both": 4,
+            "left_only": 2,
+            "right_only": 0,
+            "neither": 0
+          },
+          "paired_page_ids": [
+            "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+            "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+            "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+            "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+          ],
+          "left_totals_on_paired_pages": {
+            "candidates": 17,
+            "quotes_with_unique_ocr_span": 3
+          },
+          "right_totals_on_paired_pages": {
+            "candidates": 33,
+            "quotes_with_unique_ocr_span": 7
+          },
+          "right_minus_left_on_paired_pages": {
+            "candidates": 16,
+            "quotes_with_unique_ocr_span": 4
+          }
+        }
+      },
+      "verifier_decision_by_original_anchor": {
+        "verify": {
+          "keep/unlocated": 13,
+          "keep/whitespace_variant": 6,
+          "reject/unlocated": 9,
+          "reject/whitespace_variant": 1
+        },
+        "verify_recovery": {
+          "keep/unlocated": 20,
+          "keep/whitespace_variant": 7,
+          "reject/unlocated": 6
+        }
+      },
+      "strict_span_diagnostics": {
+        "independent": {
+          "paired_pages": 4,
+          "quotes_without_first_pass_span_overlap": 11
+        },
+        "recover": {
+          "paired_pages": 4,
+          "quotes_without_first_pass_span_overlap": 4
+        }
+      },
+      "pages": {
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify": {
+            "status": "no_candidates_to_verify",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify_recovery": {
+            "status": "no_candidates_to_verify",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 11,
+              "quotes_with_unique_ocr_span": 3
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 11,
+              "quotes_with_unique_ocr_span": 3
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 20,
+              "quotes_with_unique_ocr_span": 7
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify_recovery": {
+            "status": "ok",
+            "counts": {
+              "candidates": 11,
+              "quotes_with_unique_ocr_span": 3
+            }
+          }
+        },
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify": {
+            "status": "no_candidates_to_verify",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 10,
+              "quotes_with_unique_ocr_span": 3
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 16,
+              "quotes_with_unique_ocr_span": 4
+            }
+          },
+          "verify_recovery": {
+            "status": "ok",
+            "counts": {
+              "candidates": 16,
+              "quotes_with_unique_ocr_span": 4
+            }
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 6,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "independent": {
+            "status": "ok",
+            "counts": {
+              "candidates": 17,
+              "quotes_with_unique_ocr_span": 2
+            }
+          },
+          "recover": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "verify_recovery": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          }
+        },
+        "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 10,
+              "quotes_with_unique_ocr_span": 3
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 8,
+              "quotes_with_unique_ocr_span": 3
+            }
+          },
+          "independent": {
+            "status": "incomplete_generation",
+            "counts": null
+          },
+          "recover": {
+            "status": "invalid_output",
+            "counts": null,
+            "error": "unexpected claim fields",
+            "schema_recheck": "claim 1: unexpected fields claim_id"
+          },
+          "verify_recovery": {
+            "status": "blocked_by_parent",
+            "counts": null
+          }
+        },
+        "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml": {
+          "one_pass": {
+            "status": "ok",
+            "counts": {
+              "candidates": 2,
+              "quotes_with_unique_ocr_span": 1
+            }
+          },
+          "verify": {
+            "status": "ok",
+            "counts": {
+              "candidates": 0,
+              "quotes_with_unique_ocr_span": 0
+            }
+          },
+          "independent": {
+            "status": "invalid_output",
+            "counts": null,
+            "error": "Expecting ',' delimiter: line 20 column 209 (char 1605)",
+            "schema_recheck": "Expecting ',' delimiter: line 20 column 209 (char 1605)"
+          },
+          "recover": {
+            "status": "invalid_output",
+            "counts": null,
+            "error": "unexpected claim fields",
+            "schema_recheck": "claim 1: unexpected fields claim_id"
+          },
+          "verify_recovery": {
+            "status": "blocked_by_parent",
+            "counts": null
+          }
+        }
+      }
+    }
+  },
+  "between_run_comparisons": [
+    {
+      "left_run": "regex",
+      "left_stage": "regex",
+      "right_run": "qwen_4b",
+      "right_stage": "one_pass",
+      "shared_scheduled_pages": 6,
+      "availability": {
+        "both": 6,
+        "left_only": 0,
+        "right_only": 0,
+        "neither": 0
+      },
+      "paired_page_ids": [
+        "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+        "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+      ],
+      "left_totals_on_paired_pages": {
+        "candidates": 19,
+        "quotes_with_unique_ocr_span": 19
+      },
+      "right_totals_on_paired_pages": {
+        "candidates": 27,
+        "quotes_with_unique_ocr_span": 10
+      },
+      "right_minus_left_on_paired_pages": {
+        "candidates": 8,
+        "quotes_with_unique_ocr_span": -9
+      }
+    },
+    {
+      "left_run": "regex",
+      "left_stage": "regex",
+      "right_run": "qwen_9b",
+      "right_stage": "one_pass",
+      "shared_scheduled_pages": 6,
+      "availability": {
+        "both": 6,
+        "left_only": 0,
+        "right_only": 0,
+        "neither": 0
+      },
+      "paired_page_ids": [
+        "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+        "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+      ],
+      "left_totals_on_paired_pages": {
+        "candidates": 19,
+        "quotes_with_unique_ocr_span": 19
+      },
+      "right_totals_on_paired_pages": {
+        "candidates": 29,
+        "quotes_with_unique_ocr_span": 7
+      },
+      "right_minus_left_on_paired_pages": {
+        "candidates": 10,
+        "quotes_with_unique_ocr_span": -12
+      }
+    },
+    {
+      "left_run": "qwen_4b",
+      "left_stage": "one_pass",
+      "right_run": "qwen_9b",
+      "right_stage": "one_pass",
+      "shared_scheduled_pages": 6,
+      "availability": {
+        "both": 6,
+        "left_only": 0,
+        "right_only": 0,
+        "neither": 0
+      },
+      "paired_page_ids": [
+        "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+        "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+      ],
+      "left_totals_on_paired_pages": {
+        "candidates": 27,
+        "quotes_with_unique_ocr_span": 10
+      },
+      "right_totals_on_paired_pages": {
+        "candidates": 29,
+        "quotes_with_unique_ocr_span": 7
+      },
+      "right_minus_left_on_paired_pages": {
+        "candidates": 2,
+        "quotes_with_unique_ocr_span": -3
+      }
+    },
+    {
+      "left_run": "qwen_4b",
+      "left_stage": "verify",
+      "right_run": "qwen_9b",
+      "right_stage": "verify",
+      "shared_scheduled_pages": 6,
+      "availability": {
+        "both": 6,
+        "left_only": 0,
+        "right_only": 0,
+        "neither": 0
+      },
+      "paired_page_ids": [
+        "/service/ndnp/au/batch_au_jones_ver01/data/sn85038485/00340582676/1914111801/0292.xml",
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+        "/service/ndnp/dlc/batch_dlc_beals_ver01/data/sn82016181/00529046170/1931090801/0131.xml",
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+      ],
+      "left_totals_on_paired_pages": {
+        "candidates": 14,
+        "quotes_with_unique_ocr_span": 3
+      },
+      "right_totals_on_paired_pages": {
+        "candidates": 19,
+        "quotes_with_unique_ocr_span": 6
+      },
+      "right_minus_left_on_paired_pages": {
+        "candidates": 5,
+        "quotes_with_unique_ocr_span": 3
+      }
+    },
+    {
+      "left_run": "qwen_4b",
+      "left_stage": "independent",
+      "right_run": "qwen_9b",
+      "right_stage": "independent",
+      "shared_scheduled_pages": 6,
+      "availability": {
+        "both": 4,
+        "left_only": 2,
+        "right_only": 0,
+        "neither": 0
+      },
+      "paired_page_ids": [
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+      ],
+      "left_totals_on_paired_pages": {
+        "candidates": 14,
+        "quotes_with_unique_ocr_span": 2
+      },
+      "right_totals_on_paired_pages": {
+        "candidates": 47,
+        "quotes_with_unique_ocr_span": 12
+      },
+      "right_minus_left_on_paired_pages": {
+        "candidates": 33,
+        "quotes_with_unique_ocr_span": 10
+      }
+    },
+    {
+      "left_run": "qwen_4b",
+      "left_stage": "recover",
+      "right_run": "qwen_9b",
+      "right_stage": "recover",
+      "shared_scheduled_pages": 6,
+      "availability": {
+        "both": 4,
+        "left_only": 1,
+        "right_only": 0,
+        "neither": 1
+      },
+      "paired_page_ids": [
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+      ],
+      "left_totals_on_paired_pages": {
+        "candidates": 0,
+        "quotes_with_unique_ocr_span": 0
+      },
+      "right_totals_on_paired_pages": {
+        "candidates": 16,
+        "quotes_with_unique_ocr_span": 4
+      },
+      "right_minus_left_on_paired_pages": {
+        "candidates": 16,
+        "quotes_with_unique_ocr_span": 4
+      }
+    },
+    {
+      "left_run": "qwen_4b",
+      "left_stage": "verify_recovery",
+      "right_run": "qwen_9b",
+      "right_stage": "verify_recovery",
+      "shared_scheduled_pages": 6,
+      "availability": {
+        "both": 4,
+        "left_only": 1,
+        "right_only": 0,
+        "neither": 1
+      },
+      "paired_page_ids": [
+        "/service/ndnp/deu/batch_deu_flash_ver01/data/sn87062224/00514156797/1952041801/0150.xml",
+        "/service/ndnp/dlc/batch_dlc_1ernst_ver01/data/sn83045462/00280601196/1934083001/0688.xml",
+        "/service/ndnp/dlc/batch_dlc_mark_ver01/data/sn82016181/00516996432/1935080501/1003.xml",
+        "/service/ndnp/lu/batch_lu_oddish_ver01/data/sn88064323/00295879816/1922111801/0384.xml"
+      ],
+      "left_totals_on_paired_pages": {
+        "candidates": 12,
+        "quotes_with_unique_ocr_span": 1
+      },
+      "right_totals_on_paired_pages": {
+        "candidates": 27,
+        "quotes_with_unique_ocr_span": 7
+      },
+      "right_minus_left_on_paired_pages": {
+        "candidates": 15,
+        "quotes_with_unique_ocr_span": 6
+      }
+    }
+  ],
+  "definitions": {
+    "available": "A parsed stage output, including a valid empty result or a verifier with an empty draft.",
+    "unique_ocr_span": "Verbatim or whitespace-only match to one source occurrence.",
+    "first_plus_recovery": "First-pass candidates plus recovery emissions, with each row preserved.",
+    "span_overlap": "Character overlap with locatable first-pass spans on the same page.",
+    "interpretation": "Operational extraction diagnostics. Precision and recall require independent human references."
+  }
+}

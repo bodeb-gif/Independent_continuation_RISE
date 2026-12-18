@@ -1,0 +1,61 @@
+{
+  "purpose": "Two independent blinded human claim-verification worksheets; no completed responses",
+  "created_date": "2026-11-13",
+  "seed": 20261113,
+  "sampling_method": "Python random.Random(seed).sample without replacement from eligible physical JSONL records",
+  "claim_input": "data/claims/claims_monthly.jsonl",
+  "claim_input_sha256": "3f2446c78f8bbf9c171661a71e48c0665a4ef6028eddadc3ff7cbc89116d0646",
+  "physical_record_count": 30765,
+  "total_unique_pages": 11736,
+  "excluded_page_count": 91,
+  "excluded_records_on_prepared_development_pages": 226,
+  "other_ineligible_records": 0,
+  "eligible_claim_records": 30539,
+  "sample_claim_records": 1000,
+  "sample_unique_pages": 952,
+  "inclusion_probability_within_eligible_records": 0.032745014571531485,
+  "deduplication": "None. Physical source records retained as distinct units.",
+  "reviewers": [
+    "Bode",
+    "Diego"
+  ],
+  "shared_sample": true,
+  "order_seeds": {
+    "Bode": 20261114,
+    "Diego": 20261115
+  },
+  "exclusion_sources": [
+    {
+      "path": "validation/gold_extraction/gold_pages.jsonl",
+      "sha256": "65283fe0aa50de208876c0194057272ca79dc942c7aeaced493aa6f8ad63ad16"
+    },
+    {
+      "path": "validation/loc_review/generated/loc_claim_review.manifest.jsonl",
+      "sha256": "aba6ce235879415942157061a5b4fedd10a018a4389ccfea349b505ededbdd5a"
+    },
+    {
+      "path": "validation/loc_review/loc_claim_review.manifest.jsonl",
+      "sha256": "aba6ce235879415942157061a5b4fedd10a018a4389ccfea349b505ededbdd5a"
+    },
+    {
+      "path": "validation/loc_review/recall_pilot_pages.jsonl",
+      "sha256": "eed79fa8c7438a9a694a93004c9dabf23abf26822bf4b702340d8651f8e9446a"
+    },
+    {
+      "path": "validation/loc_review/generated/recall_pages.jsonl",
+      "sha256": "eed79fa8c7438a9a694a93004c9dabf23abf26822bf4b702340d8651f8e9446a"
+    }
+  ],
+  "manifest_source": "data/loc/partial/monthly_manifest.csv",
+  "manifest_source_sha256": "9ea93927373175e576d8f06419be757708d2c89fdc4ce7cc79cd9f461d7f6741",
+  "source_link_rules": "ALTO XML URL derives from exact raw page_id. LOC issue URL derives from LCCN/date/edition. Manifest page links are lookup candidates, not verified identity matches.",
+  "source_access": "Automated requests to representative LOC issue and tile OCR URLs returned HTTP 403. Links supplied for manual browser review; content not downloaded or verified.",
+  "model_judgments_in_workbooks": false,
+  "limitations": [
+    "Claim-selected sample cannot estimate extraction recall.",
+    "Known prepared development pages excluded; coverage limited to remaining monthly candidate records.",
+    "Page-level source availability must be recorded by reviewer; inaccessible sources are not verified negatives.",
+    "Use first-pass labels independently; preserve them before any discussion/adjudication.",
+    "Any later precision or field-agreement estimate needs explicit denominators, unmatched/excluded cases and uncertainty clustered by source page."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-24",
+  "code_sha256": "947a027cadd65720eb2e5aada356f6e4de34507b183cd87c7a3d30942b509800",
+  "frozen_reviews_comparison_and_design_packages_unchanged": true,
+  "verified_run_manifest_hashes": true,
+  "one_two_pass_prefix_request_ids_identical": true,
+  "quote_only_requests_exclude_ocr_and_target_human_labels": true,
+  "development_regex_predictions": 200,
+  "regex_scored_against_humans": false,
+  "all_required_and_method_tests_passed": true,
+  "switch_unit_tests": 23,
+  "source_based_development_cases_retained_as_blocked": 200,
+  "external_provider_calls_executed": 0,
+  "guide_download": "/Users/bodebosell/Downloads/LOC_method_switches_2026-11-24.md",
+  "guide_sha256": "d1bf269963570804ebbdfaaaaba6245602ed0a30220bf76d1ea359407499393e",
+  "stage_history_note": "Initial smoke directories precede final code refinements; verified_run_index.json identifies the final validated code snapshots. No directory is overwritten."
+}

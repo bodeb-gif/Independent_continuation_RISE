@@ -1,0 +1,59 @@
+{
+  "import_date": "2026-11-17",
+  "reviewer": "Bode",
+  "status": "one_returned_review; Diego_pending; not_adjudicated",
+  "provenance": "User supplied this completed workbook as one of the two review assignments. Stored as submitted first-pass labels; authorship, independence, blinding and source access were not independently audited.",
+  "submitted_path": "/Users/bodebosell/Downloads/LOC_review_Bode_1000_completed.xlsx",
+  "archived_path": "validation/loc_review/received/bode_20261117/LOC_review_Bode_1000_completed.xlsx",
+  "workbook_sha256": "5539f387d09ce9affdee810194a505c09dfb3b0b15a03d3fdcbe1e4b27fb268e",
+  "archive_byte_identical": true,
+  "sample_manifest": "data/scored/loc/review1000_20261113/sample_manifest.jsonl",
+  "sample_manifest_sha256": "95163b893c578c3c78beeb1e780cb13d3f3b8bea26365d1a40650f0c644bbadd",
+  "original_blank_workbook_sha256": "de26265b5838dd9e1820f6c0f7e03189341ac570fc65e46f2d1c33596695b618",
+  "monthly_claims_sha256": "3f2446c78f8bbf9c171661a71e48c0665a4ef6028eddadc3ff7cbc89116d0646",
+  "received_rows": 1000,
+  "expected_rows": 1000,
+  "matched_claim_ids": 1000,
+  "duplicate_ids": 0,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "source_fields_unchanged": true,
+  "immutable_cell_changes": [],
+  "rows_with_forecast_decision": 1000,
+  "rows_meeting_workbook_completion_rules": 1000,
+  "rows_with_completion_or_label_issues": 0,
+  "completion_or_label_issues": [],
+  "response_formulas": 0,
+  "cell_errors": 0,
+  "sample_unique_source_pages": 952,
+  "response_counts": {
+    "human_is_forecast": {
+      "no": 268,
+      "yes": 730,
+      "uncertain": 2
+    },
+    "human_quote_support": {
+      "OCR_variation": 638,
+      "verbatim": 261,
+      "partial": 101
+    },
+    "human_source_checked": {
+      "OCR": 994,
+      "both": 6
+    }
+  },
+  "counts_denominator": 1000,
+  "interpretation_fields_applicable_to_yes": 730,
+  "source_access_counts_are_reviewer_reported": true,
+  "responses_path": "data/scored/loc/review1000_20261113/reviews/bode_20261117/responses.jsonl",
+  "responses_sha256": "1e54e9d1b7e8517c75680683f3112c1de52decb205719fbb781e417c2227eb72",
+  "labels_modified": false,
+  "automatic_adjudication": false,
+  "claims_deduplicated": false,
+  "limitations": [
+    "Single returned review; no inter-reviewer agreement or consensus calculated.",
+    "Claim-selected verification sample cannot estimate extraction recall.",
+    "Source support was not reverified during import. Preserve partial support and uncertainty.",
+    "No ProQuest material incorporated; no model-agreement or extraction-performance estimate produced."
+  ]
+}

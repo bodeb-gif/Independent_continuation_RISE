@@ -1,0 +1,55 @@
+{
+  "created_date": "2026-11-24",
+  "tests": {
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "executable": "/tmp/loc-methods-env-20261124/bin/python",
+    "tests": [
+      {
+        "test": "tests/test_offline.py",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "test": "tests/test_scoring.py",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "test": "tests/test_forecasts.py",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "test": "tests/test_loc_validation.py",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "test": "tests/test_loc_review_comparison.py",
+        "exit_code": 0,
+        "passed": true
+      }
+    ]
+  },
+  "independent_metric_check": "All agreement rates and categorical kappas match scikit-learn.",
+  "all_input_hashes_unchanged": true,
+  "paired_records": 1000,
+  "paired_pages": 952,
+  "queue_tasks": 1830,
+  "queue_claims": 724,
+  "all_adjudication_answers_blank": true,
+  "development_claims": 200,
+  "evaluation_claims": 800,
+  "no_cross_split_pages": true,
+  "model_input_keys_exclude_labels_notes_and_model_interpretations": true,
+  "local_ocr_claims": 1,
+  "exported_workbook_no_cell_errors": true,
+  "exported_workbook_typed_numeric_summary": true,
+  "exported_workbook_labels_preserved": true,
+  "exported_workbook_frozen_headers_and_identifiers": true,
+  "workbook_visual_QA": "All four sheet views inspected; Summary header wrapping corrected.",
+  "downloads_workbook": "/Users/bodebosell/Downloads/LOC_reviews_compiled_2026-11-24.xlsx",
+  "downloads_workbook_sha256": "eadfbad073d847876debceda302557cf64b6c9a3ee3a5ee858348ee6c0601ea5",
+  "project_workbook": "/Users/bodebosell/Documents/GitHub/Bode_Econ/outputs/loc_comparison_20261124/LOC_reviews_compiled_2026-11-24.xlsx",
+  "project_workbook_matches_downloads": true
+}

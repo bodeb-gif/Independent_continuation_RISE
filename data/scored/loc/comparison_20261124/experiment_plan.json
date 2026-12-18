@@ -1,0 +1,124 @@
+{
+  "created_date": "2026-11-24",
+  "status": "prepared; no model runs; reference adjudication and full source retrieval outstanding",
+  "reference_policy": "Preserve both definitive first passes. Adjudicate separately and version any rubric clarification. Compare to each reviewer transparently until a separate final reference is frozen; never call shared labels adjudicated gold.",
+  "models": [
+    {
+      "candidate_label": "GPT-4o mini",
+      "provider": null,
+      "exact_model_id": null,
+      "execution_interface": null,
+      "snapshot_or_run_date": null,
+      "settings": null
+    },
+    {
+      "candidate_label": "sol 6.1",
+      "provider": null,
+      "exact_model_id": null,
+      "execution_interface": null,
+      "snapshot_or_run_date": null,
+      "settings": null
+    },
+    {
+      "candidate_label": "DeepSeek",
+      "provider": null,
+      "exact_model_id": null,
+      "execution_interface": null,
+      "snapshot_or_run_date": null,
+      "settings": null
+    }
+  ],
+  "initial_comparisons": [
+    {
+      "id": "one_pass",
+      "passes": [
+        "classify candidate and interpret its meaning"
+      ]
+    },
+    {
+      "id": "two_pass_same_model",
+      "passes": [
+        "classify and interpret",
+        "verify source support and revise fields"
+      ]
+    },
+    {
+      "id": "two_pass_different_model",
+      "passes": [
+        "classify and interpret",
+        "verify with a second recorded model"
+      ]
+    }
+  ],
+  "input_modes": {
+    "quote_only": "Interpret candidate text only. Source support must be unable_to_check, evidence/source location null. Exclude source-support performance from this mode. Never mix it with full-source results.",
+    "full_page_ocr": "Use identical, hashed full-page OCR plus candidate text for every compared model. All supplied source pages must be available; count failures explicitly."
+  },
+  "pass_constraints": [
+    "Keep pass-one raw outputs. Pass two sees the same print-time source and pass-one candidate/labels; no human labels, adjudication answers or outcomes.",
+    "Verification limited to existing candidates measures filtering/relabeling, not recovery of previously missing claims.",
+    "Independent extraction and targeted recovery are future page-level tests requiring blinded whole-page human reference, including zero-output pages."
+  ],
+  "split": {
+    "created_date": "2026-11-24",
+    "timing": "after human-label comparison, before model experiments",
+    "rule": "Sort source pages by SHA256(seed + NUL + page_id); first floor(20% of pages) development, remainder evaluation",
+    "seed": 20261124,
+    "development_pages": 190,
+    "evaluation_pages": 762,
+    "development_claims": 200,
+    "evaluation_claims": 800
+  },
+  "input_files": {
+    "development": "model_inputs_development.jsonl",
+    "evaluation": "model_inputs_evaluation.jsonl"
+  },
+  "label_leakage_policy": "Never supply compiled_reviews, shared_labels, adjudication_queue, reference files, or reviewer notes to a model under test. Tune only on development pages; freeze prompts, identifiers and pass settings before evaluation.",
+  "run_record_required": [
+    "run_id",
+    "configuration_id",
+    "provider",
+    "exact_model_id",
+    "execution_interface",
+    "model_version_or_run_date",
+    "prompt_and_schema_hashes",
+    "input_and_source_hashes",
+    "split",
+    "input_mode",
+    "pass_index",
+    "raw_response",
+    "parsed_response",
+    "temperature_and_reasoning_settings_if_supported",
+    "seed_if_supported",
+    "token_usage",
+    "recorded_rate_and_billed_cost",
+    "latency_seconds",
+    "failure_or_retry",
+    "retry_policy"
+  ],
+  "primary_metrics": [
+    "forecast classification against each reviewer and later frozen adjudicated labels",
+    "quote support in full-source mode only",
+    "topic, direction, scope agreement with explicit eligible denominators",
+    "horizon and speaker exact wording plus separately adjudicated semantic equivalence",
+    "paired pass gains and losses, including true claims removed",
+    "total and incremental cost, latency, failure rate and human adjudication workload"
+  ],
+  "uncertainty": "paired whole-source-page resampling; report exact denominators, missing sources, failures, exclusions, and conditional-field applicability",
+  "not_started": [
+    "No external or paid model calls",
+    "No correctness scoring against unresolved final labels",
+    "No claim-selected recall estimate"
+  ],
+  "readiness_gates": {
+    "definitive_reviews": true,
+    "paired_compile": true,
+    "fixed_page_split": true,
+    "label_free_inputs": true,
+    "human_adjudication_complete": false,
+    "full_sample_local_ocr": false,
+    "local_pages": 1,
+    "required_pages": 952,
+    "exact_model_identifiers_frozen": false
+  }
+}

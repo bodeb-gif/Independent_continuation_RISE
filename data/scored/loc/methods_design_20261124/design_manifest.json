@@ -1,0 +1,70 @@
+{
+  "created_date": "2026-11-24",
+  "status": "prepared; no provider calls",
+  "primary_models": 5,
+  "optional_models": 1,
+  "primary_conditions": 10,
+  "optional_capacity_conditions": 2,
+  "secondary_controls": 4,
+  "unique_core_calls_if_all_primary_models_run": {
+    "development": 2000,
+    "evaluation": 8000,
+    "all_1000": 10000,
+    "note": "Shared pass-one outputs reused; retries, repeats, secondary arms and optional 27B are extra."
+  },
+  "source_pages": 952,
+  "available_source_pages": 1,
+  "missing_source_pages": 951,
+  "smoke": {
+    "mode": "quote_only",
+    "split": "development",
+    "cases": 3,
+    "logical_requests": 15,
+    "executed_calls": 0,
+    "claim_ids": [
+      "loc_b48417e70b0289b65e79",
+      "loc_88a9ce60811789120eda",
+      "loc_9c297c84592b705ffb30"
+    ],
+    "selection": "first three rows of the frozen development model-input file"
+  },
+  "split": {
+    "created_date": "2026-11-24",
+    "timing": "after human-label comparison, before model experiments",
+    "rule": "Sort source pages by SHA256(seed + NUL + page_id); first floor(20% of pages) development, remainder evaluation",
+    "seed": 20261124,
+    "development_pages": 190,
+    "evaluation_pages": 762,
+    "development_claims": 200,
+    "evaluation_claims": 800
+  },
+  "confirmatory_execution_gates": {
+    "full_source_available": false,
+    "reference_adjudicated": false,
+    "model_access_and_versions_pinned": false,
+    "native_settings_and_budget_frozen": false,
+    "prompts_and_rubric_frozen_after_development": false
+  },
+  "code_sha256": "f76dc2ac4248e818e19b4741bf3c75b1ce4f6a1cc23843001bda6b7c2cf381aa",
+  "input_hashes": {
+    "data/scored/loc/methods_design_20261124/model_registry.json": "1cbf5b1c0c40ccb7459aa0d13694a347fc851f652f9d20a4f5c8b4518f896312",
+    "data/scored/loc/methods_design_20261124/sources.json": "e2d650ff9a4d5e02b2efe8800227eac97868c31726b1b24da278f3bb9545e752",
+    "data/scored/loc/comparison_20261124/comparison_report.json": "59c2a18c351fec47384e0b8fd0bf5b93fe81a7df7784e9c8d5b2507365c5e48d",
+    "data/scored/loc/comparison_20261124/model_output_schema.json": "0ebb16d8d48ebf4e6ab1c687b5a2fa4189bc2e930cd621d1badd9781200b6018",
+    "docs/loc/METHODS_PROTOCOL_20261124.md": "d8cdea3dec8f87bb79bbe09225579ba86456bde19366a90d57420c7948eeb9b4",
+    "docs/loc/prompts/common_rubric_v1.txt": "12ac84bf98d0b9af6b35909be34cd730bc158e381041415a6d0dc3be16e9777e",
+    "docs/loc/prompts/one_pass_v1.txt": "a46b14023942afc3f6a4297081cdd231b65bb6bb6bc885af56bc8aa4bd3b1c66",
+    "docs/loc/prompts/verify_pass_v1.txt": "7aa5cf8e68a9b2d338020f7de31abb163462db70b5f0701caf875255c4b30ca5",
+    "docs/loc/prompts/independent_reader_v1.txt": "25cd20c724bc736c03dfa585e411e6f1fe6d6f83d986fddcf0a4596cc7892b9c",
+    "data/scored/loc/comparison_20261124/model_inputs.jsonl": "b2200f5f81466b4a0ba6b59162644bd72b9686e4ba9945528d2a9550ae6afe51",
+    "data/scored/loc/comparison_20261124/model_inputs_development.jsonl": "1d6f3fcf4e80546e7bdaff1a2fd4cd31ce24251deb0012382292992034ae51a7",
+    "data/scored/loc/comparison_20261124/model_inputs_evaluation.jsonl": "50d43b5e7e1f20a13b14f744b3e75f5ea991c9a8638131ffdf88183e40abcd26",
+    "data/scored/loc/comparison_20261124/split_manifest.csv": "51d8466869cec4bb211c2c42e75b3ca8346c4b70189d538f3c0f3579c8d8ebb9"
+  },
+  "output_hashes": {
+    "experiment_matrix.json": "d3603f9dd9ab961f9521699657b0d37964340097739107c83eb00fa15e56590a",
+    "required_sources.jsonl": "182401be021e7c018f3997608ce6dd142487dc302a90163948e499f26fbb5233",
+    "smoke_requests_quote_only.jsonl": "dc7be54be4b437f0a13b6aef6304da25045013305cade9ee548606b549c69f1d"
+  },
+  "reference_comparison_package_unchanged": true
+}

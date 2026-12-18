@@ -1,0 +1,6 @@
+This request is a fresh source reading. You are not shown another answer.
+Independently apply the common rubric to the supplied candidate and source and
+return one complete JSON object under the same schema. Do not guess or emulate
+another model's conclusions. A later deterministic comparison will preserve
+both readings; unresolved differences are reported separately rather than
+automatically selecting one answer as correct.

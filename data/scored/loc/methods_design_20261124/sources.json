@@ -1,0 +1,70 @@
+{
+  "checked_date": "2026-11-24",
+  "sources": [
+    {
+      "key": "sol_model",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      "supports": "Official model ID and supported effort levels"
+    },
+    {
+      "key": "opus_models",
+      "url": "https://platform.claude.com/docs/en/models/overview",
+      "supports": "Official Opus 5.5 model ID"
+    },
+    {
+      "key": "opus_migration",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide",
+      "supports": "Opus sampling-parameter restrictions"
+    },
+    {
+      "key": "deepseek_model",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "supports": "Current deepseek-flash alias and model version"
+    },
+    {
+      "key": "deepseek_updates",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "supports": "V4.1 Flash version history"
+    },
+    {
+      "key": "qwen4",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "supports": "Official Qwen 4B checkpoint"
+    },
+    {
+      "key": "qwen9",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "supports": "Official Qwen 9B checkpoint"
+    },
+    {
+      "key": "qwen27",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-27B",
+      "supports": "Optional 27B capacity comparator"
+    },
+    {
+      "key": "self_refine",
+      "url": "https://arxiv.org/abs/2303.17651",
+      "supports": "Iterative feedback/refinement motivation; transfer to LOC is untested"
+    },
+    {
+      "key": "self_correction_limits",
+      "url": "https://arxiv.org/abs/2310.01798",
+      "supports": "Reasoning-task evidence that intrinsic correction can fail; motivates source feedback and controls"
+    },
+    {
+      "key": "chain_verification",
+      "url": "https://aclanthology.org/2024.findings-acl.212/",
+      "supports": "Independent verification as motivation; the proposed two-read arm is an adaptation, not a reproduction"
+    },
+    {
+      "key": "context_position",
+      "url": "https://aclanthology.org/2024.tacl-1.9/",
+      "supports": "Position/context sensitivity motivation, not a finding about these LOC models"
+    },
+    {
+      "key": "self_consistency",
+      "url": "https://arxiv.org/abs/2203.11171",
+      "supports": "Multiple-sample aggregation motivation; three reads are not called two passes"
+    }
+  ]
+}

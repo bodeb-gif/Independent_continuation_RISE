@@ -1,0 +1,366 @@
+{
+  "version": "development_v1",
+  "configurations": [
+    {
+      "configuration_id": "sol_6_1__one_pass",
+      "analysis_role": "primary",
+      "method": "one_pass",
+      "stage_model_keys": [
+        "sol_6_1"
+      ],
+      "total_calls_per_case": 1,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": null,
+      "stages": [
+        "one_pass"
+      ]
+    },
+    {
+      "configuration_id": "sol_6_1__two_pass_same_model",
+      "analysis_role": "primary",
+      "method": "two_pass_same_model",
+      "stage_model_keys": [
+        "sol_6_1",
+        "sol_6_1"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "sol_6_1__one_pass",
+      "stages": [
+        "one_pass",
+        "verify_prior"
+      ]
+    },
+    {
+      "configuration_id": "opus_5_5__one_pass",
+      "analysis_role": "primary",
+      "method": "one_pass",
+      "stage_model_keys": [
+        "opus_5_5"
+      ],
+      "total_calls_per_case": 1,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": null,
+      "stages": [
+        "one_pass"
+      ]
+    },
+    {
+      "configuration_id": "opus_5_5__two_pass_same_model",
+      "analysis_role": "primary",
+      "method": "two_pass_same_model",
+      "stage_model_keys": [
+        "opus_5_5",
+        "opus_5_5"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "opus_5_5__one_pass",
+      "stages": [
+        "one_pass",
+        "verify_prior"
+      ]
+    },
+    {
+      "configuration_id": "deepseek_4_1_flash__one_pass",
+      "analysis_role": "primary",
+      "method": "one_pass",
+      "stage_model_keys": [
+        "deepseek_4_1_flash"
+      ],
+      "total_calls_per_case": 1,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": null,
+      "stages": [
+        "one_pass"
+      ]
+    },
+    {
+      "configuration_id": "deepseek_4_1_flash__two_pass_same_model",
+      "analysis_role": "primary",
+      "method": "two_pass_same_model",
+      "stage_model_keys": [
+        "deepseek_4_1_flash",
+        "deepseek_4_1_flash"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "deepseek_4_1_flash__one_pass",
+      "stages": [
+        "one_pass",
+        "verify_prior"
+      ]
+    },
+    {
+      "configuration_id": "qwen_3_5_4b__one_pass",
+      "analysis_role": "primary",
+      "method": "one_pass",
+      "stage_model_keys": [
+        "qwen_3_5_4b"
+      ],
+      "total_calls_per_case": 1,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": null,
+      "stages": [
+        "one_pass"
+      ]
+    },
+    {
+      "configuration_id": "qwen_3_5_4b__two_pass_same_model",
+      "analysis_role": "primary",
+      "method": "two_pass_same_model",
+      "stage_model_keys": [
+        "qwen_3_5_4b",
+        "qwen_3_5_4b"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "qwen_3_5_4b__one_pass",
+      "stages": [
+        "one_pass",
+        "verify_prior"
+      ]
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__one_pass",
+      "analysis_role": "primary",
+      "method": "one_pass",
+      "stage_model_keys": [
+        "qwen_3_5_9b"
+      ],
+      "total_calls_per_case": 1,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": null,
+      "stages": [
+        "one_pass"
+      ]
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__two_pass_same_model",
+      "analysis_role": "primary",
+      "method": "two_pass_same_model",
+      "stage_model_keys": [
+        "qwen_3_5_9b",
+        "qwen_3_5_9b"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "qwen_3_5_9b__one_pass",
+      "stages": [
+        "one_pass",
+        "verify_prior"
+      ]
+    },
+    {
+      "configuration_id": "qwen_3_5_27b__one_pass",
+      "analysis_role": "optional_capacity_control",
+      "method": "one_pass",
+      "stage_model_keys": [
+        "qwen_3_5_27b"
+      ],
+      "total_calls_per_case": 1,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": null,
+      "stages": [
+        "one_pass"
+      ]
+    },
+    {
+      "configuration_id": "qwen_3_5_27b__two_pass_same_model",
+      "analysis_role": "optional_capacity_control",
+      "method": "two_pass_same_model",
+      "stage_model_keys": [
+        "qwen_3_5_27b",
+        "qwen_3_5_27b"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "qwen_3_5_27b__one_pass",
+      "stages": [
+        "one_pass",
+        "verify_prior"
+      ]
+    },
+    {
+      "configuration_id": "sol_6_1__two_independent_readers",
+      "analysis_role": "secondary_control",
+      "method": "two_independent_readers",
+      "stage_model_keys": [
+        "sol_6_1",
+        "sol_6_1"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "sol_6_1__one_pass",
+      "stages": [
+        "one_pass",
+        "independent_reader"
+      ],
+      "reconciliation": "deterministic agreement or separate abstention/review flag; no automatic winner or third call"
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__two_independent_readers",
+      "analysis_role": "secondary_control",
+      "method": "two_independent_readers",
+      "stage_model_keys": [
+        "qwen_3_5_9b",
+        "qwen_3_5_9b"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "qwen_3_5_9b__one_pass",
+      "stages": [
+        "one_pass",
+        "independent_reader"
+      ],
+      "reconciliation": "deterministic agreement or separate abstention/review flag; no automatic winner or third call"
+    },
+    {
+      "configuration_id": "qwen_3_5_9b__verify_with__sol_6_1",
+      "analysis_role": "secondary_control",
+      "method": "two_pass_cross_model",
+      "stage_model_keys": [
+        "qwen_3_5_9b",
+        "sol_6_1"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "qwen_3_5_9b__one_pass",
+      "stages": [
+        "one_pass",
+        "verify_prior"
+      ]
+    },
+    {
+      "configuration_id": "sol_6_1__verify_with__opus_5_5",
+      "analysis_role": "secondary_control",
+      "method": "two_pass_cross_model",
+      "stage_model_keys": [
+        "sol_6_1",
+        "opus_5_5"
+      ],
+      "total_calls_per_case": 2,
+      "primary_input_mode": "full_page_ocr",
+      "pass_one_source": "sol_6_1__one_pass",
+      "stages": [
+        "one_pass",
+        "verify_prior"
+      ]
+    }
+  ],
+  "development_ablations": [
+    {
+      "id": "article_layout_context",
+      "priority": 1,
+      "target": "speaker/scope accuracy",
+      "variants": [
+        "full page",
+        "fixed local window",
+        "article/layout reconstruction"
+      ],
+      "control": "Same page and model; retain offset mapping and localization failures"
+    },
+    {
+      "id": "evidence_first",
+      "priority": 1,
+      "target": "source-supported field accuracy",
+      "variants": [
+        "joint labeling",
+        "explicit per-field source spans then labeling"
+      ],
+      "control": "Version extra evidence schema; measure unsupported spans and extra token cost"
+    },
+    {
+      "id": "rubric_examples_decomposition",
+      "priority": 1,
+      "target": "topic/forecast-boundary accuracy",
+      "variants": [
+        "instructions only",
+        "adjudicated development examples",
+        "decomposed task"
+      ],
+      "control": "Equal-length instruction comparison; no evaluation examples"
+    },
+    {
+      "id": "selective_cascade",
+      "priority": 1,
+      "target": "cost at similar forecast accuracy",
+      "variants": [
+        "always small",
+        "always strong",
+        "fixed development routing rules"
+      ],
+      "control": "Report routed fraction, abstentions, full-sample accuracy and human workload"
+    },
+    {
+      "id": "classical_baselines",
+      "priority": 2,
+      "target": "forecast validity",
+      "variants": [
+        "majority",
+        "fixed regex",
+        "word/character TF-IDF logistic classifier"
+      ],
+      "control": "Training/tuning on development source pages only"
+    },
+    {
+      "id": "independent_ensemble",
+      "priority": 2,
+      "target": "error reduction and selective coverage",
+      "variants": [
+        "three same-family readings",
+        "three different-family readings"
+      ],
+      "control": "Three calls, explicit correlation; free-text disagreements not silently voted away"
+    },
+    {
+      "id": "scan_assisted_ocr",
+      "priority": 2,
+      "target": "OCR/layout failures",
+      "variants": [
+        "raw OCR",
+        "same source plus image/crop"
+      ],
+      "control": "Prespecified source-quality subset and independently audited image-based reference"
+    },
+    {
+      "id": "selective_prediction",
+      "priority": 2,
+      "target": "accuracy at fixed coverage",
+      "variants": [
+        "always answer",
+        "source/uncertainty-based abstention"
+      ],
+      "control": "Operational abstention distinct from uncertain class; all cases remain in denominators"
+    },
+    {
+      "id": "domain_adaptation",
+      "priority": 3,
+      "target": "small-model measurement quality",
+      "variants": [
+        "additional development annotation",
+        "training-size learning curves"
+      ],
+      "control": "Later study; extra training material excludes evaluation pages; include annotation/training cost"
+    }
+  ],
+  "compute_control": {
+    "model_keys": [
+      "sol_6_1",
+      "qwen_3_5_9b"
+    ],
+    "method": "one pass with a higher effort/output profile calibrated on development cases toward two-pass total cost",
+    "native_profile": "development calibration pending; freeze before evaluation",
+    "required_reporting": "Realized input/output/reasoning tokens, cost ratio and latency; do not call unequal realized budgets exactly matched"
+  },
+  "secondary_promotion_policy": {
+    "max_additional_evaluation_configurations": 3,
+    "source_or_evidence_slot": "Largest development gain on its declared target field, minimum +2 percentage points, with forecast accuracy loss no worse than 1 point",
+    "cascade_slot": "Lowest measured cost with development forecast accuracy no worse than 1 percentage point below the always-strong comparator",
+    "classification_slot": "Highest development forecast accuracy among conventional/few-shot/decomposed candidates, minimum +2 points over its declared baseline",
+    "tie_break": "Lower total cost, then lower latency, then lexical configuration ID",
+    "no_qualifying_method": "Leave the slot empty; do not substitute an evaluation-selected winner",
+    "interpretation": "Practical development screening, not significance or a guaranteed effect; freeze exact configurations and targets before evaluation",
+    "primary_panel": "All five one/two-pass primary comparisons retained regardless of development ranking"
+  }
+}
